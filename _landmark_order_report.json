@@ -1,0 +1,176 @@
+{
+  "site_id": "brief-20261224-heat-pump-2026",
+  "status": "measured",
+  "pages_read": 8,
+  "pages_with_violations": 0,
+  "pages": [
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_index.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    }
+  ]
+}

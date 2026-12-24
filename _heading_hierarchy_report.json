@@ -1,0 +1,687 @@
+{
+  "site_id": "brief-20261224-heat-pump-2026",
+  "status": "measured",
+  "pages_read": 8,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Choosing a Heat Pump for a Typical UK Home in 2026",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 679,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 5436,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 5581,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The short answer",
+            "position": 7191,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why 2026 changes the calculation",
+            "position": 16143,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How a heat pump works—and why “flow temperature” is the word to learn",
+            "position": 21901,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Air source or ground source: the practical default for most UK homes",
+            "position": 26769,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What it costs, what grants exist and what you actually pay",
+            "position": 29546,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Older and poorly insulated homes: not a blanket no",
+            "position": 34987,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Installation, disruption, maintenance and cold weather: what to expect",
+            "position": 38244,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What this guide covers—and what it leaves out",
+            "position": 42718,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to use this guide: five checks before you sign",
+            "position": 44936,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 50649,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 14,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Air source vs ground source heat pumps: which suits a typical UK home?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1021,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1166,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2678,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The short answer for a typical UK home",
+            "position": 6994,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The two options at a glance",
+            "position": 13011,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How the options compare on cost",
+            "position": 22533,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How the options compare on performance and suitability",
+            "position": 31490,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Tradeoffs, risks and hidden costs",
+            "position": 43465,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Which option fits which situation",
+            "position": 49950,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 58740,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How does a heat pump work?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 863,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 4928,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 5073,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The direct answer: it moves heat rather than burning fuel",
+            "position": 7054,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Inside the cycle: four steps from outside air to warm rooms",
+            "position": 16221,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What drives the numbers: COP, temperature lift and flow temperature",
+            "position": 27640,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the evidence and official sources show",
+            "position": 34357,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What varies by household and why",
+            "position": 43633,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Practical next steps and caveats",
+            "position": 49989,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 59580,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How much does it cost to buy, install and run a heat pump in the UK in 2026?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 988,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1133,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2743,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the 2026 prices actually look like",
+            "position": 7450,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What drives the quote: equipment is only one line",
+            "position": 16694,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Running costs: the saving is real but conditional",
+            "position": 21703,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the evidence supports—and what it does not",
+            "position": 27373,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What varies by household or case",
+            "position": 35688,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Practical next steps and caveats",
+            "position": 39606,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 47828,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "choosing a heat pump for a typical UK home in 2026: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in choosing a heat pump for a typical UK home in 2026",
+            "position": 72,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Is a heat pump suitable for an older or poorly insulated UK home?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 923,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 5641,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 5786,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The short answer",
+            "position": 7636,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What you are deciding between: boiler replacement, fabric-first retrofit, or not yet",
+            "position": 14606,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The decisive facts and costs",
+            "position": 19929,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Fabric: the biggest single lever",
+            "position": 19967,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Heat pumps can work, but sizing and emitters change",
+            "position": 26855,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Upfront costs and grants",
+            "position": 31988,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Running costs and payback",
+            "position": 37037,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Risks, caveats and what could change the answer",
+            "position": 40978,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "A practical decision checklist",
+            "position": 48413,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 60364,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 14,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "What does installation involve, how long does it take and what disruption should homeowners expect?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 997,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1142,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2723,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The direct answer: a design job before it is a building job",
+            "position": 4729,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The sequence, stage by stage",
+            "position": 8558,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What drives duration and disruption",
+            "position": 14461,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the evidence shows — and what it does not",
+            "position": 18176,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What varies by household or case",
+            "position": 24296,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Practical next steps and caveats",
+            "position": 30901,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 36229,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "What grants and financial support are available for heat pumps in the UK in 2026?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 833,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 4613,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 4758,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The direct answer: who gets what in 2026",
+            "position": 6612,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How the money reaches a homeowner—and what drives the amount",
+            "position": 16850,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the official and independent evidence says",
+            "position": 26829,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What varies by household and what the grant does not cover",
+            "position": 37303,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Risks, caveats and what could change the answer",
+            "position": 46649,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Practical next steps and caveats",
+            "position": 54737,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 66135,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

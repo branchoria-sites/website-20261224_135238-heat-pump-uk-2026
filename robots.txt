@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://branchoria-sites.github.io/website-20261224_135238-heat-pump-uk-2026/sitemap.xml

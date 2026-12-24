@@ -1,0 +1,24 @@
+{
+  "kind": "duplicate_meta_description_report",
+  "problem": null,
+  "records_considered": 8,
+  "descriptions_present": 8,
+  "descriptions_absent_or_short": 0,
+  "within_scope_duplicate_groups": [
+    {
+      "scope": "brief-20261224-heat-pump-2026",
+      "description": "an explainer page for uk homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
+      "count": 4,
+      "pages": [
+        "/costs-and-payback/",
+        "/how-heat-pumps-work/",
+        "/installation-process/",
+        "/what-grants-and-financial-support/"
+      ]
+    }
+  ],
+  "across_scope_duplicate_groups": [],
+  "within_scope_duplicate_count": 1,
+  "across_scope_duplicate_count": 0,
+  "site_id": "brief-20261224-heat-pump-2026"
+}

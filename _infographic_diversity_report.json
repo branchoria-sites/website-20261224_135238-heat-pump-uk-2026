@@ -1,0 +1,190 @@
+{
+  "generated_at_utc": "2026-12-24T13:42:15.042645Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 7,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "choosing_a_heat_pump_for_a_typical_54fd28_index",
+      "title": "choosing a heat pump for a typical UK home in 2026: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "choosing_a_heat_pump_for_a_typical_54fd28",
+      "title": "Choosing a Heat Pump for a Typical UK Home in 2026",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "grid_stats",
+        "cards_grid"
+      ],
+      "roles": [
+        "chronology",
+        "data",
+        "summary"
+      ],
+      "titles": [
+        "Five Checks Before Heat Pump Signing",
+        "Air Source Installation Financials 2026",
+        "Heat Pump Technology Types"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.25,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+      "title": "Air source vs ground source heat pumps: which suits a typical UK home?",
+      "infographic_count": 3,
+      "templates": [
+        "comparison_columns",
+        "diverging_bars",
+        "process_pipeline"
+      ],
+      "roles": [
+        "comparison",
+        "data",
+        "process"
+      ],
+      "titles": [
+        "Air vs Ground Source Heat Pumps",
+        "UK Heat Pump Efficiency Metrics",
+        "Heat Pump Installation Readiness"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.286,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+      "title": "How does a heat pump work?",
+      "infographic_count": 3,
+      "templates": [
+        "process_steps",
+        "versus",
+        "list_vertical"
+      ],
+      "roles": [
+        "process",
+        "comparison",
+        "summary"
+      ],
+      "titles": [
+        "Four Stages of UK Heat Pump Cycles",
+        "Air Source vs Ground Source System Specs",
+        "Variables for UK Home Heating Performance"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.1,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+      "title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?",
+      "infographic_count": 3,
+      "templates": [
+        "pyramid_levels",
+        "timeline_history",
+        "quadrant"
+      ],
+      "roles": [
+        "taxonomy",
+        "chronology",
+        "comparison"
+      ],
+      "titles": [
+        "2026 Heat Pump Installation Types",
+        "Preparing for Heat Pump Installation",
+        "Boiler vs Heat Pump Costs"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.5,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+      "title": "Is a heat pump suitable for an older or poorly insulated UK home?",
+      "infographic_count": 3,
+      "templates": [
+        "myth_facts",
+        "hub_ring",
+        "process_chevrons"
+      ],
+      "roles": [
+        "myth_busting",
+        "other",
+        "process"
+      ],
+      "titles": [
+        "Three Strategic Routes for Older Homes",
+        "Heat Pump Efficiency Drivers",
+        "Fabric Improvement Priority Hierarchy"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+      "title": "What does installation involve, how long does it take and what disruption should homeowners expect?",
+      "infographic_count": 1,
+      "templates": [
+        "timeline_chain"
+      ],
+      "roles": [
+        "chronology"
+      ],
+      "titles": [
+        "UK Heat Pump Installation Key Stages"
+      ],
+      "role_diversity_count": 1,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+      "title": "What grants and financial support are available for heat pumps in the UK in 2026?",
+      "infographic_count": 3,
+      "templates": [
+        "fact_box_sidebar",
+        "tree_map",
+        "tug_of_war"
+      ],
+      "roles": [
+        "summary",
+        "taxonomy",
+        "other"
+      ],
+      "titles": [
+        "UK Regional Heat Pump Grants",
+        "Boiler Upgrade Scheme Funding Tiers",
+        "Heat Pump Adoption Barrier Trade offs"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.222,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

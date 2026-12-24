@@ -1,0 +1,636 @@
+---
+level: 2
+basename: choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331
+parent_basename: choosing_a_heat_pump_for_a_typical_54fd28
+child_basenames: []
+sibling_basenames:
+- choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618
+- choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54
+- choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a
+- choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b
+- choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9
+tags:
+- choosing-a-heat-pump-for-a-typical-uk-home-in-2026
+- installation-process
+keywords:
+- choosing-a-heat-pump-for-a-typical-uk-home-in-2026
+- installation-process
+affiliate_category: choosing-a-heat-pump-for-a-typical-uk-home-in-2026
+show_ads: true
+description: An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...
+hero_summary: An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that answers 'What does installation involve, how long does it take and what disruption should homeowners expect?' as part of a guide to choosing a heat pump for a typical UK home in 2026.
+layout: default
+permalink: /installation-process/
+sidebar_expanded_urls:
+- /choosing-a-heat-pump-for-a-typical-uk/
+nav_short_title: Installation process
+title: What does installation involve, how long does it take and what disruption should homeowners expect?
+title_full: What does installation involve, how long does it take and what disruption should homeowners expect? | UK Heat Pump Guide 2026
+display_title_short: Installation process
+display_title: Installation process
+heading_title: What does installation involve, how long does it take and what disruption should homeowners expect?
+page_heading_title: What does installation involve, how long does it take and what disruption should homeowners expect?
+infographic_count: 1
+site_visual_identity: verdant-field
+site_visual_identity_confidence: high
+planned_sections:
+- The direct answer on What does installation involve, how long does it take and what disruption should homeowners expect
+- How it works and what drives the numbers
+- What the evidence and official sources show
+focal_unit_type: mechanism
+topic_lens: mechanism
+topic_granularity: pillar
+search_intent: informational
+content_role: evidence_explainer
+page_shape: standard_research
+page_shape_version: adaptive_shape_v1
+output_language: English
+lang: en
+locale: en
+text_direction: ltr
+ui_strings:
+  home: Home
+  overview: Overview
+  overview_prefix: 'Overview:'
+  contents: Contents
+  contents_page_description: 'Browse the full structured index of {site}: every report, guide, and topic page in one place.'
+  all_rights_reserved: All rights reserved.
+  close: Close
+  open_contents: Open contents
+  close_contents: Close contents
+  citation_meta_published: 'Published: {text}'
+  citation_meta_accessed: 'Accessed: {text}'
+  citation_view_source: 'View source: {text}'
+  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_open_source_on: Open source on {text}.
+  show_appearance_settings: Show appearance settings
+  appearance_menu_moved_here: The appearance menu has moved here.
+  appearance: Appearance
+  text: Text
+  small: Small
+  standard: Standard
+  large: Large
+  width: Width
+  wide: Wide
+  theme: Theme
+  automatic: Automatic
+  light: Light
+  dark: Dark
+  quick_navigation: Quick navigation
+  parent: Parent
+  search: Search
+  outline: Outline
+  breadcrumb: Breadcrumb
+  within: Within
+  page_highlights: Page highlights
+  key_sections: Key sections
+  inside_this_report: On this page
+  open_report_preview_image: Open preview image
+  page_outline: Page outline
+  jump: Jump
+  jump_by_section: Jump by section
+  on_this_page: On this page
+  expand_all: Expand all
+  collapse_all: Collapse all
+  jump_to_endnotes: Jump to endnotes
+  endnotes_summary_noun_references: references
+  endnotes_summary_noun_endnotes: endnotes
+  endnotes_summary_all_template: Showing all {count} {noun}.
+  endnotes_summary_partial_template: Showing first {visible} of {total} {noun}.
+  endnotes_show_fewer: Show fewer references
+  endnotes_show_more_template: Show {count} more references
+  back_to_top: Back to top
+  search_page_noscript_notice: Search needs JavaScript in this browser, so no results appear here. Every page on this site is published regardless - use the index below to browse.
+  topic_tree: Topic Tree
+  follow_this_branch: Follow this branch
+  parent_topic: Parent topic
+  peer_reports: Related pages
+  child_reports: More on this topic
+  more_in_sidebar: more in sidebar
+  close_page_outline_panel: Close page outline panel
+  topic_tree_navigation: Topic tree navigation
+  search_this_branch: Search
+  search_reports_in_this_branch: Search title, summary, or page text...
+  clear: Clear
+  expand_section: Expand section
+  collapse_section: Collapse section
+  open_report: Read more
+  open_topic: Open topic
+  open_subtopic: Open subtopic
+  open_child_report: Open page
+  children_label: pages
+  branches_label: branches
+  child_reports_under_prefix: Pages under
+  subtopics_under_prefix: Subtopics under
+  primary_navigation: Primary
+  footer_navigation: Footer navigation
+  site_summary: Site summary
+  topic_guide: Topic guide
+  navigate: Navigate
+  browse_reports: Browse pages
+  main_topic: Main topic
+  quick_links: Quick links
+  footer_main_topic_intro: Start with the main overview, then explore the related pages.
+  footer_quick_links_intro: Jump straight into the overview pages that anchor this collection.
+  how_to_use_this_site: How to use this site
+  use_this_site: Use this site
+  footer_use_this_site_copy: Start on the homepage. Use Search pages to search the collection, and open Topics or Outline when you want extra navigation.
+  built_for_long_form_topic_maps_and_report_collections: Built for long-form topic maps and article collections.
+  affiliate_and_ai_disclosure: Affiliate & AI Disclosure
+  footer_ai_and_affiliate_disclosure: Pages are researched and written with AI assistance and may contain errors. Some outbound links may earn {brand} a commission.
+  learn_more: Learn more.
+  restore_page_outline: Restore page outline
+  restore_contents: Restore contents
+  page_outline_moved_here: The page outline has moved here.
+  contents_panel_moved_here: The contents panel has moved here.
+  switch_theme: Switch theme
+  follow_the_branches_from_overview_topics_to_focused_reports: Start with the overview, then follow the sections that match your goal
+  browse_the_overview_branch_reports_and_focused_explainers: Browse the overview, major sections, and focused guides.
+  research_map: Research Map
+  research_map_single_topic_description: A practical guide to {topic}, from the main overview to focused routes through the topic.
+  research_map_multi_topic_description: Browse the main routes through the research across major topics and focused guides.
+  research_map_default_description: Browse the main routes through the research from overview pages to focused guides.
+  research_map_site_identity_description: Browse the main routes through {site}, across major topics and focused guides.
+  research_structure: Research Structure
+  branch_explorer: Branch Explorer
+  visual_hierarchy: Visual hierarchy
+  cluster_focus_path: Cluster focus path
+  active_branch: Active branch
+  website_contents: All pages
+  vertical_mode: Vertical
+  topics: Topics
+  sources: sources
+  social_image_downloaded: Image download started
+  share_unavailable: Sharing unavailable; link copied
+  share_page: Share
+  share_opened: Share dialog opened
+  search_this_page_empty_hint: Type to search this page.
+  search_this_page: Search this page
+  search_site_placeholder: Search title, summary, or page text...
+  search_results_count_template: '{count} results'
+  search_panel_title: Search
+  search_kind_section_title: Section title
+  search_kind_relevant_snippet: Relevant snippet
+  search_kind_page_title: Page title
+  search_kind_page_summary: Summary of page
+  search_kind_page_location: Page location
+  search_empty_hint: Type to search every page on this site.
+  search_all_pages: Search all pages
+  report_details: Report details
+  report_actions: Report actions
+  published_date: Published
+  print_save: Print / save
+  open_search: Open search
+  no_search_this_page_results: No sections on this page match this search.
+  no_search_results: No pages match this search.
+  link_copied: Link copied
+  graphics: graphics
+  footer_capture_submit: Subscribe
+  footer_capture_heading: Get the briefing
+  footer_capture_email_label: Email address
+  footer_capture_copy: One short email when new research is published. No spam, unsubscribe anytime.
+  footer_capture_consent: By subscribing you agree to the privacy policy.
+  explore_another_branch: Explore another branch
+  embed_consent_play_label: 'Play video: {title}'
+  embed_consent_note: Play loads YouTube only after you consent.
+  download_social_image: Download image
+  copy_link: Copy link
+  copy_failed: Copy failed
+  consent_reject: Reject
+  consent_banner_message: This site uses cookies for audience measurement and ads. Choose Accept to allow them, or Reject to continue without them.
+  consent_accept: Accept
+  close_search: Close search
+  cite_page: Cite page
+  citation_copied: Citation copied
+  preview_branch: Preview branch
+  hover_preview: Hover preview
+  selected_branch: Selected branch
+  pinned_branch: Pinned branch
+  previewing_focus_selected_template: Previewing {focus} while {selected} stays selected.
+  vertical_selected_branch_hint: Tap another branch to switch the selection, or open a page from this branch.
+  horizontal_pinned_branch_hint: Click another branch to pin it, or hover to preview without leaving this branch.
+  vertical_branch_card_hint: Tap a branch card to open its subtopics here.
+  horizontal_branch_card_hint: Hover to preview a branch, then click to pin it in place.
+  pin_branch: Pin Branch
+  back_to_pinned: Back to Pinned
+  back_to_overview: Back to Overview
+  related_reports: Related pages
+  closest_reports: More in this section
+  further_reading: Further Reading
+  open_on_youtube: Open on YouTube
+  topic_tree_site_title_suffix: Topic Tree
+  research_topic_tree: Research Topic Tree
+  site_description_single_topic: Practical guides on {topic}, organized for fast browsing and comparison.
+  site_description_default: Practical guides organized for fast browsing and comparison.
+  test_views: Test views
+  compare_test_views_hint: Compare Auto, Cluster, and Catalog only when you want to inspect alternate homepage layouts.
+  current: Current
+  homepage_view_options: Homepage view options
+  auto_mode: Auto
+  cluster_mode: Tree view
+  catalog_mode: Catalog
+  topic_view: Topic view
+  cycle_homepage_test_view: Cycle homepage test view
+  home_mode_switcher_note: Use QA mode to compare alternate homepage layouts before publishing.
+  scope: Scope
+  search_reports: Search pages
+  search_topic_branch_or_keyword: Search topic, branch, or keyword...
+  no_report_pages_generated: No pages were generated in this run.
+  further_reading_kicker: Amazon book picks
+  further_reading_intro_with_topic: Books and field guides related to {topic}.
+  further_reading_intro_default: Books and field guides related to this page.
+  further_reading_intro_suffix: Use these as the next step if you want deeper reading beyond the article.
+  further_reading_author_prefix: By
+  further_reading_open_book: Open {title} on Amazon
+  further_reading_cover_placeholder: Book
+  further_reading_book_cta: See on Amazon
+  further_reading_browse_more: Browse more on Amazon
+  further_reading_disclosure: As an Amazon Associate I earn from qualifying purchases.
+  further_reading_fallback_intro: No matched book cards were available for {topic}, so this fallback keeps a direct Amazon reading path visible.
+  further_reading_search_primary: Topical books
+  further_reading_search_secondary: Related search
+  further_reading_search_desc: Browse books, explainers and reference titles related to this topic.
+  further_reading_search_cta: Search Amazon
+  youtube_duration_aria: Video length {text}
+  youtube_meta_around: around {text}
+  youtube_meta_channel: 'Channel: {text}'
+  youtube_meta_length: 'Length: {text}'
+  youtube_meta_uploaded: 'Uploaded: {text}'
+  youtube_meta_views: 'Views: {text}'
+  skip_to_content: Skip to content
+  video_media_heading: 'Watch: the video evidence'
+  video_media_intro: Each clip was checked against YouTube before publication. The player loads only when you press play.
+  youtube_unit_hour: hour
+  youtube_unit_hours: hours
+  youtube_unit_minute: minute
+  youtube_unit_minutes: minutes
+  youtube_unit_second: second
+  youtube_unit_seconds: seconds
+  about: About
+  affiliate_program_disclosure: Affiliate program disclosure
+  contact: Contact
+  consent_aria_label: Cookie consent
+  home_browse_or_search: Browse or search
+  home_recommended_starts: Recommended starts
+  home_start_here: Start here
+  home_starting_points_aria_label: Homepage starting points
+  map_focus_region_aria_label: Focus map on {region}
+  map_loading_status: Loading map…
+  map_open_file_cta: Open file
+  map_regions_aria_label: Map regions
+  map_source_label: Map source
+  no_searchable_characters: No results - your search had no searchable characters.
+  privacy_policy: Privacy Policy
+  terms: Terms
+  affiliate_disclosure_amazon: As an Amazon Associate I earn from qualifying purchases.
+  affiliate_disclosure_amazon_ebay: Amazon and eBay links on this page may earn a commission through their respective partner programmes.
+  affiliate_disclosure_ebay: Some eBay links on this page may earn a commission through the eBay Partner Network.
+  affiliate_disclosure_editorial: This curated list is editorial only; no affiliate channel is configured.
+  ebay_browse_cta: Browse more on {domain}
+  ebay_browse_cta_static: Browse more on eBay
+  ebay_cta_browse_similar: Browse similar on eBay
+  ebay_cta_browse_similar_domain: Browse similar on {domain}
+  ebay_cta_check_price: Check current price
+  ebay_cta_see_similar: See similar listings
+  ebay_cta_view_listing: View listing on eBay
+  ebay_disclosure: Example items shown for inspiration; availability and pricing can change. {brand} may earn a commission if you purchase through outbound eBay links.
+  ebay_kicker_current: Current eBay listing
+  ebay_kicker_example: Example eBay result
+  ebay_kicker_related: Related eBay result
+  ebay_market_aria_label: Choose eBay shop location
+  ebay_market_label: Shop location
+  ebay_market_using: Using
+  ebay_search_button: Browse eBay
+  ebay_section_intro: Marketplace listing ideas related to this topic.
+  ebay_section_intro_collector: Collector-focused marketplace searches for second-hand merch, bundles, and display-ready finds related to this topic.
+  ebay_section_intro_coverage: Topic-anchored marketplace searches for visual, collectible, or second-hand items related to this page.
+  ebay_section_intro_examples: Example marketplace items related to this page. Use the search link to explore similar finds on eBay.
+  ebay_section_intro_validated: Live-tested eBay searches with available results related to this page.
+  ebay_section_kicker: eBay marketplace picks
+  ebay_section_title: Marketplace Finds
+  ebay_section_title_collector: Collector Marketplace Finds
+  ebay_section_title_samples: Marketplace Samples
+  ebay_selected_from: Selected from
+  ebay_selected_on: 'on'
+  ebay_seller_prefix: 'Seller: {name}'
+  ebay_ships_from_prefix: 'Located in: {place}'
+  offer_freshness_kicker_stale: Earlier eBay listing
+  offer_freshness_kicker_unproven: eBay listing (price unverified)
+  offer_freshness_kicker_expired: Expired eBay listing
+  offer_freshness_action_check_price: Check current price on eBay
+  offer_freshness_action_see_similar: See similar listings on eBay
+  lead_form_heading: Get the research digest
+  lead_form_copy: One short email when new material is published. No spam, unsubscribe anytime.
+  lead_form_email_label: Email address
+  lead_form_intent_label: What best describes you?
+  lead_form_submit: Request updates
+  lead_form_consent: By subscribing you agree to the privacy policy.
+  network_home: Network home
+  topic_index_buckets: Topic index buckets
+  search_page_description: 'Search every page on this site: titles, summaries, and full text.'
+  atlas_interest_title: Atlas — notify me
+  atlas_interest_copy: The archive's subject index is being rebuilt as a browsable atlas. Leave an address if you want to be told when it opens.
+  not_found_title: Page not found
+  not_found_description: The page you were looking for does not exist or may have moved.
+  not_found_home: Go to the homepage
+  not_found_contents: Browse the full site index
+  home_stat_shape: Shape
+  home_stat_pages: Pages
+  home_stat_depth: Depth
+  home_stat_widest_layer: Widest layer
+  home_stat_main_branches: Main branches
+  home_stat_major_sections: Major sections
+  levels_label: levels
+  items_label: items
+  sections_label: sections
+  hierarchy_level_topic: Topic
+  hierarchy_level_section: Section
+  hierarchy_level_page: Page
+  topic_index_all_topics: All Topics
+  topic_index_description_fallback: Focused pages that expand on {topic}.
+  topic_index_description_guide: Guide to sub-topic pages of {topic}, covering {listing}.
+  topic_index_listing_and: and
+  topic_index_listing_and_more: and more
+  outline_hub_topic_hub: Topic Hub
+  outline_hub_intro: This page is a generated topic hub. Explore the related pages below.
+  outline_hub_subtopic_pages: Subtopic Pages
+  outline_hub_empty: No subtopic pages are currently available.
+  archival_panel_label_document: Original document
+  archival_panel_label_map: Archive map
+  archival_panel_label_person: Person
+  archival_panel_label_place: Place
+  archival_panel_label_default: Archive evidence
+  archival_panel_rights_fallback: Rights information
+  archival_panel_explanation_fallback: Authentic source material related to {title}.
+  archival_panel_view_original: View original record
+  archival_source_entry_label: 'Source for page image:'
+  archival_source_entry_title_fallback: Authentic page image
+  archival_source_entry_rights_fallback: Rights statement on source record
+  home_hierarchy_note_intro: Scan the main sections visually.
+  home_hierarchy_note_smaller: Smaller branches stay expanded so you can scan them without opening a secondary view.
+  home_hierarchy_note_overflow: '{count} items may fold into a focused view on smaller layouts.'
+  home_hierarchy_note_denser: Denser branches may fold into a focused view on smaller layouts.
+  page_description_fallback: Exploring {title} within the context of {topic}.
+  map_panel_title_phrase: Explore {phrase} {unit}
+  map_panel_title_collection: Explore the collection {unit}
+  map_panel_title_by_location: Explore the collection by location
+  map_panel_unit_worldwide: worldwide
+  map_panel_unit_by_state: by state
+  map_panel_unit_by_province: by province
+  map_panel_unit_by_county: by county
+  map_panel_unit_by_department: by department
+  map_panel_unit_by_region: by region
+  country_map_panel_copy: Use the map to explore a country file, or browse the full country list.
+  country_map_browse_label: Browse all countries
+  country_map_label: Interactive country map
+  country_map_fallback_summary: Open this country file from the map.
+  home_static_index_teaser_relation: Part of the {parent} index.
+  us_state_map_panel_copy: Use the map to explore a state file, or browse the full state list.
+  us_state_map_browse_label: Browse all states
+  us_state_map_label: Interactive USA states map
+  us_state_map_fallback_summary: Open this state file from the map.
+  canadian_province_map_panel_copy: Use the map to explore a province or territory file, or browse the full list.
+  canadian_province_map_browse_label: Browse all provinces and territories
+  canadian_province_map_label: Canadian provinces and territories map
+  canadian_province_map_fallback_summary: Open this province or territory file from the map.
+  italy_region_map_panel_copy: Use the map to explore an Italian region file, or browse the full region list.
+  italy_region_map_browse_label: Browse all regions
+  italy_region_map_label: Italian regions map
+  italy_region_map_fallback_summary: Open this Italian region file from the map.
+  germany_state_map_panel_copy: Use the map to explore a German state file, or browse the full state list.
+  germany_state_map_browse_label: Browse all states
+  germany_state_map_label: German states map
+  germany_state_map_fallback_summary: Open this German state file from the map.
+date: '2026-12-24 13:33:55'
+last_modified_at: '2026-12-24 13:33:55'
+parent_title: UK Heat Pump Guide 2026
+parent_permalink: /choosing-a-heat-pump-for-a-typical-uk/
+parent_nav_short_title: UK Heat Pump Guide 2026
+parent_heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
+ancestor_links:
+- basename: choosing_a_heat_pump_for_a_typical_54fd28
+  title: UK Heat Pump Guide 2026
+  permalink: /choosing-a-heat-pump-for-a-typical-uk/
+  short_title: UK Heat Pump Guide 2026
+  heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
+breadcrumb_links:
+- basename: choosing_a_heat_pump_for_a_typical_54fd28
+  title: UK Heat Pump Guide 2026
+  permalink: /choosing-a-heat-pump-for-a-typical-uk/
+  short_title: UK Heat Pump Guide 2026
+  heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
+sibling_links:
+- basename: choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618
+  title: Air vs ground source | Choosing a Heat Pump for a Typical UK Home in 2026
+  permalink: /air-source-vs-ground-source-heat-pumps/
+  short_title: Air vs ground source
+  heading_title: 'Air source vs ground source heat pumps: which suits a typical UK home?'
+- basename: choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a
+  title: Costs and payback | Choosing a Heat Pump for a Typical UK Home in 2026
+  permalink: /costs-and-payback/
+  short_title: Costs and payback
+  heading_title: How much does it cost to buy, install and run a heat pump in the UK in 2026?
+- basename: choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9
+  title: Grants and support | Choosing a Heat Pump for a Typical UK Home in 2026
+  permalink: /what-grants-and-financial-support/
+  short_title: Grants and support
+  heading_title: What grants and financial support are available for heat pumps in the UK in 2026?
+- basename: choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54
+  title: How heat pumps work | Choosing a Heat Pump for a Typical UK Home in 2026
+  permalink: /how-heat-pumps-work/
+  short_title: How heat pumps work
+  heading_title: How does a heat pump work?
+- basename: choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b
+  title: Suitability for older homes | Choosing a Heat Pump for a Typical UK Home in 2026
+  permalink: /suitability-for-older-homes/
+  short_title: Suitability for older homes
+  heading_title: Is a heat pump suitable for an older or poorly insulated UK home?
+branch_preview_limit: 99
+up_link:
+  basename: choosing_a_heat_pump_for_a_typical_54fd28
+  title: choosing a heat pump for a typical UK home in 2026
+  permalink: /choosing-a-heat-pump-for-a-typical-uk/
+  short_title: choosing a heat pump for a typical UK home in 2026
+  heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
+toc_items:
+- level: 2
+  text: Introduction
+  id: introduction
+- level: 2
+  text: 'The direct answer: a design job before it is a building job'
+  id: the-direct-answer-a-design-job-before-it-is-a-building-job
+- level: 2
+  text: The sequence, stage by stage
+  id: the-sequence-stage-by-stage
+- level: 2
+  text: What drives duration and disruption
+  id: what-drives-duration-and-disruption
+- level: 2
+  text: What the evidence shows — and what it does not
+  id: what-the-evidence-shows--and-what-it-does-not
+- level: 2
+  text: What varies by household or case
+  id: what-varies-by-household-or-case
+- level: 2
+  text: Practical next steps and caveats
+  id: practical-next-steps-and-caveats
+- level: 2
+  text: Endnotes
+  id: endnotes
+has_inline_related_reports_panel: true
+branch_nav_suppressed: false
+prev_link:
+  basename: choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54
+  title: How heat pumps work | Choosing a Heat Pump for a Typical UK Home in 2026
+  permalink: /how-heat-pumps-work/
+  short_title: How heat pumps work
+  heading_title: How does a heat pump work?
+next_link:
+  basename: choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b
+  title: Suitability for older homes | Choosing a Heat Pump for a Typical UK Home in 2026
+  permalink: /suitability-for-older-homes/
+  short_title: Suitability for older homes
+  heading_title: Is a heat pump suitable for an older or poorly insulated UK home?
+header:
+  og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331-overview-social-c501357595.jpg
+  preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331-overview.webp
+  preview_image_width: 1344
+  preview_image_height: 768
+  hero_media_suppressed: true
+image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331-overview-social-c501357595.jpg
+share_hook: What the evidence and official sources show
+social_card_layout: image
+social_image_alt: Preview card for "What does installation involve, how long does it take and what disruption should homeowners expect?", with the selected article image beside the title.
+---
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+
+<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=6 grounding=retrieved citations=from-retrieved-sources endpoint=https://api.beatapi.io/v1 -->
+
+Related pages in this guide: [How heat pumps work]({{ 'how-heat-pumps-work/' | relative_url }}) and [Costs and payback]({{ 'costs-and-payback/' | relative_url }}).
+
+
+
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331-overview.webp" | relative_url }}" alt="Overview image for Installation process" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+
+
+
+<!-- HIERARCHY_NAV_START -->
+
+<aside class="related-reports" aria-label="Related pages">
+<h2>Follow this branch</h2>
+<div class="related-reports-grid">
+<section class="related-reports-section related-reports-section-closest">
+<h3>More in this section</h3>
+<ul>
+<li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which suits a typical UK home?</span></a></li>
+<li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Is a heat pump suitable for an older or poorly insulated UK home?</span></a></li>
+<li><a href="{{ '/how-heat-pumps-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How heat pumps work</span><span class="article-branch-link-heading">How does a heat pump work?</span></a></li>
+<li><a href="{{ '/what-grants-and-financial-support/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants and support</span><span class="article-branch-link-heading">What grants and financial support are available for heat pumps in the UK in 2026?</span></a></li>
+<li><a href="{{ '/costs-and-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Costs and payback</span><span class="article-branch-link-heading">How much does it cost to buy, install and run a heat pump in the UK in 2026?</span></a></li>
+</ul>
+</section>
+</div>
+</aside>
+<!-- HIERARCHY_NAV_END -->
+
+## Introduction {#introduction}
+
+Installing [a heat pump]({{ 'suitability-for-older-homes/' | relative_url }}) in a typical UK home is a bigger job than swapping one boiler for another, but it is a defined sequence rather than an open-ended building project. In outline: an installer surveys the property, calculates heat loss, designs the system, positions an outdoor unit, fits or adapts the heat pump indoors, checks or replaces radiators, adds or reconfigures a hot-water cylinder, makes electrical and pipework connections, then commissions and hands over in a single visit or over a few days depending on scope. Axiom Eco Homes puts it plainly: heat pumps “don't suit every home, and the install is more involved than a boiler change”<span class="citation-chip-wrap"><a class="citation-chip" href="https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Air Source Heat Pumps UK Guide 2026 \&#124; Axiom Eco Homes.">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Air Source Heat Pumps UK Guide 2026 \&#124; Axiom Eco Homes.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. The disruption scales with how much of the heat-distribution system has to change. The evidence available to this guide is much stronger on *what* installation involves and *why* quality matters than on precise day-counts, so where durations are not independently sourced this page says so rather than quoting a figure.
+
+This page sits within our wider guide to [choosing a heat pump for a typical UK home in 2026]({{ 'choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}). For the technology behind the work, see [how a heat pump works]({{ 'how-heat-pumps-work/' | relative_url }}); for the budget, see [costs and payback]({{ 'costs-and-payback/' | relative_url }}).
+
+## The direct answer: a design job before it is a building job {#the-direct-answer-a-design-job-before-it-is-a-building-job}
+
+The most important thing to understand about installation is that the physical work is the second half of the job. The first half is a survey and design stage that determines how much disruption follows. The Independent’s buyer’s guide makes the point that the right system depends on the size and heat loss of the property, its insulation, the existing heating system and the budget<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.independent.co.uk/home-improvement/best-heat-pumps-uk-b3064163.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: Best heat pumps in the UK: Installation, price and efficiency compared \&#124; The Independent.">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Best heat pumps in the UK: Installation, price and efficiency compared \&#124; The Independent.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Which? adds that cost varies according to the size of the heat pump and any extra work needed in the home, and that this “should be assessed by an expert before you begin, so you know exactly what's needed and how much it will cost”<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Air source heat pump costs and savings \&#124; Which?.">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Air source heat pump costs and savings \&#124; Which?.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
+
+Heat Pump HQ’s 2026 suitability checklist describes what an installer is actually checking: insulation, heat-loss surveys, radiators, hot water, outdoor space, planning rules and noise<span class="citation-chip-wrap"><a class="citation-chip" href="https://heatpumphq.co.uk/blog/is-my-home-suitable-for-a-heat-pump/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: Is My Home Suitable for a Heat Pump? UK Guide 2026 \&#124; Heat Pump HQ.">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Is My Home Suitable for a Heat Pump? UK Guide 2026 \&#124; Heat Pump HQ.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Those checks are the installation plan in embryo. A job that looks like “one outdoor unit and a connection” can turn into radiator replacements, new pipework and a cylinder relocation once the survey is done, and that is the main reason two properties with the same heat pump model can see very different timescales and levels of mess.
+
+
+
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331-Illustration-1-dark.svg" | relative_url }}" alt="UK Heat Pump Installation Key Stages" data-theme-src-dark="{{ "/assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331-Illustration-1-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331-Illustration-1-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 1</span><span class="article-media-caption-text">UK Heat Pump Installation Key Stages</span></figcaption></figure>
+
+## The sequence, stage by stage {#the-sequence-stage-by-stage}
+
+**1. Survey, heat-loss calculation and design.** This is the stage homeowners most often skip when comparing quotes, and the one that most affects everything after. The design should establish the heat loss room by room, the flow temperature the system will run at, the output each radiator can deliver at that temperature, and the hot-water requirement<span class="citation-chip-wrap"><a class="citation-chip" href="https://heatpumphq.co.uk/blog/is-my-home-suitable-for-a-heat-pump/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: Is My Home Suitable for a Heat Pump? UK Guide 2026 \&#124; Heat Pump HQ.">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Is My Home Suitable for a Heat Pump? UK Guide 2026 \&#124; Heat Pump HQ.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Ask to see the heat-loss figures and the radiator schedule, not just a unit size.
+
+**2. Site the outdoor unit.** An [air source]({{ 'air-source-vs-ground-source-heat-pumps/' | relative_url }}) heat pump needs an outdoor position with enough clear space for airflow, and ambient air accessibility is precisely why air source units are the most common type<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Air_source_heat_pump" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Air source heat pump \&#124; Wikipedia.">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Air source heat pump \&#124; Wikipedia.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. In practice this means deciding between a wall bracket, a ground slab or a plinth, checking noise and distances, and confirming planning or permitted development position. Access for installation matters as much as the final location: a unit that is easy to service is easier to install.
+
+**3. Internal works: heat pump, cylinder, pipework.** The indoor work depends on what exists. A home with a suitable cylinder and generous pipework needs less intervention than one with a combi boiler, small-bore pipework and nowhere to put a cylinder. This is where radiator changes, cylinder changes and pipework alterations are decided — and where most of the disruption in a typical job comes from.
+
+**4. Electrical work.** An outdoor unit and its controls need a suitable supply. Where the existing supply or consumer unit is marginal, electrical work adds time and cost; this is one of the reasons a quote can look different from a headline price<span class="citation-chip-wrap"><a class="citation-chip" href="https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Air Source Heat Pumps UK Guide 2026 \&#124; Axiom Eco Homes.">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Air Source Heat Pumps UK Guide 2026 \&#124; Axiom Eco Homes.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
+
+**5. Commissioning and handover.** Commissioning is not a formality. Which? notes that homeowners considering a heat pump need to understand a system that maintains a steady, consistent temperature rather than delivering quick, high-heat bursts like a boiler<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.eonnext.com/blog/my-home-is-not-insulated-can-i-get-a-heat-pump" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: My home isn&#x27;t insulated: can I still get a heat pump? \&#124; E.ON Next.">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">My home isn&#x27;t insulated: can I still get a heat pump? \&#124; E.ON Next.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Proper commissioning includes setting the weather compensation curve, balancing the radiators, checking controls and explaining to the household how the system is meant to be run. Heat Geek warns that installation quality has not always kept pace with demand as the UK market has grown<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.heatgeek.com/heat-pump-guide-2026" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: Complete Heat Pump Guide 2026 \&#124; Heat Geek.">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Complete Heat Pump Guide 2026 \&#124; Heat Geek.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>, which is a fair warning that a hurried handover is a false economy.
+
+
+
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/xi6SLXByy_Q" title="Heatpumps showdown for UK homes." loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=xi6SLXByy_Q" target="_blank" rel="noopener noreferrer">Heatpumps showdown for UK homes.</a></p><p class="youtube-embed-meta">Channel: Nano Tech Travel Review</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=xi6SLXByy_Q" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=xi6SLXByy_Q">Open on YouTube</a></p></div></div></div>
+
+## What drives duration and disruption {#what-drives-duration-and-disruption}
+
+Duration is driven less by the heat pump than by the scope around it. Four factors dominate:
+
+- **Whether the emitters stay.** Keeping existing radiators is the fastest route; replacing or adding radiators room by room is the main source of internal disruption.
+- **Whether a cylinder is installed or moved.** A combi-to-cylinder conversion involves new hot-water storage and associated pipework; a home that already has a cylinder may need far less.
+- **Electrical upgrades.** A marginal supply or a packed consumer unit can add a discrete task and a discrete wait.
+- **Ground source civil works.** Ground source systems need buried pipework and more outdoor space, and their setup and installation requirements differ from air source systems<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.edfenergy.com/energywise/ground-source-vs-air-source-heat-pumps" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: Ground Source vs Air Source Heat Pumps – Which is Best for You \&#124; EDF.">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Ground Source vs Air Source Heat Pumps – Which is Best for You \&#124; EDF.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. BoilerCentral separates ground source installation costs by horizontal versus vertical loop, which reflects how much the ground works vary<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[17] View source: Heat Pump Installation Costs 2026 \&#124; Latest UK Prices Guide \&#124; BoilerCentral.">[17]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Heat Pump Installation Costs 2026 \&#124; Latest UK Prices Guide \&#124; BoilerCentral.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
+
+**On the specific question of “how many days”: the sources available to this guide do not provide a robust, independent UK average installation duration.** Trade guides and installers commonly quote a range, but the range depends on the same four factors above and is quoted differently from job to job. Rather than repeating an unsourced number, the practical approach is to require a written schedule from each installer as part of the quote, and to ask specifically: how many days on site, which days will the heating and hot water be off, and which days will require access to every room.
+
+
+
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/hubp4eh-xxQ" title="Is a heat pump worth it in the UK?" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=hubp4eh-xxQ" target="_blank" rel="noopener noreferrer">Is a heat pump worth it in the UK?</a></p><p class="youtube-embed-meta">Channel: Wealth, Health &amp; Life with Seb</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=hubp4eh-xxQ" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=hubp4eh-xxQ">Open on YouTube</a></p></div></div></div>
+
+## What the evidence shows — and what it does not {#what-the-evidence-shows--and-what-it-does-not}
+
+The strongest evidence in this area is about **variety of real installations**, which is a better guide to disruption than a generic day-count. Which? has documented a spread of real UK installations, including an air source heat pump in a new-build in Aberystwyth, an air source conversion of a 1950s suburban semi in Cheshire, a hybrid heat pump in an 1890s tenement flat in Glasgow, an air-to-air heat pump in a top-floor London flat, and a ground source system in a detached, listed property in Dorset<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: What it&#x27;s really like to have a heat pump \&#124; Which?.">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">What it&#x27;s really like to have a heat pump \&#124; Which?.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. That list is itself the finding: the same technology produces very different projects depending on age, construction, tenure and space.
+
+The evidence is also consistent that **installation quality is a distinct variable from price**. Heat Geek’s 2026 guide notes the market has grown rapidly while installation quality has not always kept up<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.heatgeek.com/heat-pump-guide-2026" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: Complete Heat Pump Guide 2026 \&#124; Heat Geek.">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Complete Heat Pump Guide 2026 \&#124; Heat Geek.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Heat Pump HQ argues that in almost every UK property a heat pump can be made to work, but that in a meaningful minority the work required to get there is significant enough to change the decision<span class="citation-chip-wrap"><a class="citation-chip" href="https://heatpumphq.co.uk/blog/is-my-home-suitable-for-a-heat-pump/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: Is My Home Suitable for a Heat Pump? UK Guide 2026 \&#124; Heat Pump HQ.">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Is My Home Suitable for a Heat Pump? UK Guide 2026 \&#124; Heat Pump HQ.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. That is an installation point as much as a suitability point.
+
+What the evidence does **not** support is a confident claim that “a typical install takes X days.” The Independent’s buyer’s guide and Which?’s cost review both frame installation as something assessed per property rather than generalised<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: Air source heat pump costs and savings \&#124; Which?.">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Air source heat pump costs and savings \&#124; Which?.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Air source heat pump costs and savings \&#124; Which?.">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Air source heat pump costs and savings \&#124; Which?.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. The Daikin guide covers installation as part of the overall picture rather than giving a duration<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.daikin.co.uk/en_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: An in-depth guide to how a heat pump works \&#124; Daikin UK.">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">An in-depth guide to how a heat pump works \&#124; Daikin UK.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>, and the Energy Saving Trust’s consumer guides explain the system and the savings without publishing an installation timetable<span class="citation-chip-wrap"><a class="citation-chip" href="https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[14] View source: Heat pumps: how they work, costs and savings \&#124; Energy Saving Trust.">[14]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Heat pumps: how they work, costs and savings \&#124; Energy Saving Trust.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://energysavingtrust.org.uk/advice/air-source-heat-pumps/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: Air source heat pumps \&#124; Energy Saving Trust.">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Air source heat pumps \&#124; Energy Saving Trust.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Where an installer quotes a number of days, treat it as a plan to be written into the contract, not a national average.
+
+## What varies by household or case {#what-varies-by-household-or-case}
+
+**Air source versus ground source.** Air source needs an outdoor unit and its connections; ground source adds ground-loop works, which changes the disruption from internal to a mix of internal and garden or drilling activity<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.edfenergy.com/energywise/ground-source-vs-air-source-heat-pumps" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: Ground Source vs Air Source Heat Pumps – Which is Best for You \&#124; EDF.">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Ground Source vs Air Source Heat Pumps – Which is Best for You \&#124; EDF.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[17] View source: Heat Pump Installation Costs 2026 \&#124; Latest UK Prices Guide \&#124; BoilerCentral.">[17]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Heat Pump Installation Costs 2026 \&#124; Latest UK Prices Guide \&#124; BoilerCentral.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. For most typical UK homes, air source is the simpler route — see our [air source versus ground source comparison]({{ 'air-source-vs-ground-source-heat-pumps/' | relative_url }}).
+
+**Older or poorly insulated homes.** An older home may need fabric work or larger emitters before the heat pump will run well. That work can be done before, alongside or after the heat pump, and the choice changes both disruption and sequencing. E.ON Next explains the mechanism: a boiler gives quick, high-heat bursts, while a heat pump works most effectively maintaining a steady, consistent temperature, so insulation and the emitter circuit matter to the outcome<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.eonnext.com/blog/my-home-is-not-insulated-can-i-get-a-heat-pump" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: My home isn&#x27;t insulated: can I still get a heat pump? \&#124; E.ON Next.">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">My home isn&#x27;t insulated: can I still get a heat pump? \&#124; E.ON Next.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Our guide to [suitability for older or poorly insulated homes]({{ 'suitability-for-older-homes/' | relative_url }}) covers the decision.
+
+**Flats and tight-access properties.** An air source unit still needs outdoor space and airflow<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Air_source_heat_pump" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Air source heat pump \&#124; Wikipedia.">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Air source heat pump \&#124; Wikipedia.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Where that space is constrained — a top-floor flat, a shared wall, a narrow side return — access and siting become the dominant installation issues, and air-to-air may be the more realistic option.
+
+**Grant timing.** The Boiler Upgrade Scheme is reported to pay £7,500 as standard, with up to £9,000 for eligible oil and LPG households<span class="citation-chip-wrap"><a class="citation-chip" href="https://solar-and-heating.ovo.com/blog/air-source-heat-pump-grants" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Government grants for heat pumps \&#124; OVO.">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Government grants for heat pumps \&#124; OVO.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>, and Grant UK stresses that each scheme has its own requirements and that some properties are not eligible<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.grantuk.com/about/blog/heat-pump-grants-and-incentives-in-the-uk/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: UK Heat Pump Grants in 2026: What Homeowners Need to Know \&#124; Grant UK.">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">UK Heat Pump Grants in 2026: What Homeowners Need to Know \&#124; Grant UK.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Installation timing can therefore be driven by a grant window as much as by convenience. Government policy through the Warm Homes Plan frames support as part of a wider home-upgrade programme<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: Warm Homes Plan (HTML) \&#124; GOV.UK.">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Warm Homes Plan (HTML) \&#124; GOV.UK.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>, which is useful context but not an installation schedule.
+
+
+
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/doLGzm_WGaY" title="Considering a ground source heat pump? Watch this first..." loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=doLGzm_WGaY" target="_blank" rel="noopener noreferrer">Considering a ground source heat pump? Watch this first...</a></p><p class="youtube-embed-meta">Channel: Elite Renewables</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=doLGzm_WGaY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=doLGzm_WGaY">Open on YouTube</a></p></div></div></div>
+
+## Practical next steps and caveats {#practical-next-steps-and-caveats}
+
+1. **Get at least three quotes from MCS-certified installers.** Heat Pump HQ describes three as “the floor, not the ceiling”, and notes that quotes vary widely between installers<span class="citation-chip-wrap"><a class="citation-chip" href="https://heatpumphq.co.uk/blog/heat-pump-cost-uk-2026/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: Heat Pump Cost UK 2026: What Installation Actually Costs \&#124; Heat Pump HQ.">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Heat Pump Cost UK 2026: What Installation Actually Costs \&#124; Heat Pump HQ.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Ask what scheme accreditation applies, since grants depend on it<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.grantuk.com/about/blog/heat-pump-grants-and-incentives-in-the-uk/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: UK Heat Pump Grants in 2026: What Homeowners Need to Know \&#124; Grant UK.">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">UK Heat Pump Grants in 2026: What Homeowners Need to Know \&#124; Grant UK.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
+2. **Ask for the heat-loss survey, radiator schedule and design flow temperature in writing.** If the quote does not include them, it is not a comparable quote<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.independent.co.uk/home-improvement/best-heat-pumps-uk-b3064163.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: Best heat pumps in the UK: Installation, price and efficiency compared \&#124; The Independent.">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Best heat pumps in the UK: Installation, price and efficiency compared \&#124; The Independent.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Air source heat pump costs and savings \&#124; Which?.">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Air source heat pump costs and savings \&#124; Which?.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
+3. **Insist on a written schedule covering days on site, heating and hot-water outages, and room access.** This is the honest substitute for an unsourced national average.
+4. **Clarify what is included: radiators, cylinder, electrical work, scaffolding, making good, commissioning, and aftercare.** Axiom Eco Homes notes the price depends on radiator changes, hot-water cylinder work, electrical upgrades, scaffolding, outdoor-unit position and installer availability<span class="citation-chip-wrap"><a class="citation-chip" href="https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Air Source Heat Pumps UK Guide 2026 \&#124; Axiom Eco Homes.">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Air Source Heat Pumps UK Guide 2026 \&#124; Axiom Eco Homes.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
+5. **Agree a handover session and confirm the controls are explained.** Commissioning is a meaningful stage, not paperwork<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.heatgeek.com/heat-pump-guide-2026" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: Complete Heat Pump Guide 2026 \&#124; Heat Geek.">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Complete Heat Pump Guide 2026 \&#124; Heat Geek.</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
+6. **Plan around the household, not just the boiler.** Ask which days the hot water will be off, whether the heating will be available overnight in cold weather, and whether children, pets or home-working need to be out of the property. These are practical questions the sources do not answer for you, but your installer can.
+
+The realistic expectation is this: a straightforward air source installation with existing emitters that are already adequate is a compact job with limited internal disruption; an installation that includes radiator changes, a new cylinder or ground works is a multi-stage project with room-by-room access. The difference between a good and a bad experience is usually decided before anyone arrives on site — in the survey, the design and the written scope. For the terminology used in those documents, see our glossary of heat pump terms, units and standards.
+
+## Endnotes {#endnotes}
+
+| 1. **Air Source Heat Pumps UK Guide 2026 \ | Axiom Eco Homes.** [https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/](https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/). Accessed 24 December 2026. |  |
+| --- | --- | --- |
+| --- | --- |  |
+| 2. **Air source heat pump \ | Wikipedia.** [https://en.wikipedia.org/wiki/Air\_source\_heat\_pump](https://en.wikipedia.org/wiki/Air_source_heat_pump). Accessed 24 December 2026. |  |
+| 3. **Best heat pumps in the UK: Installation, price and efficiency compared \ | The Independent.** [https://www.independent.co.uk/home-improvement/best-heat-pumps-uk-b3064163.html](https://www.independent.co.uk/home-improvement/best-heat-pumps-uk-b3064163.html). Accessed 24 December 2026. |  |
+| 4. **Air source heat pump costs and savings \ | Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd). Accessed 24 December 2026. |  |
+| 5. **Complete Heat Pump Guide 2026 \ | Heat Geek.** [https://www.heatgeek.com/heat-pump-guide-2026](https://www.heatgeek.com/heat-pump-guide-2026). Accessed 24 December 2026. |  |
+| 6. **Is My Home Suitable for a Heat Pump? UK Guide 2026 \ | Heat Pump HQ.** [https://heatpumphq.co.uk/blog/is-my-home-suitable-for-a-heat-pump/](https://heatpumphq.co.uk/blog/is-my-home-suitable-for-a-heat-pump/). Accessed 24 December 2026. |  |
+| 7. **What it's really like to have a heat pump \ | Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI). Accessed 24 December 2026. |  |
+| 8. **Ground Source vs Air Source Heat Pumps – Which is Best for You \ | EDF.** [https://www.edfenergy.com/energywise/ground-source-vs-air-source-heat-pumps](https://www.edfenergy.com/energywise/ground-source-vs-air-source-heat-pumps). Accessed 24 December 2026. |  |
+| 9. **My home isn't insulated: can I still get a heat pump? \ | E.ON Next.** [https://www.eonnext.com/blog/my-home-is-not-insulated-can-i-get-a-heat-pump](https://www.eonnext.com/blog/my-home-is-not-insulated-can-i-get-a-heat-pump). Accessed 24 December 2026. |  |
+| 10. **Heat Pump Cost UK 2026: What Installation Actually Costs \ | Heat Pump HQ.** [https://heatpumphq.co.uk/blog/heat-pump-cost-uk-2026/](https://heatpumphq.co.uk/blog/heat-pump-cost-uk-2026/). Accessed 24 December 2026. |  |
+| 11. **Government grants for heat pumps \ | OVO.** [https://solar-and-heating.ovo.com/blog/air-source-heat-pump-grants](https://solar-and-heating.ovo.com/blog/air-source-heat-pump-grants). Accessed 24 December 2026. |  |
+| 12. **UK Heat Pump Grants in 2026: What Homeowners Need to Know \ | Grant UK.** [https://www.grantuk.com/about/blog/heat-pump-grants-and-incentives-in-the-uk/](https://www.grantuk.com/about/blog/heat-pump-grants-and-incentives-in-the-uk/). Accessed 24 December 2026. |  |
+| 13. **An in-depth guide to how a heat pump works \ | Daikin UK.** [https://www.daikin.co.uk/en\_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html](https://www.daikin.co.uk/en_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html). Accessed 24 December 2026. |  |
+| 14. **Heat pumps: how they work, costs and savings \ | Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/](https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/). Accessed 24 December 2026. |  |
+| 15. **Warm Homes Plan (HTML) \ | GOV.UK.** [https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html](https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html). Accessed 24 December 2026. |  |
+| 16. **Air source heat pumps \ | Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/air-source-heat-pumps/](https://energysavingtrust.org.uk/advice/air-source-heat-pumps/). Accessed 24 December 2026. |  |
+17. **Heat Pump Installation Costs 2026 \| Latest UK Prices Guide \| BoilerCentral.** [https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/](https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/). Accessed 24 December 2026.

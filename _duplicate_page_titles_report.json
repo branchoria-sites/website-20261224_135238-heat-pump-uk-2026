@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "site_id": "brief-20261224-heat-pump-2026",
+  "within_scope_groups": {
+    "brief-20261224-heat-pump-2026::how": [
+      {
+        "path": "/how-heat-pumps-work/",
+        "title": "How does a heat pump work?",
+        "property_id": "brief-20261224-heat-pump-2026"
+      },
+      {
+        "path": "/costs-and-payback/",
+        "title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?",
+        "property_id": "brief-20261224-heat-pump-2026"
+      }
+    ],
+    "brief-20261224-heat-pump-2026::what": [
+      {
+        "path": "/what-grants-and-financial-support/",
+        "title": "What grants and financial support are available for heat pumps in the UK in 2026?",
+        "property_id": "brief-20261224-heat-pump-2026"
+      },
+      {
+        "path": "/installation-process/",
+        "title": "What does installation involve, how long does it take and what disruption should homeowners expect?",
+        "property_id": "brief-20261224-heat-pump-2026"
+      }
+    ]
+  },
+  "across_scope_groups": {},
+  "summary": {
+    "total_records": 8,
+    "records_parsed": 8,
+    "skipped_records": 0,
+    "present_titles": 7,
+    "absent_titles": 0,
+    "short_titles": 1,
+    "absent_or_short_titles": 1,
+    "within_scope_duplicate_groups": 2,
+    "across_scope_duplicate_groups": 0
+  }
+}

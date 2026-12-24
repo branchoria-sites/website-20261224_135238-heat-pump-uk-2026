@@ -1,0 +1,3059 @@
+{
+ "schema": "phoenix-knowledge/1",
+ "page_count": 7,
+ "source_count": 0,
+ "pages": [
+  {
+   "url": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "title": "Choosing a Heat Pump for a Typical UK Home in 2026",
+   "description": "For most typical gas-heated UK homes in 2026, a heat pump is now a credible replacement for a boiler—but only when the home is surveyed properly, insulated...",
+   "word_count": 2645,
+   "section_count": 11,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The short answer"
+    },
+    {
+     "level": 2,
+     "text": "Why 2026 changes the calculation"
+    },
+    {
+     "level": 2,
+     "text": "How a heat pump works—and why “flow temperature” is the word to learn"
+    },
+    {
+     "level": 2,
+     "text": "Air source or ground source: the practical default for most UK homes"
+    },
+    {
+     "level": 2,
+     "text": "What it costs, what grants exist and what you actually pay"
+    },
+    {
+     "level": 2,
+     "text": "Older and poorly insulated homes: not a blanket no"
+    },
+    {
+     "level": 2,
+     "text": "Installation, disruption, maintenance and cold weather: what to expect"
+    },
+    {
+     "level": 2,
+     "text": "What this guide covers—and what it leaves out"
+    },
+    {
+     "level": 2,
+     "text": "How to use this guide: five checks before you sign"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 100,
+    "inference": 6,
+    "disputed": 3,
+    "reported_fact": 2,
+    "speculation": 2
+   }
+  },
+  {
+   "url": "/air-source-vs-ground-source-heat-pumps/",
+   "title": "Air source vs ground source heat pumps: which suits a typical UK home?",
+   "description": "A comparison page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
+   "word_count": 2123,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The short answer for a typical UK home"
+    },
+    {
+     "level": 2,
+     "text": "The two options at a glance"
+    },
+    {
+     "level": 2,
+     "text": "How the options compare on cost"
+    },
+    {
+     "level": 2,
+     "text": "How the options compare on performance and suitability"
+    },
+    {
+     "level": 2,
+     "text": "Tradeoffs, risks and hidden costs"
+    },
+    {
+     "level": 2,
+     "text": "Which option fits which situation"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 80,
+    "inference": 6,
+    "reported_fact": 1,
+    "speculation": 1
+   }
+  },
+  {
+   "url": "/how-heat-pumps-work/",
+   "title": "How does a heat pump work?",
+   "description": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
+   "word_count": 2012,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The direct answer: it moves heat rather than burning fuel"
+    },
+    {
+     "level": 2,
+     "text": "Inside the cycle: four steps from outside air to warm rooms"
+    },
+    {
+     "level": 2,
+     "text": "What drives the numbers: COP, temperature lift and flow temperature"
+    },
+    {
+     "level": 2,
+     "text": "What the evidence and official sources show"
+    },
+    {
+     "level": 2,
+     "text": "What varies by household and why"
+    },
+    {
+     "level": 2,
+     "text": "Practical next steps and caveats"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 86,
+    "reported_fact": 3,
+    "inference": 1
+   }
+  },
+  {
+   "url": "/costs-and-payback/",
+   "title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?",
+   "description": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
+   "word_count": 2146,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "What the 2026 prices actually look like"
+    },
+    {
+     "level": 2,
+     "text": "What drives the quote: equipment is only one line"
+    },
+    {
+     "level": 2,
+     "text": "Running costs: the saving is real but conditional"
+    },
+    {
+     "level": 2,
+     "text": "What the evidence supports—and what it does not"
+    },
+    {
+     "level": 2,
+     "text": "What varies by household or case"
+    },
+    {
+     "level": 2,
+     "text": "Practical next steps and caveats"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 88,
+    "inference": 7,
+    "reported_fact": 8,
+    "disputed": 1
+   }
+  },
+  {
+   "url": "/suitability-for-older-homes/",
+   "title": "Is a heat pump suitable for an older or poorly insulated UK home?",
+   "description": "A decision guide page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
+   "word_count": 2637,
+   "section_count": 11,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The short answer"
+    },
+    {
+     "level": 2,
+     "text": "What you are deciding between: boiler replacement, fabric-first retrofit, or not yet"
+    },
+    {
+     "level": 2,
+     "text": "The decisive facts and costs"
+    },
+    {
+     "level": 3,
+     "text": "Fabric: the biggest single lever"
+    },
+    {
+     "level": 3,
+     "text": "Heat pumps can work, but sizing and emitters change"
+    },
+    {
+     "level": 3,
+     "text": "Upfront costs and grants"
+    },
+    {
+     "level": 3,
+     "text": "Running [costs and payback]({{ 'costs-and-payback/' | relative_url }})"
+    },
+    {
+     "level": 2,
+     "text": "Risks, caveats and what could change the answer"
+    },
+    {
+     "level": 2,
+     "text": "A practical decision checklist"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 98,
+    "inference": 11,
+    "speculation": 3,
+    "reported_fact": 2,
+    "disputed": 1
+   }
+  },
+  {
+   "url": "/installation-process/",
+   "title": "What does installation involve, how long does it take and what disruption should homeowners expect?",
+   "description": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
+   "word_count": 1978,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The direct answer: a design job before it is a building job"
+    },
+    {
+     "level": 2,
+     "text": "The sequence, stage by stage"
+    },
+    {
+     "level": 2,
+     "text": "What drives duration and disruption"
+    },
+    {
+     "level": 2,
+     "text": "What the evidence shows — and what it does not"
+    },
+    {
+     "level": 2,
+     "text": "What varies by household or case"
+    },
+    {
+     "level": 2,
+     "text": "Practical next steps and caveats"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 78,
+    "inference": 4,
+    "disputed": 1,
+    "reported_fact": 2,
+    "speculation": 1
+   }
+  },
+  {
+   "url": "/what-grants-and-financial-support/",
+   "title": "What grants and financial support are available for heat pumps in the UK in 2026?",
+   "description": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
+   "word_count": 2290,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The direct answer: who gets what in 2026"
+    },
+    {
+     "level": 2,
+     "text": "How the money reaches a homeowner—and what drives the amount"
+    },
+    {
+     "level": 2,
+     "text": "What the official and independent evidence says"
+    },
+    {
+     "level": 2,
+     "text": "What varies by household and what the grant does not cover"
+    },
+    {
+     "level": 2,
+     "text": "Risks, caveats and what could change the answer"
+    },
+    {
+     "level": 2,
+     "text": "Practical next steps and caveats"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 90,
+    "reported_fact": 6,
+    "inference": 6,
+    "disputed": 3
+   }
+  }
+ ],
+ "sources": [],
+ "claims": [
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "For most typical gas-heated UK homes in 2026, a heat pump is now a credible replacement for a boiler—but only when the home is surveyed properly, insulated where needed, sized for its actual heat loss and installed by someone who understands low-temperature heating .",
+   "modality": "statement",
+   "markers": [
+    1,
+    4,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "Air source is the practical default for most households, while ground source is a specialist option rather than the norm .",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "The financial case is real but conditional: a typical air-source installation is often quoted at £8,000–£15,000 before grants, with the Boiler Upgrade Scheme reducing that by £7,500 in England and Wales, leaving many homeowners paying £500–£7,500 .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "Running costs depend heavily on the tariff, the fabric of the home and the quality of the installation, not just the headline efficiency of the unit .",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "The same heat pump can be efficient and comfortable in one home and disappointing in another if it is oversized, poorly commissioned or left running at boiler-like flow temperatures .",
+   "modality": "statement",
+   "markers": [
+    1,
+    4,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "An air-to-water unit heats water for radiators, underfloor heating and hot taps, and it needs an outdoor unit with enough clear space for airflow .",
+   "modality": "statement",
+   "markers": [
+    9,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "Axiom Eco Homes quotes £8,000–£15,000 before grants for an air-source system in a typical UK home, and says the £7,500 Boiler Upgrade Scheme grant cuts most homeowners’ net cost to £500–£7,500 .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "Heat Geek’s 2026 guide notes £9,000 support for homes on oil .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "Carbon Brief’s factcheck examined claims that heat pumps are more expensive to run and noted that Nesta estimates typical households could cut annual energy bills by nearly £300 by switching from a gas boiler .",
+   "modality": "disputed",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "A well-insulated home on a suitable smart tariff may do better; a leaky home on a flat-rate tariff may do worse .",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "The UK government’s Warm Homes Plan has been reported as a £15bn programme with a £2.7bn push for heat pumps, aiming for 450,000 installations a year by 2030, while opting not to set a gas-boiler phase-out date by 2035 .",
+   "modality": "reported_fact",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "Industry groups continue to argue for stronger incentive funding , and the Oxford market assessment notes that the UK heat-pump market has been shaped by geopolitics, politics and energy-market disruption as well as climate policy .",
+   "modality": "statement",
+   "markers": [
+    3,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "Axiom Eco Homes says over 60,000 heat pumps went into UK homes in 2024 and that MCS expects the figure to roughly double through 2025–26 .",
+   "modality": "inference",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "A 2026 market report describes the sector as being at an inflection point, with installation numbers growing but installer capacity stretched and the gap to government targets still large .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "Heat Geek warns that installation quality has not always kept pace with demand .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "Some heat pumps can reverse to provide cooling, and the Guardian reported that a recent study found using a heat pump for cooling can significantly reduce overheating in modern homes .",
+   "modality": "reported_fact",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "It uses a compressor and refrigerant cycle to move heat from outside air or the ground into the home, then releases it at a higher temperature through radiators, underfloor pipes or hot water .",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "In favourable conditions, a heat pump can deliver three or four units of heat for each unit of electricity used, compared with one unit of heat from one unit of direct electric heating .",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "Gas boilers often run at 70–80°C; heat pumps generally work more efficiently at lower temperatures, which means radiators may need to be larger or the home may need better insulation so that heat can be delivered slowly and steadily .",
+   "modality": "inference",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "If someone offers a unit size without a heat-loss calculation, or promises “boiler temperatures” without checking the radiators, treat the quote as incomplete .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "Air-source heat pumps are the most common type because they need no buried ground loop and are small enough for individual houses and flats where an outdoor unit can be sited .",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "In a typical UK home with radiators, the relevant product is usually an air-to-water heat pump: it extracts heat from outside air and uses it to heat water for the central-heating circuit and domestic hot water .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "The upfront cost of an air-source heat pump in a typical UK home is commonly quoted at £8,000–£15,000 before grants, with the Boiler Upgrade Scheme cutting £7,500 off in England and Wales so that many homeowners pay £500–£7,500 fitted .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "Heat Geek’s 2026 guide says £9,000 is available to homes on oil .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "It is more involved than a boiler change .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "On running costs, Carbon Brief’s factcheck reported that Nesta estimates typical households could save nearly £300 a year on energy bills by switching from gas to a heat pump, while noting that a report claiming heat pumps are more expensive to run had been widely covered and disputed .",
+   "modality": "disputed",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "A heat pump on a standard flat-rate electricity tariff may not look cheap; one on a well-designed time-of-use tariff may look very different .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "The Independent’s buyer’s guide makes the sensible point that the right system depends on the size and heat loss of the property, its insulation, the existing heating system and the budget .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "Axiom Eco Homes says heat pumps are a viable boiler replacement for many UK homes, but not all .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "Some high-temperature models are marketed with flow temperatures up to 75°C, which can reduce the need for radiator changes in older homes .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "Installation is more involved than a boiler swap .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "The key point for the hub is that maintenance is not an afterthought: a badly commissioned system can underperform for years without an obvious breakdown .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "An academic review of heat pumps in Europe notes that the technology is central to the energy transition but still faces innovation challenges .",
+   "modality": "statement",
+   "markers": [
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "A heat-loss survey should come before a unit size is chosen .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "For most typical homes it is; ground source needs land, budget and a longer civil-works programme .",
+   "modality": "statement",
+   "markers": [
+    9,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "Compare the net cost after grant, not the pre-grant figure .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "Installation quality is the difference between a good heat pump and an expensive disappointment .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "text": "The cheapest unit on the wrong tariff can cost more than a well-designed system on the right one .",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "Air source units are the most common type in the UK because they need less space and are easier to install ; ground source systems typically deliver at the higher end of the 300–400% efficiency range but require buried ground loops and more extensive civil works .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    3,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "Both types move heat rather than generate it, which is why a well-designed system can deliver three to four units of heat per unit of electricity against roughly 90% efficiency for a modern gas boiler .",
+   "modality": "inference",
+   "markers": [
+    1,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "For a semi-detached, terraced or typical detached home with a garden and an existing radiator system, an air source unit needs one outdoor cabinet, a heat-loss survey, radiator checks and a hot-water cylinder: no trenches, no boreholes and no major ground works .",
+   "modality": "statement",
+   "markers": [
+    3,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "It is generally the cheaper and easier option to install , and its efficiency is already high: three to four units of heat for each unit of electricity in a well-designed system .",
+   "modality": "statement",
+   "markers": [
+    3,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "EDF says ground source heat pumps usually reach the higher end of the 300–400% efficiency range , and a 2024 literature review describes ground source systems as a proven renewable technology with attractive energy and environmental performance .",
+   "modality": "statement",
+   "markers": [
+    1,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "It absorbs heat from outside air and raises its temperature for radiators, underfloor heating or hot water .",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "Ambient air is accessible nearly everywhere, which is why ASHPs are the most common type and are used for individual houses and flats .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "Efficiency is typically 300–400%, and systems can work in cold conditions because even cold air contains usable thermal energy .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "An air-to-water unit is the usual boiler replacement; an air-to-air unit heats or cools air directly and is more often considered for flats or homes without a wet central-heating system .",
+   "modality": "statement",
+   "markers": [
+    2,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "It uses the earth, groundwater or surface water as its heat source .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "Systems are classified by the type of ground loop, and their heating performance is described using the coefficient of performance .",
+   "modality": "statement",
+   "markers": [
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "Because the ground is a more stable source than outdoor air, GSHPs typically sit at the higher end of the efficiency range , but they require buried pipework and a larger site .",
+   "modality": "statement",
+   "markers": [
+    1,
+    14,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "A newer variation, shared-loop ground source systems, has been compared with air source systems in academic work on environmental benefits .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "Air source heat pumps are generally the cheaper and easier option to install, which is why they dominate UK uptake .",
+   "modality": "statement",
+   "markers": [
+    3,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "Ground source has the same heat-pump components but adds ground-loop design and installation, which is where the extra capital and disruption come from .",
+   "modality": "statement",
+   "markers": [
+    14,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "Any ground source quote should therefore be treated as a property-specific feasibility exercise, with a clear breakdown of drilling or trenching, ground-loop design, reinstatement and heat-pump equipment .",
+   "modality": "inference",
+   "markers": [
+    10,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "Because GSHPs are usually at the higher end of the efficiency range , a ground source system can be cheaper to run in the right home, but that saving must be weighed against the extra upfront cost and the assumed lifetime of the system.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "Academic work on the environmental and energy performance of shallow ground source systems shows that performance is strongly influenced by building load and ground heat exchanger design , so no fixed running-cost percentage should be quoted without a heat-loss survey.",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "The Energy Saving Trust puts grant support at up to £7,500 for eligible homes in England, Scotland and Wales, noting that schemes differ by nation .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "Both systems move heat from a lower-temperature source to a warmer sink, and both are far more efficient than burning fuel .",
+   "modality": "statement",
+   "markers": [
+    1,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "A 2009 academic comparison covers the technical parameters alongside practical and economic factors for air source and ground source systems , and a 2018 paper on ground source heat exchangers describes the earth, groundwater and surface water as heat sources with high efficiency potential .",
+   "modality": "statement",
+   "markers": [
+    10,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "Air source systems draw from ambient air, which varies with the weather ; ground source systems draw from the ground, which is more stable and is why GSHPs usually reach the higher end of the efficiency range .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "The environmental impact of both systems varies with the insulation profile of the dwelling, according to a comparative study of high- and low-insulation homes , and a shared-loop ground source comparison reached similar conclusions about the importance of system design .",
+   "modality": "inference",
+   "markers": [
+    4,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "It needs a suitable outdoor position with enough space for airflow, but no land take for a ground loop .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "That makes it viable for the majority of semi-detached, terraced and detached homes, and for flats where a suitable outdoor unit location exists .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "Ground source is more place-dependent: it needs the buried loop, which means either a generous garden for trenches or space and access for boreholes .",
+   "modality": "inference",
+   "markers": [
+    14,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "The sources here note that even in cold conditions the air still contains usable thermal energy , and EDF frames both systems as operating in similar ways with different setup requirements .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "The ground loop is a long-lived asset and expensive to rectify if badly designed, and the feasibility of trenches or boreholes depends on site access and ground conditions .",
+   "modality": "statement",
+   "markers": [
+    14,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "On the other hand, once installed, the source is stable and the system typically sits at the higher end of the efficiency range .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "For flats, the air source question is really about outdoor space and noise, and an air-to-air system may be worth discussing where a wet central-heating circuit is not practical .",
+   "modality": "speculation",
+   "markers": [
+    2,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "Real-household case studies are useful here: Which? has documented installations including an air source heat pump in a 1950s suburban semi in Cheshire, an air-to-air heat pump in a top-floor London flat, a hybrid heat pump in an 1890s Glasgow tenement flat and a ground source heat pump in a detached, listed property in Dorset .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "Air-to-air systems also have a cooling benefit in hot weather, which is becoming more relevant as UK summers warm .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "It needs less space and is easier to install , the technology is the most common UK type , and the efficiency is already 300–400% in a well-designed system .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "It may reach the higher end of the efficiency range and use a proven renewable technology , but only if the site supports trenches or boreholes and the extra capital is justified by long-term running savings.",
+   "modality": "statement",
+   "markers": [
+    1,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "Air source, including air-to-air, is usually the practical route .",
+   "modality": "statement",
+   "markers": [
+    2,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "Fix the fabric first; insulation profile influences the environmental and energy performance of both systems , and the choice of source does not compensate for high heat loss.",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "Ground source is not automatically appropriate; Which?’s case study of a ground source installation in a detached, listed property in Dorset shows it can be done in the right circumstances , but each property needs its own feasibility assessment.",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "It uses electricity to run a compressor and a sealed refrigerant cycle: the refrigerant absorbs low-temperature heat from outdoor air or the ground, is compressed to a higher temperature, and releases that heat to radiators, underfloor heating or a hot-water cylinder .",
+   "modality": "statement",
+   "markers": [
+    6,
+    9,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "The key number is the coefficient of performance (COP)—the heat delivered per unit of electricity—typically around four for a household heat pump according to the International Energy Agency (IEA), though real performance varies .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "Why it matters: a heat pump is a whole-system design, so its efficiency depends on the water temperature you need and the heat loss of your home, not only the outdoor unit .",
+   "modality": "statement",
+   "markers": [
+    5,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "It uses a vapour-compression refrigeration cycle—the same family of technology as a fridge or air conditioner—to take thermal energy from a colder place (the “source”) and deliver it to a warmer place (the “sink”) .",
+   "modality": "statement",
+   "markers": [
+    6,
+    9,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "In a typical UK home the source is outdoor air for an air-source heat pump, or the ground for a ground-source system; the sink is the water in radiators, underfloor pipes or a hot-water cylinder .",
+   "modality": "statement",
+   "markers": [
+    7,
+    9,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "Because most of the heat is moved rather than generated, a heat pump can deliver several units of heat for each unit of electricity, unlike a resistive electric heater, which turns one unit of electricity into one unit of heat .",
+   "modality": "statement",
+   "markers": [
+    7,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "Even when it feels cold outside, there is still thermal energy in the air or ground; the heat pump raises its temperature before transferring it to the heating system .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "A manufacturer explanation adds that some systems can use supplemental electric resistance heat when more heat is needed, which is a reminder that a heat pump can have a backup element rather than being only a single sealed cycle .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "Some models can also reverse the cycle to provide cooling in summer .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "British Gas says an air-source heat pump can supply heating and hot water even when outdoor temperatures reach -15°C, and presents heat pumps as suitable for well-insulated homes .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "Although the hardware varies, an air-source or ground-source heat pump follows the same four-stage loop .",
+   "modality": "statement",
+   "markers": [
+    6,
+    9,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "Even cold air contains heat, which is why an air-source unit can operate in winter .",
+   "modality": "statement",
+   "markers": [
+    7,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "This is the main energy input and the reason the heat can be delivered at a temperature useful for the house .",
+   "modality": "statement",
+   "markers": [
+    6,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "In the indoor heat exchanger, the refrigerant condenses and gives up heat to water for radiators, underfloor heating or a hot-water cylinder .",
+   "modality": "reported_fact",
+   "markers": [
+    9,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "An expansion valve reduces the refrigerant’s pressure and temperature, and the cycle begins again .",
+   "modality": "statement",
+   "markers": [
+    6,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "Air-to-air heat pumps deliver hot or cold air directly to rooms; air-to-water heat pumps heat water for a wet central-heating system and domestic hot water .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "Ground-source systems use the same refrigerant cycle but exchange heat with the ground rather than outdoor air .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "An older academic comparison sets out the principles and technical parameters for both air-source and ground-source systems , and a technical planning handbook describes heat-pump operation as a refrigeration cycle and thermal-transfer problem .",
+   "modality": "statement",
+   "markers": [
+    2,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "For a visual walkthrough of the geothermal loop, a short video explainer is available .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "The compressor does work to achieve that upgrade, and the second law of thermodynamics explains why work is required to move heat from a colder to a hotter place .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "The IEA says a typical household heat pump has a COP around four, while an air-source overview puts the typical output at three or four times the electrical input .",
+   "modality": "statement",
+   "markers": [
+    7,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "The refrigeration cycle needs mechanical work to move heat from a colder source to a warmer sink .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "Air-source units draw from ambient air ; ground-source systems draw from geothermal energy stored in the ground .",
+   "modality": "statement",
+   "markers": [
+    7,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "The academic comparison notes that technical parameters differ between the two .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "Consumer guides describe heat pumps supplying both central heating and hot water , so the cylinder, controls and time-of-use tariff need to be planned alongside the heat pump itself.",
+   "modality": "statement",
+   "markers": [
+    8,
+    11,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "The most useful independent orientation comes from the IEA, which describes heat pumps as extracting heat from air, ground, water or waste heat and amplifying and transferring it; it says most heat is transferred rather than generated, making heat pumps far more efficient than boilers or electric heaters .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "The Energy Saving Trust gives a UK consumer-facing explanation: even cold air and ground contain thermal energy, and the heat pump raises its temperature before transferring it to central heating .",
+   "modality": "reported_fact",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "MoneySavingExpert frames the same mechanism for households considering a boiler replacement .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "Manufacturer and supplier sources fill in details but should be read as interested parties: Daikin describes heat pumps as moving heat rather than generating it and notes reversible cooling ; Carrier explains supplemental resistance heat ; British Gas makes the -15°C capability claim .",
+   "modality": "statement",
+   "markers": [
+    1,
+    5,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "Tertiary explanations are useful for definitions: one describes the vapour-compression cycle and compression of gaseous refrigerant ; another describes air-source units absorbing heat from cold ambient air and delivering three or four times the electrical input ; another sets out the source–sink cycle and the need for mechanical work .",
+   "modality": "statement",
+   "markers": [
+    6,
+    7,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "An academic comparison from 2009 provides a more technical air-source versus ground-source discussion, but it is older than the 2026 policy and product context .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "A technical planning handbook covers operation in more depth .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "The typical COP of around four should therefore be treated as an orientation, not a prediction for your home .",
+   "modality": "inference",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "A well-insulated home needs less heat and can often run at lower flow temperatures; supplier and consumer guides both tie performance to insulation .",
+   "modality": "statement",
+   "markers": [
+    8,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "Because higher sink temperatures require more work in the cycle , a quote that ignores radiator output is incomplete.",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "Air-source units use outdoor air and are the most common type because ambient air is accessible nearly everywhere .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "Ground-source units use geothermal energy stored in the ground and are a different proposition in cost and civil works; the comparison page explains the trade-offs.",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "Consumer guides describe heat pumps supplying heating and hot water ; the cylinder and controls are part of the system design, not accessories.",
+   "modality": "statement",
+   "markers": [
+    8,
+    11,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "Manufacturer guides describe installation as part of the overall outcome .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "A heat pump’s output depends on delivering heat at a usable temperature; the survey establishes the load and whether the existing radiators can do the job .",
+   "modality": "statement",
+   "markers": [
+    10,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "If the answer is “the same as the boiler” without radiator upgrades, ask how the temperature lift is being managed .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "Consumer guides describe heating and hot water as part of the job, so they belong in the quote .",
+   "modality": "statement",
+   "markers": [
+    8,
+    11,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "Grant amounts and eligibility change, so verify the current scheme rather than relying on a supplier figure .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "A competent installer should commission the system and explain the controls; installation quality is part of the performance story .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "A typical COP of around four is not a promise for every home ; a supplier’s -15°C capability claim is not an independent field-trial result ; and a heat pump is not a drop-in replacement for a gas boiler in every property.",
+   "modality": "statement",
+   "markers": [
+    8,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-heat-pumps-work/",
+   "text": "Insulation, radiator sizing, hot-water design and controls determine whether the cycle delivers comfortable, affordable heat .",
+   "modality": "statement",
+   "markers": [
+    8,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "For a typical gas-heated UK home in 2026, the practical headline is this: an air source heat pump typically costs about £7,000–£15,000 installed before a grant, and the Boiler Upgrade Scheme can reduce that by £7,500—leaving many homeowners with a net cost somewhere between roughly £0 and £7,500 depending on the property and the work needed .",
+   "modality": "inference",
+   "markers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "Ground source systems cost substantially more upfront, commonly quoted at £14,000–£25,000 before grant, but can be cheaper to run in a suitable property .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "Running costs are the second half of the decision: several 2026 guides put annual running costs around £540–£1,000 and suggest savings of 30–70% versus gas in “appropriate properties”, but those figures depend on insulation, tariff, system design and occupancy .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "BoilerCentral puts air source installation at £7,000–£10,000 and ground source at £14,000–£25,000 depending on whether a horizontal or vertical loop is used .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "Cool Power quotes £8,000–£15,000 before the £7,500 grant, with most homeowners paying £500–£7,500 afterwards .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "Heat Pump HQ gives a typical air source installation range of £8,000–£14,000 and notes that the Boiler Upgrade Scheme amounts are set out in Ofgem’s v5 guidance from 28 April 2026 .",
+   "modality": "reported_fact",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "Renewable Energy Hub says air source systems typically cost £8,000–£14,000-plus installed, with the grant reducing the upfront cost by £7,500 or £9,000 .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "Which? is more cautious, saying an air source heat pump can cost more than £10,000 to buy and install, with grants reducing the bill .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "That is why BoilerCentral can describe some entry-level air source installations as costing as little as zero to £2,500 after the grant, while Which? emphasises that costs rise with system size and extra work .",
+   "modality": "statement",
+   "markers": [
+    1,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "BoilerCentral’s £14,000–£25,000 before grant range reflects the extra cost of buried pipework and ground works; after the £7,500 grant it puts the net range at £6,500–£17,500 .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "Aircon Adviser reports £1,500–£3,000 supplied and fitted for one room with a mainstream wall unit, £3,500–£7,000 for a two- or three-room multi-split, and £6,000–£12,000 or more for a whole-home system, with 0% VAT running to 31 March 2027 .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "It also reports that the £2,500 grant for qualifying air-to-air heat pumps rarely applies to a single room and that, as of early December 2026, almost nobody had received it, so it should not be budgeted for yet .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "Which? makes the point directly: cost varies according to the size of the heat pump and any extra work needed in the home, which should be assessed by an expert before work begins .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "A heat pump moves heat rather than burning fuel, and it performs best at lower flow temperatures than a gas boiler .",
+   "modality": "statement",
+   "markers": [
+    11,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "Heat Pump HQ advises getting at least three MCS-certified quotes, describing three as “the floor, not the ceiling” .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "BoilerCentral puts typical annual running costs at £540–£1,000 depending on system type and insulation, and says running costs can be 30–70% lower than a gas boiler in appropriate properties .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "Aircon Adviser gives a different comparison: around 6.6p per kWh of heat for an air-to-air heat pump, against about 9p from a gas boiler and 26p from a fan or panel heater .",
+   "modality": "inference",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "Carbon Brief’s factcheck reports that Nesta estimates typical households could cut annual energy bills by nearly £300 by switching from a gas boiler, while noting that claims heat pumps are more expensive to run have been widely disputed .",
+   "modality": "disputed",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "The key mechanism is the ratio of heat delivered to electricity used: a heat pump can deliver several units of heat per unit of electricity, but that ratio falls when it must work harder to deliver higher temperatures .",
+   "modality": "statement",
+   "markers": [
+    11,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "The strongest evidence here is on the range of upfront costs: multiple independent consumer and trade guides converge on roughly £7,000–£15,000 for a typical air source installation before grant, with ground source materially higher .",
+   "modality": "inference",
+   "markers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "Which? supports the upper end by warning that costs can exceed £10,000 .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "Axiom Eco Homes similarly quotes £8,000–£15,000 before grants and £500–£7,500 after the £7,500 grant for many homeowners .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "The £540–£1,000 annual running-cost range and the 30–70% saving claim are estimates for suitable properties, not measured outcomes for every home .",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "The Nesta estimate of nearly £300 annual savings is a modelled typical-household figure, not a guarantee .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "The 6.6p versus 9p per kWh comparison depends on the tariff and efficiency assumptions behind it .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "The Guardian reported in December 2026 that the Boiler Upgrade Scheme was receiving an average of 13,000 applications a month in October and November—triple the level earlier in the year—and that industry analysis warned the scheme could run short of money unless funding was increased .",
+   "modality": "reported_fact",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "Regional schemes differ: the Boiler Upgrade Scheme operates in England and Wales, while Scotland has its own programmes and lower-income households may qualify for fully funded installations through other schemes .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "A 2026 market report describes the UK heat-pump sector as growing but with installer capacity stretched .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "Heat Pump HQ describes three as a minimum, not a maximum .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "The cost of emitter changes is one of the main reasons quotes diverge .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "The standard Boiler Upgrade Scheme grant is £7,500, with higher support for some oil and LPG households reported in 2026 guides .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "Check current eligibility and funding, given the reported application surge .",
+   "modality": "reported_fact",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "The range of published running-cost estimates is wide for good reason .",
+   "modality": "inference",
+   "markers": [
+    1,
+    7,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/costs-and-payback/",
+   "text": "If the boiler is failing, the relevant payback is the extra cost of the heat-pump system, not the full installed price .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "The weight of independent and consumer evidence says a heat pump can work in almost any property if it is correctly sized and the heating system is designed for it, but the work required to make it work well can be substantial in a hard-to-treat older home .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "The International Energy Agency puts the trade-off plainly: heat pumps work best in a well-insulated house because they deliver heat at a lower temperature and perform best with minimal heat loss, but a poorly insulated house can still have one if the unit is sized for the higher heat demand—ideally alongside insulation improvements .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "A guide estimate suggests a poorly insulated three-bedroom semi may use 5,000–7,000 kWh a year for a heat pump against 3,500–4,000 kWh for a well-insulated one, and may need a larger 10–14 kW unit rather than 6–9 kW, adding roughly £1,000–£3,000 to the installation .",
+   "modality": "inference",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Those figures are indicative, not audited averages, but they frame the decision: suitability is mostly about what work your property needs, not whether the technology can be made to work at all .",
+   "modality": "inference",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "The evidence strength is moderate: there is clear independent agreement on the mechanism and the importance of insulation and sizing , but much of the cost and running-cost detail comes from consumer guides and trade sources rather than a single UK field trial of older homes.",
+   "modality": "statement",
+   "markers": [
+    2,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Possible, but likely to mean a larger unit, higher flow temperatures, radiator changes and higher running costs than a well-insulated home .",
+   "modality": "inference",
+   "markers": [
+    4,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "This is the approach most consistent with the evidence: heat pumps and insulation work better together, and the IEA describes both as the best option .",
+   "modality": "inference",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "A guide estimate claims even modest insulation improvements of £1,000–£2,500 can materially improve performance .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "This can be sensible where the boiler is working, the budget is tight and the property needs major work before a low-temperature system will perform well .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Home Heat Pump Guide notes that pre-1930s properties often have solid brick walls with no cheap cavity to insulate and draughty construction around doors, windows, floors and lofts .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "E.ON Next makes this point directly: technically you can install a heat pump in a poorly insulated house, but there is a big difference between whether it can work and whether it will work efficiently and effectively for your home, your pocket and the planet .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Heat Pump HQ goes further, citing the Energy Saving Trust’s view that air source heat pumps are suitable for almost all types of home, while adding that in a meaningful minority of properties the work required to get there is significant enough to change the decision .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Viessmann, a manufacturer, also says heat pumps can be installed in older homes with the right preparation ; that is a supplier claim, but it is consistent with the independent picture.",
+   "modality": "inference",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Our explainer on how a heat pump works explains why flow temperature and heat loss matter; the short version is that a heat pump delivers heat more efficiently at lower temperatures, so a leaky home with small radiators may need a larger unit or higher flow temperatures, or both .",
+   "modality": "statement",
+   "markers": [
+    10,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "The IEA says heat pumps do work best in a well-insulated house because their heat output is at a lower temperature than a traditional boiler, and they perform best when providing consistent heat output with minimal losses; if a house loses a lot of heat through the fabric or air leakage, the heat pump needs to produce more heat and therefore have a larger capacity .",
+   "modality": "inference",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Home Heat Pump Guide puts figures on the difference: a poorly insulated three-bedroom semi may need 5,000–7,000 kWh a year for a heat pump versus 3,500–4,000 kWh for a well-insulated one, and a larger 10–14 kW unit rather than 6–9 kW, adding £1,000–£3,000 to installation .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "It also says a poorly insulated home may cost 40–60% more to run than a well-insulated one .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Loft insulation, draught-proofing, cavity filling where available, window improvements and floor insulation can all reduce heat loss before the heat pump is sized .",
+   "modality": "statement",
+   "markers": [
+    8,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Solid wall insulation is more disruptive and expensive, and may be constrained in period or listed properties; Homebuilding’s expert discussion of old homes is useful here for the practical caveats .",
+   "modality": "speculation",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "In some homes, modest improvements are enough to make a low-temperature system workable; in others, the fabric work is substantial enough that a “not yet” decision is honest .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Air source heat pumps absorb heat from outside air and release it at a higher temperature for radiator, underfloor or hot-water circuits, typically delivering three or four units of heat per unit of electricity in favourable conditions .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Ground source systems use the ground as a source and are an established technology in the UK, with a long deployment history .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Academic reviews describe heat pumps as a leading high-efficiency low-carbon heating option, while noting that performance and emissions depend on system design and electricity supply .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "In an older home, the practical issue is usually the emitter circuit: whether existing radiators can deliver enough heat at the flow temperature the heat pump can efficiently produce .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "High-temperature heat pumps can work with existing radiators in older properties without the upheaval of radiator upgrades, according to Home Heat Pump Guide .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Heat Geek’s 2026 guide warns that installation quality has not kept pace with demand, which is why a proper survey and commissioning matter as much as the headline price .",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "For a typical air source installation, 2026 guides cluster around £7,000–£15,000 before grants, with the Boiler Upgrade Scheme reducing the cost by £7,500 in England and Wales for eligible households .",
+   "modality": "statement",
+   "markers": [
+    15,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "BoilerCentral puts air source installation at £7,000–£10,000 and ground source at £14,000–£25,000 depending on horizontal or vertical loops, with the £7,500 grant reducing ground source to a net £6,500–£17,500 .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Axiom Eco Homes quotes £8,000–£15,000 before grants and £500–£7,500 after the £7,500 grant for many homeowners .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Which? is more cautious, saying an air source heat pump can cost more than £10,000 to buy and install, with government grants reducing the bill .",
+   "modality": "statement",
+   "markers": [
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "BoilerCentral says running costs can be 30–70% lower than a gas boiler in appropriate properties, with typical annual running costs of £540–£1,000 depending on system type and insulation .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Carbon Brief’s factcheck notes that Nesta estimates typical households could cut annual energy bills by nearly £300 by switching from gas, while reporting that claims heat pumps are more expensive to run have been widely disputed .",
+   "modality": "disputed",
+   "markers": [
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "A heat pump that must run at a higher flow temperature to keep a leaky house warm will use more electricity than the same unit in a well-insulated home .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Solid-wall and listed properties may have constrained insulation options .",
+   "modality": "statement",
+   "markers": [
+    3,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Poorly insulated homes may need a larger heat pump , which can affect siting, noise and electrical work; those constraints should be checked early.",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "E.ON Next notes that boilers provide quick, high-heat bursts while heat pumps work most effectively by maintaining a steady, consistent temperature .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Running costs depend on how electricity is priced as well as how efficient the unit is .",
+   "modality": "statement",
+   "markers": [
+    14,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "A study of 24 naturally ventilated social housing dwellings retrofitted with ground source heat pumps examined summertime overheating risk .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Without it, you cannot know whether the home needs a larger unit or better insulation .",
+   "modality": "statement",
+   "markers": [
+    2,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Loft insulation, draught-proofing, cavity insulation where available and heating controls are usually the best first spend; solid-wall insulation and window replacement need a separate cost-benefit assessment .",
+   "modality": "statement",
+   "markers": [
+    8,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "The quote should show how each room will be heated at the design temperature, not just name a heat pump model .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "It can reduce radiator upheaval in older homes, but it should be justified by the heat-loss and emitter calculations, not assumed .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Compare the scope, the unit size, the radiator changes, the hot-water work, commissioning and aftercare; installation quality is part of performance .",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Grants can reduce the upfront cost substantially, but schemes and funding can change .",
+   "modality": "statement",
+   "markers": [
+    15,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "Use the installer’s survey and your electricity price, not a generic “30–70% saving” claim .",
+   "modality": "statement",
+   "markers": [
+    14,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "If the boiler is working and the property needs major fabric work, a fabric-first plan followed by a heat pump later may be the better sequence .",
+   "modality": "speculation",
+   "markers": [
+    2,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/suitability-for-older-homes/",
+   "text": "For many older UK homes, a heat pump is a sensible medium-term replacement for a gas boiler because it can be designed around the building that exists now, and because fabric improvements and heat pumps reinforce each other .",
+   "modality": "statement",
+   "markers": [
+    1,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "Axiom Eco Homes puts it plainly: heat pumps “don't suit every home, and the install is more involved than a boiler change” .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "The Independent’s buyer’s guide makes the point that the right system depends on the size and heat loss of the property, its insulation, the existing heating system and the budget .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "Which? adds that cost varies according to the size of the heat pump and any extra work needed in the home, and that this “should be assessed by an expert before you begin, so you know exactly what's needed and how much it will cost” .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "Heat Pump HQ’s 2026 suitability checklist describes what an installer is actually checking: insulation, heat-loss surveys, radiators, hot water, outdoor space, planning rules and noise .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "The design should establish the heat loss room by room, the flow temperature the system will run at, the output each radiator can deliver at that temperature, and the hot-water requirement .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "An air source heat pump needs an outdoor position with enough clear space for airflow, and ambient air accessibility is precisely why air source units are the most common type .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "Where the existing supply or consumer unit is marginal, electrical work adds time and cost; this is one of the reasons a quote can look different from a headline price .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "Which? notes that homeowners considering a heat pump need to understand a system that maintains a steady, consistent temperature rather than delivering quick, high-heat bursts like a boiler .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "Heat Geek warns that installation quality has not always kept pace with demand as the UK market has grown , which is a fair warning that a hurried handover is a false economy.",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "Ground source systems need buried pipework and more outdoor space, and their setup and installation requirements differ from air source systems .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "BoilerCentral separates ground source installation costs by horizontal versus vertical loop, which reflects how much the ground works vary .",
+   "modality": "statement",
+   "markers": [
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "Which? has documented a spread of real UK installations, including an air source heat pump in a new-build in Aberystwyth, an air source conversion of a 1950s suburban semi in Cheshire, a hybrid heat pump in an 1890s tenement flat in Glasgow, an air-to-air heat pump in a top-floor London flat, and a ground source system in a detached, listed property in Dorset .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "Heat Geek’s 2026 guide notes the market has grown rapidly while installation quality has not always kept up .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "Heat Pump HQ argues that in almost every UK property a heat pump can be made to work, but that in a meaningful minority the work required to get there is significant enough to change the decision .",
+   "modality": "disputed",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "What the evidence does not support is a confident claim that “a typical install takes X days.” The Independent’s buyer’s guide and Which?’s cost review both frame installation as something assessed per property rather than generalised .",
+   "modality": "statement",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "The Daikin guide covers installation as part of the overall picture rather than giving a duration , and the Energy Saving Trust’s consumer guides explain the system and the savings without publishing an installation timetable .",
+   "modality": "statement",
+   "markers": [
+    13,
+    14,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "Air source needs an outdoor unit and its connections; ground source adds ground-loop works, which changes the disruption from internal to a mix of internal and garden or drilling activity .",
+   "modality": "statement",
+   "markers": [
+    8,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "E.ON Next explains the mechanism: a boiler gives quick, high-heat bursts, while a heat pump works most effectively maintaining a steady, consistent temperature, so insulation and the emitter circuit matter to the outcome .",
+   "modality": "reported_fact",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "An air source unit still needs outdoor space and airflow .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "The Boiler Upgrade Scheme is reported to pay £7,500 as standard, with up to £9,000 for eligible oil and LPG households , and Grant UK stresses that each scheme has its own requirements and that some properties are not eligible .",
+   "modality": "reported_fact",
+   "markers": [
+    11,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "Government policy through the Warm Homes Plan frames support as part of a wider home-upgrade programme , which is useful context but not an installation schedule.",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "Heat Pump HQ describes three as “the floor, not the ceiling”, and notes that quotes vary widely between installers .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "Ask what scheme accreditation applies, since grants depend on it .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "If the quote does not include them, it is not a comparable quote .",
+   "modality": "statement",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "Axiom Eco Homes notes the price depends on radiator changes, hot-water cylinder work, electrical upgrades, scaffolding, outdoor-unit position and installer availability .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/installation-process/",
+   "text": "Commissioning is a meaningful stage, not paperwork .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "For most homeowners in England and Wales, the main support in 2026 is the Boiler Upgrade Scheme: £7,500 off an air source or ground source heat pump, rising to £9,000 for eligible households replacing oil or LPG heating until 31 March 2027, and a reported £2,500 rate for qualifying air-to-air systems once MCS certification arrangements are in place .",
+   "modality": "reported_fact",
+   "markers": [
+    7,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Scotland has the Home Energy Scotland Grant and Loan Scheme, while lower-income households may qualify for fully funded installations through schemes such as the Warm Homes: Local Grant, Home Energy Scotland or Nest Wales .",
+   "modality": "statement",
+   "markers": [
+    7,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "The grant is a significant contribution rather than a price cap: the rest of the quote, plus any radiator, hot-water or electrical work, remains yours to pay .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Three distinctions matter more than any single headline figure: where you live, what you are replacing and what type of heat pump you are installing .",
+   "modality": "statement",
+   "markers": [
+    3,
+    7,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "The Boiler Upgrade Scheme is administered by Ofgem on behalf of the UK government .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Great British Energy reports a standard £7,500 grant for an air source or ground source heat pump, with no income test and no EPC requirement, rising to £9,000 for off-gas oil and LPG homes until 31 March 2027, plus a £2,500 air-to-air rate once MCS certifies installers .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "OVO says the scheme was expanded and that from 21 July 2026 some households could access up to £9,000 .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Homeowners can apply to the Home Energy Scotland Grant and Loan Scheme, funded by the Scottish Government .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Great British Energy also lists Home Energy Scotland among the routes that can provide a fully funded heat pump for qualifying households .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Nest Wales is another route for qualifying households, with Great British Energy listing it alongside the Warm Homes: Local Grant and Home Energy Scotland as potential fully funded options .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Great British Energy reports that the Warm Homes: Local Grant can provide 100% funded installations for lower-income households with an EPC rating of D–G and income of £36,000 or less, or qualifying benefits .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Grant UK confirms that schemes exist in England, Scotland and Wales but stresses that each has its own eligibility requirements and that some properties are not eligible .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Grant UK also places these schemes in the context of the Warm Homes Plan launched in January 2026, which committed billions of pounds to home upgrades intended to cut energy bills and reduce fuel poverty .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "The official Warm Homes Plan page confirms the affordability framing and notes measures including an average £150 reduction in energy costs from April 2026, though it is a policy document rather than a grant application page .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "The first is a fixed grant payable against an eligible installation; the second is a targeted, means-tested or property-conditioned scheme for lower-income households and harder-to-treat homes .",
+   "modality": "statement",
+   "markers": [
+    3,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "That is why the net cost is the relevant number, not the grant itself .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "England and Wales use the Boiler Upgrade Scheme; Scotland has Home Energy Scotland; Wales has Nest Wales .",
+   "modality": "statement",
+   "markers": [
+    7,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Off-gas oil and LPG homes are reported to be eligible for the enhanced £9,000 figure until 31 March 2027 .",
+   "modality": "reported_fact",
+   "markers": [
+    7,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Air source and ground source systems fall under the standard route; air-to-air has a separate reported £2,500 rate subject to MCS certification .",
+   "modality": "reported_fact",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Lower-income and EPC D–G households may qualify for fully funded routes that do not exist for the general population .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Grant UK stresses that some properties are not eligible at all .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "For the Boiler Upgrade Scheme, Great British Energy reports no income test and no EPC requirement for the standard grant .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Ofgem administers the scheme on the government’s behalf , and MCS certification is relevant at least for the air-to-air rate .",
+   "modality": "statement",
+   "markers": [
+    7,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "The official government position is that the Warm Homes Plan is a large public investment programme intended to cut bills and upgrade homes, not simply a heat-pump grant scheme .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Grant UK’s account of the January 2026 plan confirms billions of pounds committed and a range of schemes across England, Scotland and Wales .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "The practical implication for homeowners is that support may come through more than one door: a universal grant for a straightforward installation, or a targeted local scheme for households meeting income or EPC criteria .",
+   "modality": "statement",
+   "markers": [
+    3,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Reporting in October 2026 indicated that ministers were being urged to abandon plans to cut the heat-pump subsidy scheme; the same article noted that grants had helped drive a 56% jump in heat-pump installations in 2024 and a further 7% in the following year, and that the Boiler Upgrade Scheme offered up to £9,000 .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Trade press reporting in December 2026 similarly says a UK heat-pump group is arguing for enhanced incentive funding .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "The Oxford rapid assessment of the UK domestic heat-pump market found that geopolitics, politics and energy-market disruption have shaped deployment, and that there has been little attention to those consequences .",
+   "modality": "reported_fact",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "A separate Oxford analysis of five government actions to accelerate deployment argues that a coordinated approach is required .",
+   "modality": "disputed",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "A 2026 university case study of a household heat pump journey in a pre-Second World War family home, using 4.7 years of data, examines barriers through both rational and other factors; it notes that heat-pump adoption is falling behind expectations .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "A care-ethics review of heat-pump transitions adds that challenges extend beyond technical and economic barriers, and that adoption rates have fallen short of what climate targets require .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Households also face disruption, unfamiliar controls, installer quality, confidence and time costs that a £7,500 payment does not remove .",
+   "modality": "statement",
+   "markers": [
+    1,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "A grant is a fixed contribution, so radiator changes, a hot-water cylinder, electrical upgrades, scaffolding or a larger unit all fall outside the headline amount .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "England and Wales use BUS, Scotland uses Home Energy Scotland, and Wales has Nest Wales, so the same house type can face different routes depending on where it sits .",
+   "modality": "statement",
+   "markers": [
+    7,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Lower-income households may qualify for fully funded help, while households above the thresholds do not .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "A household replacing oil or LPG heating may qualify for the enhanced £9,000 figure, while a household replacing mains gas is more likely to fall under the standard £7,500 .",
+   "modality": "inference",
+   "markers": [
+    7,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Air source and ground source systems are the core of the standard grant, while air-to-air has a lower reported rate and certification conditions .",
+   "modality": "reported_fact",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "The £9,000 oil and LPG enhancement is reported to run until 31 March 2027 , and political reporting suggests the subsidy regime has been under review .",
+   "modality": "inference",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "The evidence supports a planned approach, not a rush based solely on a grant deadline .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Reporting indicates the subsidy was under political pressure in late 2026 , and trade coverage says industry groups are pressing for enhanced funding .",
+   "modality": "inference",
+   "markers": [
+    2,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "The evidence on adoption barriers emphasises non-financial factors, including household experience and confidence .",
+   "modality": "statement",
+   "markers": [
+    1,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Grant UK stresses that each scheme has its own requirements and that some properties are not eligible .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Third-party comparison sites warn that schemes, amounts and eligibility criteria change regularly and that information should be verified at GOV.UK or with a registered installer before decisions are made .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "That is sensible and consistent with the official position: the government publishes the Warm Homes Plan and scheme rules, while the independent guides interpret them .",
+   "modality": "inference",
+   "markers": [
+    4,
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "England and Wales: Boiler Upgrade Scheme through Ofgem .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Scotland: Home Energy Scotland Grant and Loan Scheme .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Wales: check Nest Wales alongside the UK schemes .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Confirm whether they are applying the standard £7,500, the enhanced £9,000 for oil or LPG, or the £2,500 air-to-air rate .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Lower-income households with EPC D–G and income of £36,000 or less, or qualifying benefits, may access the Warm Homes: Local Grant for a 100% funded installation .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "The grant is fixed and the balance depends on radiator, hot-water and electrical work .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "The £9,000 oil and LPG enhancement is reported to end on 31 March 2027; grant schemes and funding can change .",
+   "modality": "reported_fact",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "It is specifically relevant to the air-to-air rate and is a sensible check for any scheme .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "Comparison guides themselves warn that amounts and criteria change .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "The grants available in 2026 are substantial enough to change the economics of switching from a gas or oil boiler to a heat pump for many households .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-grants-and-financial-support/",
+   "text": "They do not make every home ready, and they do not remove the need for a proper survey, an accredited installer and a realistic running-cost calculation .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  }
+ ]
+}

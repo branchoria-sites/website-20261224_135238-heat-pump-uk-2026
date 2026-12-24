@@ -1,0 +1,1222 @@
+{
+  "generated_at_utc": "2026-12-24T13:42:15.448575Z",
+  "report_schema_version": 1,
+  "summary": {
+    "total_pages_with_permalink": 8,
+    "visible_pages": 8,
+    "hidden_pages": 0,
+    "hidden_topic_index_pages": 0,
+    "hidden_flagged_pages": 0,
+    "visible_pages_without_inbound_links": 0,
+    "visible_orphan_pages": 0,
+    "visible_pages_with_empty_branch_sections": 0,
+    "visible_pages_with_missing_parent_target": 0,
+    "branch_navigation_coverage_percent": 100.0,
+    "inline_internal_edge_count": 43,
+    "inline_internal_target_page_count": 7,
+    "visible_pages_gaining_inbound_from_inline_links": 0,
+    "visible_pages_without_inline_inbound_links": 1,
+    "visible_pages_with_inline_outbound_links": 8,
+    "visible_pages_without_inline_outbound_links": 0,
+    "average_inline_inbound_links_per_visible_page": 5.38,
+    "unresolved_inline_internal_target_count": 0,
+    "related_report_edge_count": 35,
+    "related_report_cross_root_edge_count": 0,
+    "related_report_target_page_count": 7,
+    "visible_pages_with_related_report_panel": 7,
+    "visible_pages_without_related_report_panel": 1,
+    "related_report_panel_coverage_percent": 87.5,
+    "average_related_report_links_per_visible_page": 4.38,
+    "unresolved_related_report_target_count": 0,
+    "sample_edge_count": 129
+  },
+  "samples": {
+    "visible_without_inbound_links": [],
+    "visible_orphan_pages": [],
+    "visible_empty_branch_sections": [],
+    "visible_missing_parent_target": [],
+    "visible_gaining_inbound_from_inline_links": [],
+    "visible_without_inline_inbound_links": [
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_index",
+        "title": "All Topics",
+        "permalink": "/choosing-a-heat-pump-for-a-typical-uk-home-in-2026/contents/"
+      }
+    ],
+    "visible_without_inline_outbound_links": [],
+    "visible_without_related_report_panel": [
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_index",
+        "title": "All Topics",
+        "permalink": "/choosing-a-heat-pump-for-a-typical-uk-home-in-2026/contents/"
+      }
+    ],
+    "top_inline_internal_targets": [
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "title": "Choosing a Heat Pump for a Typical UK Home in 2026",
+        "permalink": "/choosing-a-heat-pump-for-a-typical-uk/",
+        "inline_inbound_count": 7
+      },
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "title": "Air vs ground source",
+        "permalink": "/air-source-vs-ground-source-heat-pumps/",
+        "inline_inbound_count": 7
+      },
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "title": "How heat pumps work",
+        "permalink": "/how-heat-pumps-work/",
+        "inline_inbound_count": 7
+      },
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "title": "Costs and payback",
+        "permalink": "/costs-and-payback/",
+        "inline_inbound_count": 7
+      },
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "title": "Suitability for older homes",
+        "permalink": "/suitability-for-older-homes/",
+        "inline_inbound_count": 7
+      },
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "title": "Grants and support",
+        "permalink": "/what-grants-and-financial-support/",
+        "inline_inbound_count": 6
+      },
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "title": "Installation process",
+        "permalink": "/installation-process/",
+        "inline_inbound_count": 2
+      }
+    ],
+    "top_related_report_targets": [
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "title": "How heat pumps work",
+        "permalink": "/how-heat-pumps-work/",
+        "related_panel_inbound_count": 6
+      },
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "title": "Installation process",
+        "permalink": "/installation-process/",
+        "related_panel_inbound_count": 6
+      },
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "title": "Grants and support",
+        "permalink": "/what-grants-and-financial-support/",
+        "related_panel_inbound_count": 6
+      },
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "title": "Air vs ground source",
+        "permalink": "/air-source-vs-ground-source-heat-pumps/",
+        "related_panel_inbound_count": 5
+      },
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "title": "Suitability for older homes",
+        "permalink": "/suitability-for-older-homes/",
+        "related_panel_inbound_count": 5
+      },
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "title": "Choosing a Heat Pump for a Typical UK Home in 2026",
+        "permalink": "/choosing-a-heat-pump-for-a-typical-uk/",
+        "related_panel_inbound_count": 4
+      },
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "title": "Costs and payback",
+        "permalink": "/costs-and-payback/",
+        "related_panel_inbound_count": 3
+      }
+    ],
+    "unresolved_inline_internal_targets": [],
+    "unresolved_related_report_targets": [],
+    "edge_samples": [
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "child"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "child"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "child"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_index",
+        "type": "child"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "child"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "child"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "child"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "parent"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "ancestor"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "parent"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "ancestor"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "parent"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "ancestor"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "parent"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "ancestor"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "parent"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "ancestor"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "parent"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "sibling"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "ancestor"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_index",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "parent"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_index",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "ancestor"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_index",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_index",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_index",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_index",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_index",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_index",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_index",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "related_report"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "related_report"
+      }
+    ],
+    "inline_edge_samples": [
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_index",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_index",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_index",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_index",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_index",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_index",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "inline_internal"
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_index",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "inline_internal"
+      }
+    ],
+    "related_report_edge_samples": [
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "related_report",
+        "cross_root": false
+      }
+    ]
+  },
+  "findings": []
+}

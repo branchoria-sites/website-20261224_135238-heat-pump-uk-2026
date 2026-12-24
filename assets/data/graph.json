@@ -1,0 +1,258 @@
+{
+ "nodes": [
+  {
+   "id": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "label": "Choosing a Heat Pump for a Typical UK Home in 2026",
+   "kind": "page",
+   "words": 2645
+  },
+  {
+   "id": "/air-source-vs-ground-source-heat-pumps/",
+   "label": "Air source vs ground source heat pumps: which suits a typical UK home?",
+   "kind": "page",
+   "words": 2123
+  },
+  {
+   "id": "/how-heat-pumps-work/",
+   "label": "How does a heat pump work?",
+   "kind": "page",
+   "words": 2012
+  },
+  {
+   "id": "/costs-and-payback/",
+   "label": "How much does it cost to buy, install and run a heat pump in the UK in 2026?",
+   "kind": "page",
+   "words": 2146
+  },
+  {
+   "id": "/suitability-for-older-homes/",
+   "label": "Is a heat pump suitable for an older or poorly insulated UK home?",
+   "kind": "page",
+   "words": 2637
+  },
+  {
+   "id": "/installation-process/",
+   "label": "What does installation involve, how long does it take and what disruption should homeowners expect?",
+   "kind": "page",
+   "words": 1978
+  },
+  {
+   "id": "/what-grants-and-financial-support/",
+   "label": "What grants and financial support are available for heat pumps in the UK in 2026?",
+   "kind": "page",
+   "words": 2290
+  }
+ ],
+ "edges": [
+  {
+   "source": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "target": "/air-source-vs-ground-source-heat-pumps/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "target": "/costs-and-payback/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "target": "/how-heat-pumps-work/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "target": "/installation-process/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "target": "/suitability-for-older-homes/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "target": "/what-grants-and-financial-support/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/air-source-vs-ground-source-heat-pumps/",
+   "target": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/air-source-vs-ground-source-heat-pumps/",
+   "target": "/costs-and-payback/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/air-source-vs-ground-source-heat-pumps/",
+   "target": "/how-heat-pumps-work/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/air-source-vs-ground-source-heat-pumps/",
+   "target": "/installation-process/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/air-source-vs-ground-source-heat-pumps/",
+   "target": "/suitability-for-older-homes/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/air-source-vs-ground-source-heat-pumps/",
+   "target": "/what-grants-and-financial-support/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-heat-pumps-work/",
+   "target": "/air-source-vs-ground-source-heat-pumps/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-heat-pumps-work/",
+   "target": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-heat-pumps-work/",
+   "target": "/costs-and-payback/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-heat-pumps-work/",
+   "target": "/installation-process/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-heat-pumps-work/",
+   "target": "/suitability-for-older-homes/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-heat-pumps-work/",
+   "target": "/what-grants-and-financial-support/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/costs-and-payback/",
+   "target": "/air-source-vs-ground-source-heat-pumps/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/costs-and-payback/",
+   "target": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/costs-and-payback/",
+   "target": "/how-heat-pumps-work/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/costs-and-payback/",
+   "target": "/installation-process/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/costs-and-payback/",
+   "target": "/suitability-for-older-homes/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/costs-and-payback/",
+   "target": "/what-grants-and-financial-support/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/suitability-for-older-homes/",
+   "target": "/air-source-vs-ground-source-heat-pumps/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/suitability-for-older-homes/",
+   "target": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/suitability-for-older-homes/",
+   "target": "/costs-and-payback/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/suitability-for-older-homes/",
+   "target": "/how-heat-pumps-work/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/suitability-for-older-homes/",
+   "target": "/installation-process/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/suitability-for-older-homes/",
+   "target": "/what-grants-and-financial-support/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/installation-process/",
+   "target": "/air-source-vs-ground-source-heat-pumps/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/installation-process/",
+   "target": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/installation-process/",
+   "target": "/costs-and-payback/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/installation-process/",
+   "target": "/how-heat-pumps-work/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/installation-process/",
+   "target": "/suitability-for-older-homes/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/installation-process/",
+   "target": "/what-grants-and-financial-support/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-grants-and-financial-support/",
+   "target": "/air-source-vs-ground-source-heat-pumps/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-grants-and-financial-support/",
+   "target": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-grants-and-financial-support/",
+   "target": "/costs-and-payback/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-grants-and-financial-support/",
+   "target": "/how-heat-pumps-work/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-grants-and-financial-support/",
+   "target": "/installation-process/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-grants-and-financial-support/",
+   "target": "/suitability-for-older-homes/",
+   "kind": "links_to"
+  }
+ ]
+}
