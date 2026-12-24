@@ -326,10 +326,10 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Shape
+  home_stat_shape: Structure
   home_stat_pages: Pages
-  home_stat_depth: Depth
-  home_stat_widest_layer: Widest layer
+  home_stat_depth: Levels
+  home_stat_widest_layer: Broadest section
   home_stat_main_branches: Main branches
   home_stat_major_sections: Major sections
   levels_label: levels
@@ -478,6 +478,12 @@ image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28-overview-social-
 share_hook: For most typical gas-heated UK homes in 2026, a heat pump is now a credible replacement for a boiler—but only when the home is surveyed properly,...
 social_card_layout: image
 social_image_alt: Preview card for "Choosing a Heat Pump for a Typical UK Home in 2026", with the selected article image beside the title.
+archetype: consumer_research
+page_role: overview
+role_data:
+  summary: For most typical gas-heated UK homes in 2026, a heat pump is now a credible replacement for a boiler—but only when the home is surveyed properly, insulated where needed, sized for its actual heat loss and installed by someone who understands low-temperature heating. Air source is the practical default for most households, while ground source is a specialist option rather than the norm. The financial case is real but…
+  heading: Choosing A Heat Pump For A Typical
+source_count: 14
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
 
@@ -612,20 +618,20 @@ It deliberately leaves out commercial and industrial heat-pump systems, detailed
 
 ## Endnotes {#endnotes}
 
-| 1. **Complete Heat Pump Guide 2026 \ | Heat Geek.** [https://www.heatgeek.com/heat-pump-guide-2026](https://www.heatgeek.com/heat-pump-guide-2026). Accessed 24 December 2026. |  |
+| 1.<a id="endnote-1"></a>**Complete Heat Pump Guide 2026 \ | Heat Geek.** [https://www.heatgeek.com/heat-pump-guide-2026](https://www.heatgeek.com/heat-pump-guide-2026). Accessed 24 December 2026. |  |
 | --- | --- | --- |
 | --- | --- |  |
-| 2. **Factcheck: What it really costs to heat a home in the UK with a heat pump \ | Carbon Brief.** [https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump](https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump). Accessed 24 December 2026. |  |
-| 3. **Domestic heat pumps: A rapid assessment of an emerging UK market \ | Oxford University Research Archive.** [https://ora.ox.ac.uk/objects/uuid:aea767ac-3ce5-43f9-ae01-88e104ef71d2/files/s9019s412q](https://ora.ox.ac.uk/objects/uuid:aea767ac-3ce5-43f9-ae01-88e104ef71d2/files/s9019s412q). Accessed 24 December 2026. |  |
-| 4. **Air Source Heat Pumps UK Guide 2026 \ | Axiom Eco Homes.** [https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/](https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/). Accessed 24 December 2026. |  |
-| 5. **Best Heat Pumps UK 2026: Honest Buyer’s Guide \ | Heat Pump HQ.** [https://heatpumphq.co.uk/blog/best-heat-pumps-uk-2026/](https://heatpumphq.co.uk/blog/best-heat-pumps-uk-2026/). Accessed 24 December 2026. |  |
-| 6. **UK Heat pump group argues for enhanced incentive funding \ | H&V News.** [https://www.hvnplus.co.uk/news/uk-heat-pump-group-argues-for-enhanced-incentive-funding-21-12-2026/](https://www.hvnplus.co.uk/news/uk-heat-pump-group-argues-for-enhanced-incentive-funding-21-12-2026/). Accessed 24 December 2026. |  |
-| 7. **The State of Heat Pumps in the UK: 2026 Report \ | Home Heat Pump Guide.** [https://homeheatpumpguide.co.uk/blog/state-of-heat-pumps-uk-2026-report](https://homeheatpumpguide.co.uk/blog/state-of-heat-pumps-uk-2026-report). Accessed 24 December 2026. |  |
-| 8. **No ban on gas boilers in UK warm homes plan but heat pumps get £2.7bn push \ | The Guardian.** [https://www.theguardian.com/environment/2026/jan/20/uk-warm-homes-plan-gas-boilers-billions-heat-pumps](https://www.theguardian.com/environment/2026/jan/20/uk-warm-homes-plan-gas-boilers-billions-heat-pumps). Accessed 24 December 2026. |  |
-| 9. **Best air source heat pumps in the UK 2026 \ | FMB Home Picks.** [https://www.fmb.org.uk/homepicks/heat-pumps/best-air-source-heat-pumps/](https://www.fmb.org.uk/homepicks/heat-pumps/best-air-source-heat-pumps/). Accessed 24 December 2026. |  |
-| 10. **Best heat pumps in the UK: Installation, price and efficiency compared \ | The Independent.** [https://www.independent.co.uk/home-improvement/best-heat-pumps-uk-b3064163.html](https://www.independent.co.uk/home-improvement/best-heat-pumps-uk-b3064163.html). Accessed 24 December 2026. |  |
-| 11. **Best Heat Pumps UK 2026 – Top Models Reviewed \ | Heat Pump Compared.** [https://www.heatpumpcompared.co.uk/guides/best-heat-pump-uk](https://www.heatpumpcompared.co.uk/guides/best-heat-pump-uk). Accessed 24 December 2026. |  |
-12. **‘It’s been a revelation’: [how heat pumps]({{ '/how-heat-pumps-work/' | relative_url }}) can cool your home as temperatures soar \| The Guardian.** [https://www.theguardian.com/environment/2026/aug/12/heat-pumps-cool-home-heatwave-hot-weather](https://www.theguardian.com/environment/2026/aug/12/heat-pumps-cool-home-heatwave-hot-weather). Accessed 24 December 2026.
+| 2.<a id="endnote-2"></a>**Factcheck: What it really costs to heat a home in the UK with a heat pump \ | Carbon Brief.** [https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump](https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump). Accessed 24 December 2026. |  |
+| 3.<a id="endnote-3"></a>**Domestic heat pumps: A rapid assessment of an emerging UK market \ | Oxford University Research Archive.** [https://ora.ox.ac.uk/objects/uuid:aea767ac-3ce5-43f9-ae01-88e104ef71d2/files/s9019s412q](https://ora.ox.ac.uk/objects/uuid:aea767ac-3ce5-43f9-ae01-88e104ef71d2/files/s9019s412q). Accessed 24 December 2026. |  |
+| 4.<a id="endnote-4"></a>**Air Source Heat Pumps UK Guide 2026 \ | Axiom Eco Homes.** [https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/](https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/). Accessed 24 December 2026. |  |
+| 5.<a id="endnote-5"></a>**Best Heat Pumps UK 2026: Honest Buyer’s Guide \ | Heat Pump HQ.** [https://heatpumphq.co.uk/blog/best-heat-pumps-uk-2026/](https://heatpumphq.co.uk/blog/best-heat-pumps-uk-2026/). Accessed 24 December 2026. |  |
+| 6.<a id="endnote-6"></a>**UK Heat pump group argues for enhanced incentive funding \ | H&V News.** [https://www.hvnplus.co.uk/news/uk-heat-pump-group-argues-for-enhanced-incentive-funding-21-12-2026/](https://www.hvnplus.co.uk/news/uk-heat-pump-group-argues-for-enhanced-incentive-funding-21-12-2026/). Accessed 24 December 2026. |  |
+| 7.<a id="endnote-7"></a>**The State of Heat Pumps in the UK: 2026 Report \ | Home Heat Pump Guide.** [https://homeheatpumpguide.co.uk/blog/state-of-heat-pumps-uk-2026-report](https://homeheatpumpguide.co.uk/blog/state-of-heat-pumps-uk-2026-report). Accessed 24 December 2026. |  |
+| 8.<a id="endnote-8"></a>**No ban on gas boilers in UK warm homes plan but heat pumps get £2.7bn push \ | The Guardian.** [https://www.theguardian.com/environment/2026/jan/20/uk-warm-homes-plan-gas-boilers-billions-heat-pumps](https://www.theguardian.com/environment/2026/jan/20/uk-warm-homes-plan-gas-boilers-billions-heat-pumps). Accessed 24 December 2026. |  |
+| 9.<a id="endnote-9"></a>**Best air source heat pumps in the UK 2026 \ | FMB Home Picks.** [https://www.fmb.org.uk/homepicks/heat-pumps/best-air-source-heat-pumps/](https://www.fmb.org.uk/homepicks/heat-pumps/best-air-source-heat-pumps/). Accessed 24 December 2026. |  |
+| 10.<a id="endnote-10"></a>**Best heat pumps in the UK: Installation, price and efficiency compared \ | The Independent.** [https://www.independent.co.uk/home-improvement/best-heat-pumps-uk-b3064163.html](https://www.independent.co.uk/home-improvement/best-heat-pumps-uk-b3064163.html). Accessed 24 December 2026. |  |
+| 11.<a id="endnote-11"></a>**Best Heat Pumps UK 2026 – Top Models Reviewed \ | Heat Pump Compared.** [https://www.heatpumpcompared.co.uk/guides/best-heat-pump-uk](https://www.heatpumpcompared.co.uk/guides/best-heat-pump-uk). Accessed 24 December 2026. |  |
+12.<a id="endnote-12"></a>**‘It’s been a revelation’: [how heat pumps]({{ '/how-heat-pumps-work/' | relative_url }}) can cool your home as temperatures soar \| The Guardian.** [https://www.theguardian.com/environment/2026/aug/12/heat-pumps-cool-home-heatwave-hot-weather](https://www.theguardian.com/environment/2026/aug/12/heat-pumps-cool-home-heatwave-hot-weather). Accessed 24 December 2026.
 
-| 13. **Air source heat pump \ | Wikipedia.** [https://en.wikipedia.org/wiki/Air\_source\_heat\_pump](https://en.wikipedia.org/wiki/Air_source_heat_pump). Accessed 24 December 2026. |  |
-| 14. **Heat pumps in Europe: perspectives and innovation challenges \ | Progress in Energy.** [https://iopscience.iop.org/article/10.1088/2516-1083/ade94a](https://iopscience.iop.org/article/10.1088/2516-1083/ade94a). Accessed 24 December 2026. |  |
+| 13.<a id="endnote-13"></a>**Air source heat pump \ | Wikipedia.** [https://en.wikipedia.org/wiki/Air\_source\_heat\_pump](https://en.wikipedia.org/wiki/Air_source_heat_pump). Accessed 24 December 2026. |  |
+| 14.<a id="endnote-14"></a>**Heat pumps in Europe: perspectives and innovation challenges \ | Progress in Energy.** [https://iopscience.iop.org/article/10.1088/2516-1083/ade94a](https://iopscience.iop.org/article/10.1088/2516-1083/ade94a). Accessed 24 December 2026. |  |

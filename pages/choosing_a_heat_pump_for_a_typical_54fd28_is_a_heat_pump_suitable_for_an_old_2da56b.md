@@ -334,10 +334,10 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Shape
+  home_stat_shape: Structure
   home_stat_pages: Pages
-  home_stat_depth: Depth
-  home_stat_widest_layer: Widest layer
+  home_stat_depth: Levels
+  home_stat_widest_layer: Broadest section
   home_stat_main_branches: Main branches
   home_stat_major_sections: Major sections
   levels_label: levels
@@ -448,9 +448,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: choosing_a_heat_pump_for_a_typical_54fd28
-  title: Choosing a Heat Pump for a Typical UK Home in 2026
+  title: choosing a heat pump for a typical UK home in 2026
   permalink: /choosing-a-heat-pump-for-a-typical-uk/
-  short_title: Choosing a Heat Pump for a Typical UK Home in 2026
+  short_title: choosing a heat pump for a typical UK home in 2026
   heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -501,6 +501,15 @@ image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_s
 share_hook: What you are deciding between
 social_card_layout: image
 social_image_alt: Preview card for "Is a heat pump suitable for an older or poorly insulated UK home?", with the selected article image beside the title.
+archetype: consumer_research
+page_role: overview
+role_data:
+  key_facts:
+  - Install a heat pump now, with a design that accounts for the current fabric. Possible, but likely to mean a larger unit, higher flow temperatures, radiator changes and higher running costs than a well-insulated home.
+  - Wait and fix the fabric now, revisiting the heat pump when the boiler fails. This can be sensible where the boiler is working, the budget is tight and the property needs major work before a low-temperature system will perform well.
+  summary: A heat pump can be suitable for an older or poorly insulated UK home, but the honest verdict is conditional rather than a blanket yes. The weight of independent and consumer evidence says a heat pump can work in almost any property if it is correctly sized and the heating system is designed for it, but the work required to make it work well can be substantial in a hard-to-treat older home. The International Energy…
+  heading: Choosing A Heat Pump For A Typical Is A Heat Pump Suitable For An Old
+source_count: 18
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
 
@@ -526,10 +535,10 @@ A heat pump can be suitable for an older or poorly insulated UK home, but the ho
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/what-grants-and-financial-support/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants and support</span><span class="article-branch-link-heading">What grants and financial support are available for heat pumps in the UK in 2026?</span></a></li>
-<li><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Choosing a Heat Pump for a Typical UK Home in 2026</span></a></li>
-<li><a href="{{ '/installation-process/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Installation process</span><span class="article-branch-link-heading">What does installation involve, how long does it take and what disruption should homeowners expect?</span></a></li>
 <li><a href="{{ '/how-heat-pumps-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How heat pumps work</span><span class="article-branch-link-heading">How does a heat pump work?</span></a></li>
+<li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which suits a typical UK home?</span></a></li>
+<li><a href="{{ '/installation-process/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Installation process</span><span class="article-branch-link-heading">What does installation involve, how long does it take and what disruption should homeowners expect?</span></a></li>
+<li><a href="{{ '/what-grants-and-financial-support/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants and support</span><span class="article-branch-link-heading">What grants and financial support are available for heat pumps in the UK in 2026?</span></a></li>
 <li><a href="{{ '/costs-and-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Costs and payback</span><span class="article-branch-link-heading">How much does it cost to buy, install and run a heat pump in the UK in 2026?</span></a></li>
 </ul>
 </section>
@@ -603,7 +612,7 @@ For an older, poorly insulated home, the honest approach is to model the running
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/doLGzm_WGaY" title="Considering a ground source heat pump? Watch this first..." loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=doLGzm_WGaY" target="_blank" rel="noopener noreferrer">Considering a ground source heat pump? Watch this first...</a></p><p class="youtube-embed-meta">Channel: Elite Renewables</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=doLGzm_WGaY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=doLGzm_WGaY">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/49lMQBfuQco" title="Size Really Does Matter When It Comes to a Heat Pump!" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=49lMQBfuQco" target="_blank" rel="noopener noreferrer">Size Really Does Matter When It Comes to a Heat Pump!</a></p><p class="youtube-embed-meta">Channel: Everything Electric TECH</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=49lMQBfuQco" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=49lMQBfuQco">Open on YouTube</a></p></div></div></div>
 
 ## Risks, caveats and what could change the answer {#risks-caveats-and-what-could-change-the-answer}
 
@@ -641,24 +650,24 @@ For many older UK homes, a heat pump is a sensible medium-term replacement for a
 
 ## Endnotes {#endnotes}
 
-| 1. **My home isn't insulated: can I still get a heat pump? \ | E.ON Next.** [https://www.eonnext.com/blog/my-home-is-not-insulated-can-i-get-a-heat-pump](https://www.eonnext.com/blog/my-home-is-not-insulated-can-i-get-a-heat-pump). Accessed 24 December 2026. |  |
+| 1.<a id="endnote-1"></a>**My home isn't insulated: can I still get a heat pump? \ | E.ON Next.** [https://www.eonnext.com/blog/my-home-is-not-insulated-can-i-get-a-heat-pump](https://www.eonnext.com/blog/my-home-is-not-insulated-can-i-get-a-heat-pump). Accessed 24 December 2026. |  |
 | --- | --- | --- |
 | --- | --- |  |
-| 2. **Is My Home Suitable for a Heat Pump? UK Guide 2026 \ | Heat Pump HQ.** [https://heatpumphq.co.uk/blog/is-my-home-suitable-for-a-heat-pump/](https://heatpumphq.co.uk/blog/is-my-home-suitable-for-a-heat-pump/). Accessed 24 December 2026. |  |
-| 3. **Are heat pumps suitable for old homes? We ask the experts \ | Homebuilding & Renovating.** [https://www.homebuilding.co.uk/advice/are-heat-pumps-suitable-for-old-homes](https://www.homebuilding.co.uk/advice/are-heat-pumps-suitable-for-old-homes). Accessed 24 December 2026. |  |
-| 4. **Can a Heat Pump Work in a Poorly Insulated Home? \ | Home Heat Pump Guide.** [https://homeheatpumpguide.co.uk/blog/heat-pump-poorly-insulated-house](https://homeheatpumpguide.co.uk/blog/heat-pump-poorly-insulated-house). Accessed 24 December 2026. |  |
-| 5. **Examining the Risk of Summertime Overheating in UK Social Housing Dwellings Retrofitted with Heat Pumps \ | Atmosphere.** [https://www.mdpi.com/2073-4433/14/11/1617](https://www.mdpi.com/2073-4433/14/11/1617). Accessed 24 December 2026. |  |
-| 6. **Do heat pumps work in old houses? \ | Viessmann UK.** [https://www.viessmann.co.uk/en/heating-advice/heat-pumps/do-heat-pumps-work-old-houses.html](https://www.viessmann.co.uk/en/heating-advice/heat-pumps/do-heat-pumps-work-old-houses.html). Accessed 24 December 2026. |  |
-| 7. **National Deployment of Domestic Geothermal Heat Pump Technology: Observations on the UK Experience 1995–2013 \ | Energies.** [https://www.mdpi.com/1996-1073/7/8/5460](https://www.mdpi.com/1996-1073/7/8/5460). Accessed 24 December 2026. |  |
-| 8. **Are Heat Pumps Worth It for an Old House? \ | Home Heat Pump Guide.** [https://homeheatpumpguide.co.uk/blog/are-heat-pumps-worth-it-for-an-old-house](https://homeheatpumpguide.co.uk/blog/are-heat-pumps-worth-it-for-an-old-house). Accessed 24 December 2026. |  |
-| 9. **Do heat pumps work in large or old homes? Homeowners give their verdict \ | The Independent.** [https://www.independent.co.uk/home-improvement/heat-pumps-work-large-old-houses-b2944376.html](https://www.independent.co.uk/home-improvement/heat-pumps-work-large-old-houses-b2944376.html). Accessed 24 December 2026. |  |
-| 10. **Air source heat pump \ | Wikipedia.** [https://en.wikipedia.org/wiki/Air\_source\_heat\_pump](https://en.wikipedia.org/wiki/Air_source_heat_pump). Accessed 24 December 2026. |  |
-| 11. **Does a heat pump work in a house with poor insulation? \ | International Energy Agency.** [https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation](https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation). Accessed 24 December 2026. |  |
-| 12. **Review of the Role of Heat Pumps in Decarbonization of the Building Sector \ | Energies.** [https://www.mdpi.com/1996-1073/18/13/3255](https://www.mdpi.com/1996-1073/18/13/3255). Accessed 24 December 2026. |  |
-| 13. **Complete Heat Pump Guide 2026 \ | Heat Geek.** [https://www.heatgeek.com/heat-pump-guide-2026](https://www.heatgeek.com/heat-pump-guide-2026). Accessed 24 December 2026. |  |
-| 14. **Factcheck: What it really costs to heat a home in the UK with a heat pump \ | Carbon Brief.** [https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump](https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump). Accessed 24 December 2026. |  |
-| 15. **Air Source Heat Pumps UK Guide 2026 \ | Axiom Eco Homes.** [https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/](https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/). Accessed 24 December 2026. |  |
-16. **Heat Pump Installation Costs 2026 \| Latest UK Prices Guide \| BoilerCentral.** [https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/](https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/). Accessed 24 December 2026.
+| 2.<a id="endnote-2"></a>**Is My Home Suitable for a Heat Pump? UK Guide 2026 \ | Heat Pump HQ.** [https://heatpumphq.co.uk/blog/is-my-home-suitable-for-a-heat-pump/](https://heatpumphq.co.uk/blog/is-my-home-suitable-for-a-heat-pump/). Accessed 24 December 2026. |  |
+| 3.<a id="endnote-3"></a>**Are heat pumps suitable for old homes? We ask the experts \ | Homebuilding & Renovating.** [https://www.homebuilding.co.uk/advice/are-heat-pumps-suitable-for-old-homes](https://www.homebuilding.co.uk/advice/are-heat-pumps-suitable-for-old-homes). Accessed 24 December 2026. |  |
+| 4.<a id="endnote-4"></a>**Can a Heat Pump Work in a Poorly Insulated Home? \ | Home Heat Pump Guide.** [https://homeheatpumpguide.co.uk/blog/heat-pump-poorly-insulated-house](https://homeheatpumpguide.co.uk/blog/heat-pump-poorly-insulated-house). Accessed 24 December 2026. |  |
+| 5.<a id="endnote-5"></a>**Examining the Risk of Summertime Overheating in UK Social Housing Dwellings Retrofitted with Heat Pumps \ | Atmosphere.** [https://www.mdpi.com/2073-4433/14/11/1617](https://www.mdpi.com/2073-4433/14/11/1617). Accessed 24 December 2026. |  |
+| 6.<a id="endnote-6"></a>**Do heat pumps work in old houses? \ | Viessmann UK.** [https://www.viessmann.co.uk/en/heating-advice/heat-pumps/do-heat-pumps-work-old-houses.html](https://www.viessmann.co.uk/en/heating-advice/heat-pumps/do-heat-pumps-work-old-houses.html). Accessed 24 December 2026. |  |
+| 7.<a id="endnote-7"></a>**National Deployment of Domestic Geothermal Heat Pump Technology: Observations on the UK Experience 1995–2013 \ | Energies.** [https://www.mdpi.com/1996-1073/7/8/5460](https://www.mdpi.com/1996-1073/7/8/5460). Accessed 24 December 2026. |  |
+| 8.<a id="endnote-8"></a>**Are Heat Pumps Worth It for an Old House? \ | Home Heat Pump Guide.** [https://homeheatpumpguide.co.uk/blog/are-heat-pumps-worth-it-for-an-old-house](https://homeheatpumpguide.co.uk/blog/are-heat-pumps-worth-it-for-an-old-house). Accessed 24 December 2026. |  |
+| 9.<a id="endnote-9"></a>**Do heat pumps work in large or old homes? Homeowners give their verdict \ | The Independent.** [https://www.independent.co.uk/home-improvement/heat-pumps-work-large-old-houses-b2944376.html](https://www.independent.co.uk/home-improvement/heat-pumps-work-large-old-houses-b2944376.html). Accessed 24 December 2026. |  |
+| 10.<a id="endnote-10"></a>**Air source heat pump \ | Wikipedia.** [https://en.wikipedia.org/wiki/Air\_source\_heat\_pump](https://en.wikipedia.org/wiki/Air_source_heat_pump). Accessed 24 December 2026. |  |
+| 11.<a id="endnote-11"></a>**Does a heat pump work in a house with poor insulation? \ | International Energy Agency.** [https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation](https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation). Accessed 24 December 2026. |  |
+| 12.<a id="endnote-12"></a>**Review of the Role of Heat Pumps in Decarbonization of the Building Sector \ | Energies.** [https://www.mdpi.com/1996-1073/18/13/3255](https://www.mdpi.com/1996-1073/18/13/3255). Accessed 24 December 2026. |  |
+| 13.<a id="endnote-13"></a>**Complete Heat Pump Guide 2026 \ | Heat Geek.** [https://www.heatgeek.com/heat-pump-guide-2026](https://www.heatgeek.com/heat-pump-guide-2026). Accessed 24 December 2026. |  |
+| 14.<a id="endnote-14"></a>**Factcheck: What it really costs to heat a home in the UK with a heat pump \ | Carbon Brief.** [https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump](https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump). Accessed 24 December 2026. |  |
+| 15.<a id="endnote-15"></a>**Air Source Heat Pumps UK Guide 2026 \ | Axiom Eco Homes.** [https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/](https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/). Accessed 24 December 2026. |  |
+16.<a id="endnote-16"></a>**Heat Pump Installation Costs 2026 \| Latest UK Prices Guide \| BoilerCentral.** [https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/](https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/). Accessed 24 December 2026.
 
-| 17. **Air source heat pump costs and savings \ | Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd). Accessed 24 December 2026. |  |
-| 18. **Air source heat pumps \ | Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/air-source-heat-pumps/](https://energysavingtrust.org.uk/advice/air-source-heat-pumps/). Accessed 24 December 2026. |  |
+| 17.<a id="endnote-17"></a>**Air source heat pump costs and savings \ | Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd). Accessed 24 December 2026. |  |
+| 18.<a id="endnote-18"></a>**Air source heat pumps \ | Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/air-source-heat-pumps/](https://energysavingtrust.org.uk/advice/air-source-heat-pumps/). Accessed 24 December 2026. |  |

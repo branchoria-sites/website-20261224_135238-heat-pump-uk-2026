@@ -334,10 +334,10 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Shape
+  home_stat_shape: Structure
   home_stat_pages: Pages
-  home_stat_depth: Depth
-  home_stat_widest_layer: Widest layer
+  home_stat_depth: Levels
+  home_stat_widest_layer: Broadest section
   home_stat_main_branches: Main branches
   home_stat_major_sections: Major sections
   levels_label: levels
@@ -501,6 +501,19 @@ image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_
 share_hook: What the evidence and official sources show
 social_card_layout: image
 social_image_alt: Preview card for "How does a heat pump work?", with the selected article image beside the title.
+archetype: consumer_research
+page_role: overview
+role_data:
+  key_facts:
+  - Absorb heat at the source. A cold refrigerant in the outdoor or ground heat exchanger absorbs low-temperature heat and evaporates. Even cold air contains heat, which is why an air-source unit can operate in winter.
+  - Compress the refrigerant. An electrically driven compressor raises pressure and temperature. This is the main energy input and the reason the heat can be delivered at a temperature useful for the house.
+  - Release heat to the sink. In the indoor heat exchanger, the refrigerant condenses and gives up heat to water for radiators, underfloor heating or a hot-water cylinder.
+  - Expand and repeat. An expansion valve reduces the refrigerant’s pressure and temperature, and the cycle begins again.
+  - Hot water and controls. Consumer guides describe heat pumps supplying heating and hot water; the cylinder and controls are part of the system design, not accessories.
+  - Installation quality. Manufacturer guides describe installation as part of the overall outcome. The cycle is simple; the system design and commissioning are not.
+  summary: 'A heat pump heats a UK home by moving heat from outside into the building, rather than generating it by burning gas. It uses electricity to run a compressor and a sealed refrigerant cycle: the refrigerant absorbs low-temperature heat from outdoor air or the ground, is compressed to a higher temperature, and releases that heat to radiators, underfloor heating or a hot-water cylinder. The key number is the coefficient…'
+  heading: Choosing A Heat Pump For A Typical How Does A Heat Pump Work
+source_count: 12
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
 
@@ -623,19 +636,19 @@ The main caveats are straightforward. A typical COP of around four is not a prom
 
 ## Endnotes {#endnotes}
 
-1. **What Is A Heat Pump And How Does It Work? \| Carrier.** [https://www.carrier.com/us/en/residential/hvac-resources/heat-pumps/what-is-a-heat-pump-how-does-it-work/](https://www.carrier.com/us/en/residential/hvac-resources/heat-pumps/what-is-a-heat-pump-how-does-it-work/). Accessed 24 December 2026.
+1.<a id="endnote-1"></a>**What Is A Heat Pump And How Does It Work? \| Carrier.** [https://www.carrier.com/us/en/residential/hvac-resources/heat-pumps/what-is-a-heat-pump-how-does-it-work/](https://www.carrier.com/us/en/residential/hvac-resources/heat-pumps/what-is-a-heat-pump-how-does-it-work/). Accessed 24 December 2026.
 
 | --- | --- |
-2. **What is a heat pump and how does it work? \| OpenAlex.** [https://openalex.org/works/W4239911097](https://openalex.org/works/W4239911097). Accessed 24 December 2026.
+2.<a id="endnote-2"></a>**What is a heat pump and how does it work? \| OpenAlex.** [https://openalex.org/works/W4239911097](https://openalex.org/works/W4239911097). Accessed 24 December 2026.
 
 | --- | --- |
-3. **How Does a Geothermal Heat Pump Work \| YouTube.** [https://www.youtube.com/watch?v=mWSybmZgQO4](https://www.youtube.com/watch?v=mWSybmZgQO4). Accessed 24 December 2026.
-4. **Energy Efficiency Technologies – Air Source Heat Pump vs. Ground Source Heat Pump \| Canadian Center of Science and Education.** [https://www.ccsenet.org/journal/index.php/jsd/article/view/2986](https://www.ccsenet.org/journal/index.php/jsd/article/view/2986). Accessed 24 December 2026.
-5. **An in-depth guide to how a heat pump works \| Daikin UK.** [https://www.daikin.co.uk/en\_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html](https://www.daikin.co.uk/en_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html). Accessed 24 December 2026.
-6. **Heat pump \| Wikipedia.** [https://en.wikipedia.org/wiki/Heat\_pump](https://en.wikipedia.org/wiki/Heat_pump). Accessed 24 December 2026.
-7. **Air source heat pump \| Wikipedia.** [https://en.wikipedia.org/wiki/Air\_source\_heat\_pump](https://en.wikipedia.org/wiki/Air_source_heat_pump). Accessed 24 December 2026.
-8. **What are air source heat pumps and how do they work? \| British Gas.** [https://www.britishgas.co.uk/heating/guides/air-source-heat-pumps-explained.html](https://www.britishgas.co.uk/heating/guides/air-source-heat-pumps-explained.html). Accessed 24 December 2026.
-9. **How a heat pump works \| International Energy Agency.** [https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works](https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works). Accessed 24 December 2026.
-10. **Heat pump and refrigeration cycle \| Wikipedia.** [https://en.wikipedia.org/wiki/Heat\_pump\_and\_refrigeration\_cycle](https://en.wikipedia.org/wiki/Heat_pump_and_refrigeration_cycle). Accessed 24 December 2026.
-11. **Heat pumps explained \| MoneySavingExpert.** [https://www.moneysavingexpert.com/utilities/heat-pump/](https://www.moneysavingexpert.com/utilities/heat-pump/). Accessed 24 December 2026.
-12. **Heat pumps: how they work, costs and savings \| Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/](https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/). Accessed 24 December 2026.
+3.<a id="endnote-3"></a>**How Does a Geothermal Heat Pump Work \| YouTube.** [https://www.youtube.com/watch?v=mWSybmZgQO4](https://www.youtube.com/watch?v=mWSybmZgQO4). Accessed 24 December 2026.
+4.<a id="endnote-4"></a>**Energy Efficiency Technologies – Air Source Heat Pump vs. Ground Source Heat Pump \| Canadian Center of Science and Education.** [https://www.ccsenet.org/journal/index.php/jsd/article/view/2986](https://www.ccsenet.org/journal/index.php/jsd/article/view/2986). Accessed 24 December 2026.
+5.<a id="endnote-5"></a>**An in-depth guide to how a heat pump works \| Daikin UK.** [https://www.daikin.co.uk/en\_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html](https://www.daikin.co.uk/en_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html). Accessed 24 December 2026.
+6.<a id="endnote-6"></a>**Heat pump \| Wikipedia.** [https://en.wikipedia.org/wiki/Heat\_pump](https://en.wikipedia.org/wiki/Heat_pump). Accessed 24 December 2026.
+7.<a id="endnote-7"></a>**Air source heat pump \| Wikipedia.** [https://en.wikipedia.org/wiki/Air\_source\_heat\_pump](https://en.wikipedia.org/wiki/Air_source_heat_pump). Accessed 24 December 2026.
+8.<a id="endnote-8"></a>**What are air source heat pumps and how do they work? \| British Gas.** [https://www.britishgas.co.uk/heating/guides/air-source-heat-pumps-explained.html](https://www.britishgas.co.uk/heating/guides/air-source-heat-pumps-explained.html). Accessed 24 December 2026.
+9.<a id="endnote-9"></a>**How a heat pump works \| International Energy Agency.** [https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works](https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works). Accessed 24 December 2026.
+10.<a id="endnote-10"></a>**Heat pump and refrigeration cycle \| Wikipedia.** [https://en.wikipedia.org/wiki/Heat\_pump\_and\_refrigeration\_cycle](https://en.wikipedia.org/wiki/Heat_pump_and_refrigeration_cycle). Accessed 24 December 2026.
+11.<a id="endnote-11"></a>**Heat pumps explained \| MoneySavingExpert.** [https://www.moneysavingexpert.com/utilities/heat-pump/](https://www.moneysavingexpert.com/utilities/heat-pump/). Accessed 24 December 2026.
+12.<a id="endnote-12"></a>**Heat pumps: how they work, costs and savings \| Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/](https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/). Accessed 24 December 2026.

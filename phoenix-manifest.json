@@ -14,7 +14,7 @@
   },
   "release_id": "release-cba6503d30188a3b4da9",
   "previous_release_id": "release-cba6503d30188a3b4da9",
-  "generated_at": "2026-12-24T13:41:06Z",
+  "generated_at": "2026-12-24T19:59:17Z",
   "entity_entrypoints": [],
   "pages": [
     {
@@ -136,7 +136,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:dd260f3ce987de33ae2771eed35f67359a07361c1180328b77b76f05703bf922",
       "reconciliation_fingerprint": "sha256:ddcfadd0b108f04aaca83a6d9afda0ba99189e5a8cf16e56592a037bf73d16f0",
-      "updated_at": "2026-12-24T13:39:29Z"
+      "updated_at": "2026-12-24T19:58:01Z"
     },
     {
       "id": "page:is-a-heat-pump-suitable-for-an-older-or-poorly-insulated-uk-home",

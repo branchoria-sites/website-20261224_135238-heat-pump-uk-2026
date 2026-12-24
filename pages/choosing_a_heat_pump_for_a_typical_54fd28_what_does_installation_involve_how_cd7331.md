@@ -334,10 +334,10 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Shape
+  home_stat_shape: Structure
   home_stat_pages: Pages
-  home_stat_depth: Depth
-  home_stat_widest_layer: Widest layer
+  home_stat_depth: Levels
+  home_stat_widest_layer: Broadest section
   home_stat_main_branches: Main branches
   home_stat_major_sections: Major sections
   levels_label: levels
@@ -501,6 +501,16 @@ image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_does_instal
 share_hook: What the evidence and official sources show
 social_card_layout: image
 social_image_alt: Preview card for "What does installation involve, how long does it take and what disruption should homeowners expect?", with the selected article image beside the title.
+archetype: consumer_research
+page_role: overview
+role_data:
+  key_facts:
+  - Whether the emitters stay. Keeping existing radiators is the fastest route; replacing or adding radiators room by room is the main source of internal disruption.
+  - Whether a cylinder is installed or moved. A combi-to-cylinder conversion involves new hot-water storage and associated pipework; a home that already has a cylinder may need far less.
+  - Electrical upgrades. A marginal supply or a packed consumer unit can add a discrete task and a discrete wait.
+  summary: 'Installing a heat pump in a typical UK home is a bigger job than swapping one boiler for another, but it is a defined sequence rather than an open-ended building project. In outline: an installer surveys the property, calculates heat loss, designs the system, positions an outdoor unit, fits or adapts the heat pump indoors, checks or replaces radiators, adds or reconfigures a hot-water cylinder, makes electrical and…'
+  heading: Choosing A Heat Pump For A Typical What Does Installation Involve How
+source_count: 17
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
 
@@ -522,8 +532,8 @@ Related pages in this guide: [How heat pumps work]({{ 'how-heat-pumps-work/' | r
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which suits a typical UK home?</span></a></li>
 <li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Is a heat pump suitable for an older or poorly insulated UK home?</span></a></li>
+<li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which suits a typical UK home?</span></a></li>
 <li><a href="{{ '/how-heat-pumps-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How heat pumps work</span><span class="article-branch-link-heading">How does a heat pump work?</span></a></li>
 <li><a href="{{ '/what-grants-and-financial-support/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants and support</span><span class="article-branch-link-heading">What grants and financial support are available for heat pumps in the UK in 2026?</span></a></li>
 <li><a href="{{ '/costs-and-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Costs and payback</span><span class="article-branch-link-heading">How much does it cost to buy, install and run a heat pump in the UK in 2026?</span></a></li>
@@ -563,7 +573,7 @@ Heat Pump HQ’s 2026 suitability checklist describes what an installer is actua
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/xi6SLXByy_Q" title="Heatpumps showdown for UK homes." loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=xi6SLXByy_Q" target="_blank" rel="noopener noreferrer">Heatpumps showdown for UK homes.</a></p><p class="youtube-embed-meta">Channel: Nano Tech Travel Review</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=xi6SLXByy_Q" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=xi6SLXByy_Q">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/49lMQBfuQco" title="Size Really Does Matter When It Comes to a Heat Pump!" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=49lMQBfuQco" target="_blank" rel="noopener noreferrer">Size Really Does Matter When It Comes to a Heat Pump!</a></p><p class="youtube-embed-meta">Channel: Everything Electric TECH</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=49lMQBfuQco" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=49lMQBfuQco">Open on YouTube</a></p></div></div></div>
 
 ## What drives duration and disruption {#what-drives-duration-and-disruption}
 
@@ -578,7 +588,7 @@ Duration is driven less by the heat pump than by the scope around it. Four facto
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/hubp4eh-xxQ" title="Is a heat pump worth it in the UK?" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=hubp4eh-xxQ" target="_blank" rel="noopener noreferrer">Is a heat pump worth it in the UK?</a></p><p class="youtube-embed-meta">Channel: Wealth, Health &amp; Life with Seb</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=hubp4eh-xxQ" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=hubp4eh-xxQ">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/xi6SLXByy_Q" title="Heatpumps showdown for UK homes." loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=xi6SLXByy_Q" target="_blank" rel="noopener noreferrer">Heatpumps showdown for UK homes.</a></p><p class="youtube-embed-meta">Channel: Nano Tech Travel Review</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=xi6SLXByy_Q" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=xi6SLXByy_Q">Open on YouTube</a></p></div></div></div>
 
 ## What the evidence shows — and what it does not {#what-the-evidence-shows--and-what-it-does-not}
 
@@ -600,7 +610,7 @@ What the evidence does **not** support is a confident claim that “a typical in
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/doLGzm_WGaY" title="Considering a ground source heat pump? Watch this first..." loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=doLGzm_WGaY" target="_blank" rel="noopener noreferrer">Considering a ground source heat pump? Watch this first...</a></p><p class="youtube-embed-meta">Channel: Elite Renewables</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=doLGzm_WGaY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=doLGzm_WGaY">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/hubp4eh-xxQ" title="Is a heat pump worth it in the UK?" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=hubp4eh-xxQ" target="_blank" rel="noopener noreferrer">Is a heat pump worth it in the UK?</a></p><p class="youtube-embed-meta">Channel: Wealth, Health &amp; Life with Seb</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=hubp4eh-xxQ" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=hubp4eh-xxQ">Open on YouTube</a></p></div></div></div>
 
 ## Practical next steps and caveats {#practical-next-steps-and-caveats}
 
@@ -615,22 +625,22 @@ The realistic expectation is this: a straightforward air source installation wit
 
 ## Endnotes {#endnotes}
 
-| 1. **Air Source Heat Pumps UK Guide 2026 \ | Axiom Eco Homes.** [https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/](https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/). Accessed 24 December 2026. |  |
+| 1.<a id="endnote-1"></a>**Air Source Heat Pumps UK Guide 2026 \ | Axiom Eco Homes.** [https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/](https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/). Accessed 24 December 2026. |  |
 | --- | --- | --- |
 | --- | --- |  |
-| 2. **Air source heat pump \ | Wikipedia.** [https://en.wikipedia.org/wiki/Air\_source\_heat\_pump](https://en.wikipedia.org/wiki/Air_source_heat_pump). Accessed 24 December 2026. |  |
-| 3. **Best heat pumps in the UK: Installation, price and efficiency compared \ | The Independent.** [https://www.independent.co.uk/home-improvement/best-heat-pumps-uk-b3064163.html](https://www.independent.co.uk/home-improvement/best-heat-pumps-uk-b3064163.html). Accessed 24 December 2026. |  |
-| 4. **Air source heat pump costs and savings \ | Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd). Accessed 24 December 2026. |  |
-| 5. **Complete Heat Pump Guide 2026 \ | Heat Geek.** [https://www.heatgeek.com/heat-pump-guide-2026](https://www.heatgeek.com/heat-pump-guide-2026). Accessed 24 December 2026. |  |
-| 6. **Is My Home Suitable for a Heat Pump? UK Guide 2026 \ | Heat Pump HQ.** [https://heatpumphq.co.uk/blog/is-my-home-suitable-for-a-heat-pump/](https://heatpumphq.co.uk/blog/is-my-home-suitable-for-a-heat-pump/). Accessed 24 December 2026. |  |
-| 7. **What it's really like to have a heat pump \ | Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI). Accessed 24 December 2026. |  |
-| 8. **Ground Source vs Air Source Heat Pumps – Which is Best for You \ | EDF.** [https://www.edfenergy.com/energywise/ground-source-vs-air-source-heat-pumps](https://www.edfenergy.com/energywise/ground-source-vs-air-source-heat-pumps). Accessed 24 December 2026. |  |
-| 9. **My home isn't insulated: can I still get a heat pump? \ | E.ON Next.** [https://www.eonnext.com/blog/my-home-is-not-insulated-can-i-get-a-heat-pump](https://www.eonnext.com/blog/my-home-is-not-insulated-can-i-get-a-heat-pump). Accessed 24 December 2026. |  |
-| 10. **Heat Pump Cost UK 2026: What Installation Actually Costs \ | Heat Pump HQ.** [https://heatpumphq.co.uk/blog/heat-pump-cost-uk-2026/](https://heatpumphq.co.uk/blog/heat-pump-cost-uk-2026/). Accessed 24 December 2026. |  |
-| 11. **Government grants for heat pumps \ | OVO.** [https://solar-and-heating.ovo.com/blog/air-source-heat-pump-grants](https://solar-and-heating.ovo.com/blog/air-source-heat-pump-grants). Accessed 24 December 2026. |  |
-| 12. **UK Heat Pump Grants in 2026: What Homeowners Need to Know \ | Grant UK.** [https://www.grantuk.com/about/blog/heat-pump-grants-and-incentives-in-the-uk/](https://www.grantuk.com/about/blog/heat-pump-grants-and-incentives-in-the-uk/). Accessed 24 December 2026. |  |
-| 13. **An in-depth guide to how a heat pump works \ | Daikin UK.** [https://www.daikin.co.uk/en\_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html](https://www.daikin.co.uk/en_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html). Accessed 24 December 2026. |  |
-| 14. **Heat pumps: how they work, costs and savings \ | Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/](https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/). Accessed 24 December 2026. |  |
-| 15. **Warm Homes Plan (HTML) \ | GOV.UK.** [https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html](https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html). Accessed 24 December 2026. |  |
-| 16. **Air source heat pumps \ | Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/air-source-heat-pumps/](https://energysavingtrust.org.uk/advice/air-source-heat-pumps/). Accessed 24 December 2026. |  |
-17. **Heat Pump Installation Costs 2026 \| Latest UK Prices Guide \| BoilerCentral.** [https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/](https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/). Accessed 24 December 2026.
+| 2.<a id="endnote-2"></a>**Air source heat pump \ | Wikipedia.** [https://en.wikipedia.org/wiki/Air\_source\_heat\_pump](https://en.wikipedia.org/wiki/Air_source_heat_pump). Accessed 24 December 2026. |  |
+| 3.<a id="endnote-3"></a>**Best heat pumps in the UK: Installation, price and efficiency compared \ | The Independent.** [https://www.independent.co.uk/home-improvement/best-heat-pumps-uk-b3064163.html](https://www.independent.co.uk/home-improvement/best-heat-pumps-uk-b3064163.html). Accessed 24 December 2026. |  |
+| 4.<a id="endnote-4"></a>**Air source heat pump costs and savings \ | Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd). Accessed 24 December 2026. |  |
+| 5.<a id="endnote-5"></a>**Complete Heat Pump Guide 2026 \ | Heat Geek.** [https://www.heatgeek.com/heat-pump-guide-2026](https://www.heatgeek.com/heat-pump-guide-2026). Accessed 24 December 2026. |  |
+| 6.<a id="endnote-6"></a>**Is My Home Suitable for a Heat Pump? UK Guide 2026 \ | Heat Pump HQ.** [https://heatpumphq.co.uk/blog/is-my-home-suitable-for-a-heat-pump/](https://heatpumphq.co.uk/blog/is-my-home-suitable-for-a-heat-pump/). Accessed 24 December 2026. |  |
+| 7.<a id="endnote-7"></a>**What it's really like to have a heat pump \ | Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI). Accessed 24 December 2026. |  |
+| 8.<a id="endnote-8"></a>**Ground Source vs Air Source Heat Pumps – Which is Best for You \ | EDF.** [https://www.edfenergy.com/energywise/ground-source-vs-air-source-heat-pumps](https://www.edfenergy.com/energywise/ground-source-vs-air-source-heat-pumps). Accessed 24 December 2026. |  |
+| 9.<a id="endnote-9"></a>**My home isn't insulated: can I still get a heat pump? \ | E.ON Next.** [https://www.eonnext.com/blog/my-home-is-not-insulated-can-i-get-a-heat-pump](https://www.eonnext.com/blog/my-home-is-not-insulated-can-i-get-a-heat-pump). Accessed 24 December 2026. |  |
+| 10.<a id="endnote-10"></a>**Heat Pump Cost UK 2026: What Installation Actually Costs \ | Heat Pump HQ.** [https://heatpumphq.co.uk/blog/heat-pump-cost-uk-2026/](https://heatpumphq.co.uk/blog/heat-pump-cost-uk-2026/). Accessed 24 December 2026. |  |
+| 11.<a id="endnote-11"></a>**Government grants for heat pumps \ | OVO.** [https://solar-and-heating.ovo.com/blog/air-source-heat-pump-grants](https://solar-and-heating.ovo.com/blog/air-source-heat-pump-grants). Accessed 24 December 2026. |  |
+| 12.<a id="endnote-12"></a>**UK Heat Pump Grants in 2026: What Homeowners Need to Know \ | Grant UK.** [https://www.grantuk.com/about/blog/heat-pump-grants-and-incentives-in-the-uk/](https://www.grantuk.com/about/blog/heat-pump-grants-and-incentives-in-the-uk/). Accessed 24 December 2026. |  |
+| 13.<a id="endnote-13"></a>**An in-depth guide to how a heat pump works \ | Daikin UK.** [https://www.daikin.co.uk/en\_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html](https://www.daikin.co.uk/en_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html). Accessed 24 December 2026. |  |
+| 14.<a id="endnote-14"></a>**Heat pumps: how they work, costs and savings \ | Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/](https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/). Accessed 24 December 2026. |  |
+| 15.<a id="endnote-15"></a>**Warm Homes Plan (HTML) \ | GOV.UK.** [https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html](https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html). Accessed 24 December 2026. |  |
+| 16.<a id="endnote-16"></a>**Air source heat pumps \ | Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/air-source-heat-pumps/](https://energysavingtrust.org.uk/advice/air-source-heat-pumps/). Accessed 24 December 2026. |  |
+17.<a id="endnote-17"></a>**Heat Pump Installation Costs 2026 \| Latest UK Prices Guide \| BoilerCentral.** [https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/](https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/). Accessed 24 December 2026.

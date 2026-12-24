@@ -334,10 +334,10 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Shape
+  home_stat_shape: Structure
   home_stat_pages: Pages
-  home_stat_depth: Depth
-  home_stat_widest_layer: Widest layer
+  home_stat_depth: Levels
+  home_stat_widest_layer: Broadest section
   home_stat_main_branches: Main branches
   home_stat_major_sections: Major sections
   levels_label: levels
@@ -448,9 +448,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: choosing_a_heat_pump_for_a_typical_54fd28
-  title: choosing a heat pump for a typical UK home in 2026
+  title: Choosing a Heat Pump for a Typical UK Home in 2026
   permalink: /choosing-a-heat-pump-for-a-typical-uk/
-  short_title: choosing a heat pump for a typical UK home in 2026
+  short_title: Choosing a Heat Pump for a Typical UK Home in 2026
   heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -501,6 +501,12 @@ image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it
 share_hook: What the evidence and official sources show
 social_card_layout: image
 social_image_alt: Preview card for "How much does it cost to buy, install and run a heat pump in the UK in 2026?", with the selected article image beside the title.
+archetype: consumer_research
+page_role: overview
+role_data:
+  summary: 'For a typical gas-heated UK home in 2026, the practical headline is this: an air source heat pump typically costs about £7,000–£15,000 installed before a grant, and the Boiler Upgrade Scheme can reduce that by £7,500—leaving many homeowners with a net cost somewhere between roughly £0 and £7,500 depending on the property and the work needed. Ground source systems cost substantially more upfront, commonly quoted at…'
+  heading: Choosing A Heat Pump For A Typical How Much Does It Cost To Buy Insta
+source_count: 12
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
 
@@ -522,11 +528,11 @@ Related pages in this guide: [How heat pumps work]({{ 'how-heat-pumps-work/' | r
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/how-heat-pumps-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How heat pumps work</span><span class="article-branch-link-heading">How does a heat pump work?</span></a></li>
+<li><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Choosing a Heat Pump for a Typical UK Home in 2026</span></a></li>
 <li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Is a heat pump suitable for an older or poorly insulated UK home?</span></a></li>
 <li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which suits a typical UK home?</span></a></li>
 <li><a href="{{ '/installation-process/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Installation process</span><span class="article-branch-link-heading">What does installation involve, how long does it take and what disruption should homeowners expect?</span></a></li>
-<li><a href="{{ '/what-grants-and-financial-support/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants and support</span><span class="article-branch-link-heading">What grants and financial support are available for heat pumps in the UK in 2026?</span></a></li>
+<li><a href="{{ '/how-heat-pumps-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How heat pumps work</span><span class="article-branch-link-heading">How does a heat pump work?</span></a></li>
 </ul>
 </section>
 </div>
@@ -565,7 +571,7 @@ Installation quality is also a cost variable in the long run. Heat Pump HQ advis
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/xi6SLXByy_Q" title="Heatpumps showdown for UK homes." loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=xi6SLXByy_Q" target="_blank" rel="noopener noreferrer">Heatpumps showdown for UK homes.</a></p><p class="youtube-embed-meta">Channel: Nano Tech Travel Review</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=xi6SLXByy_Q" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=xi6SLXByy_Q">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/12q_jUcgfoY" title="Warm Homes Loan Scheme Explained (up to £20k for a Heat Pump, from 2026)" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=12q_jUcgfoY" target="_blank" rel="noopener noreferrer">Warm Homes Loan Scheme Explained (up to £20k for a Heat Pump, from 2026)</a></p><p class="youtube-embed-meta">Channel: DiscreteHeat</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=12q_jUcgfoY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=12q_jUcgfoY">Open on YouTube</a></p></div></div></div>
 
 ## Running costs: the saving is real but conditional {#running-costs-the-saving-is-real-but-conditional}
 
@@ -589,7 +595,7 @@ There is also a live funding risk. The Guardian reported in December 2026 that t
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/hubp4eh-xxQ" title="Is a heat pump worth it in the UK?" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=hubp4eh-xxQ" target="_blank" rel="noopener noreferrer">Is a heat pump worth it in the UK?</a></p><p class="youtube-embed-meta">Channel: Wealth, Health &amp; Life with Seb</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=hubp4eh-xxQ" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=hubp4eh-xxQ">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/fGH7l8r3vKo" title="UK Warm Homes Plan Explained: Heat Pump Costs, Grants &amp; Real Savings in 2026" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=fGH7l8r3vKo" target="_blank" rel="noopener noreferrer">UK Warm Homes Plan Explained: Heat Pump Costs, Grants &amp; Real Savings in 2026</a></p><p class="youtube-embed-meta">Channel: Heat Geek</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=fGH7l8r3vKo" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=fGH7l8r3vKo">Open on YouTube</a></p></div></div></div>
 
 ## What varies by household or case {#what-varies-by-household-or-case}
 
@@ -617,23 +623,23 @@ The main caveats are these: published prices are guide ranges, not binding quote
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/doLGzm_WGaY" title="Considering a ground source heat pump? Watch this first..." loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=doLGzm_WGaY" target="_blank" rel="noopener noreferrer">Considering a ground source heat pump? Watch this first...</a></p><p class="youtube-embed-meta">Channel: Elite Renewables</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=doLGzm_WGaY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=doLGzm_WGaY">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/BRP5DRpLtjw" title="UK Solar Grants 2026: Free Solar, Batteries &amp; Heat Pump Funding Explained" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=BRP5DRpLtjw" target="_blank" rel="noopener noreferrer">UK Solar Grants 2026: Free Solar, Batteries &amp; Heat Pump Funding Explained</a></p><p class="youtube-embed-meta">Channel: CRG Direct Solar</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=BRP5DRpLtjw" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=BRP5DRpLtjw">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 
-1. **Heat Pump Installation Costs 2026 \| Latest UK Prices Guide \| BoilerCentral.** [https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/](https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/). Accessed 24 December 2026.
-2. **Heat Pump Costs UK 2026: What You’ll Pay After the £7,500 Grant \| Cool Power Co.** [https://coolpowerco.co.uk/heat-pump-costs-uk/](https://coolpowerco.co.uk/heat-pump-costs-uk/). Accessed 24 December 2026.
+1.<a id="endnote-1"></a>**Heat Pump Installation Costs 2026 \| Latest UK Prices Guide \| BoilerCentral.** [https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/](https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/). Accessed 24 December 2026.
+2.<a id="endnote-2"></a>**Heat Pump Costs UK 2026: What You’ll Pay After the £7,500 Grant \| Cool Power Co.** [https://coolpowerco.co.uk/heat-pump-costs-uk/](https://coolpowerco.co.uk/heat-pump-costs-uk/). Accessed 24 December 2026.
 
 | --- | --- |
-3. **Heat Pump Cost UK 2026: What Installation Actually Costs \| Heat Pump HQ.** [https://heatpumphq.co.uk/blog/heat-pump-cost-uk-2026/](https://heatpumphq.co.uk/blog/heat-pump-cost-uk-2026/). Accessed 24 December 2026.
+3.<a id="endnote-3"></a>**Heat Pump Cost UK 2026: What Installation Actually Costs \| Heat Pump HQ.** [https://heatpumphq.co.uk/blog/heat-pump-cost-uk-2026/](https://heatpumphq.co.uk/blog/heat-pump-cost-uk-2026/). Accessed 24 December 2026.
 
 | --- | --- |
-4. **How much does an Air Source Heat Pump cost to install, run and maintain UK? \| Renewable Energy Hub.** [https://www.renewableenergyhub.co.uk/main/heat-pumps-information/heat-pump-cost](https://www.renewableenergyhub.co.uk/main/heat-pumps-information/heat-pump-cost). Accessed 24 December 2026.
-5. **Air source heat pump costs and savings \| Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd). Accessed 24 December 2026.
-6. **Heat pump grant scheme in England and Wales may run out of money, industry warns \| The Guardian.** [https://www.theguardian.com/environment/2026/dec/11/heat-pump-grant-scheme-england-wales-may-run-out-money-industry-warns](https://www.theguardian.com/environment/2026/dec/11/heat-pump-grant-scheme-england-wales-may-run-out-money-industry-warns). Accessed 24 December 2026.
-7. **Air to air heat pump cost UK (2026): installed prices and grant \| Aircon Adviser.** [https://airconadviser.co.uk/guides/heating/air-to-air-heat-pump-cost](https://airconadviser.co.uk/guides/heating/air-to-air-heat-pump-cost). Accessed 24 December 2026.
-8. **Complete Heat Pump Guide 2026 \| Heat Geek.** [https://www.heatgeek.com/heat-pump-guide-2026](https://www.heatgeek.com/heat-pump-guide-2026). Accessed 24 December 2026.
-9. **Factcheck: What it really costs to heat a home in the UK with a heat pump \| Carbon Brief.** [https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump](https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump). Accessed 24 December 2026.
-10. **Air Source Heat Pumps UK Guide 2026 \| Axiom Eco Homes.** [https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/](https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/). Accessed 24 December 2026.
-11. **Heat pump \| Wikipedia.** [https://en.wikipedia.org/wiki/Heat\_pump](https://en.wikipedia.org/wiki/Heat_pump). Accessed 24 December 2026.
-12. **Air source heat pump \| Wikipedia.** [https://en.wikipedia.org/wiki/Air\_source\_heat\_pump](https://en.wikipedia.org/wiki/Air_source_heat_pump). Accessed 24 December 2026.
+4.<a id="endnote-4"></a>**How much does an Air Source Heat Pump cost to install, run and maintain UK? \| Renewable Energy Hub.** [https://www.renewableenergyhub.co.uk/main/heat-pumps-information/heat-pump-cost](https://www.renewableenergyhub.co.uk/main/heat-pumps-information/heat-pump-cost). Accessed 24 December 2026.
+5.<a id="endnote-5"></a>**Air source heat pump costs and savings \| Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd). Accessed 24 December 2026.
+6.<a id="endnote-6"></a>**Heat pump grant scheme in England and Wales may run out of money, industry warns \| The Guardian.** [https://www.theguardian.com/environment/2026/dec/11/heat-pump-grant-scheme-england-wales-may-run-out-money-industry-warns](https://www.theguardian.com/environment/2026/dec/11/heat-pump-grant-scheme-england-wales-may-run-out-money-industry-warns). Accessed 24 December 2026.
+7.<a id="endnote-7"></a>**Air to air heat pump cost UK (2026): installed prices and grant \| Aircon Adviser.** [https://airconadviser.co.uk/guides/heating/air-to-air-heat-pump-cost](https://airconadviser.co.uk/guides/heating/air-to-air-heat-pump-cost). Accessed 24 December 2026.
+8.<a id="endnote-8"></a>**Complete Heat Pump Guide 2026 \| Heat Geek.** [https://www.heatgeek.com/heat-pump-guide-2026](https://www.heatgeek.com/heat-pump-guide-2026). Accessed 24 December 2026.
+9.<a id="endnote-9"></a>**Factcheck: What it really costs to heat a home in the UK with a heat pump \| Carbon Brief.** [https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump](https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump). Accessed 24 December 2026.
+10.<a id="endnote-10"></a>**Air Source Heat Pumps UK Guide 2026 \| Axiom Eco Homes.** [https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/](https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/). Accessed 24 December 2026.
+11.<a id="endnote-11"></a>**Heat pump \| Wikipedia.** [https://en.wikipedia.org/wiki/Heat\_pump](https://en.wikipedia.org/wiki/Heat_pump). Accessed 24 December 2026.
+12.<a id="endnote-12"></a>**Air source heat pump \| Wikipedia.** [https://en.wikipedia.org/wiki/Air\_source\_heat\_pump](https://en.wikipedia.org/wiki/Air_source_heat_pump). Accessed 24 December 2026.

@@ -139,25 +139,28 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=optional" rel="stylesheet">
-  <script src="{{ '/assets/js/theme-toggle.js' | relative_url }}?v={{ site.ui_bundle_version | default: '1' | uri_escape }}"></script>
-  <script src="{{ '/assets/js/page-enhancements.js' | relative_url }}?v={{ site.ui_bundle_version | default: '1' | uri_escape }}" defer></script>
+  <script src="{{ '/assets/js/theme-toggle.js' | relative_url }}?v=96a78d3fa668" defer></script>
+  <script src="{{ '/assets/js/page-enhancements.js' | relative_url }}?v=f598b205e032" defer></script>
   {% if page.home %}
-  <script src="{{ '/assets/js/page-home.js' | relative_url }}?v={{ site.ui_bundle_version | default: '1' | uri_escape }}" defer></script>
+  <script src="{{ '/assets/js/page-home.js' | relative_url }}?v=e18e6c415703" defer></script>
   {% endif %}
   {% if page.home or page.hierarchy_graph %}
-  <script src="{{ '/assets/js/page-hierarchy.js' | relative_url }}?v={{ site.ui_bundle_version | default: '1' | uri_escape }}" defer></script>
+  <script src="{{ '/assets/js/page-hierarchy.js' | relative_url }}?v=faee503a9967" defer></script>
   {% endif %}
   {% unless page.home or page.search_page or page.tool_page %}
-  <script src="{{ '/assets/js/page-article.js' | relative_url }}?v={{ site.ui_bundle_version | default: '1' | uri_escape }}" defer></script>
+  <script src="{{ '/assets/js/page-article.js' | relative_url }}?v=4f71dbb7b24a" defer></script>
   {% endunless %}
   {% if page.interactive_map %}
-  <script src="{{ '/assets/js/page-map.js' | relative_url }}?v={{ site.ui_bundle_version | default: '1' | uri_escape }}" defer></script>
+  <script src="{{ '/assets/js/page-map.js' | relative_url }}?v=7b9908410976" defer></script>
   {% endif %}
-  <script src="{{ '/assets/js/page-interactive.js' | relative_url }}?v={{ site.ui_bundle_version | default: '1' | uri_escape }}" defer></script>
-  <script src="{{ '/assets/js/page-calculators.js' | relative_url }}?v={{ site.ui_bundle_version | default: '1' | uri_escape }}" defer></script>
-  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.ui_bundle_version | default: '1' | uri_escape }}">
+  <script src="{{ '/assets/js/page-interactive.js' | relative_url }}?v=d3a9872b111b" defer></script>
+  <script src="{{ '/assets/js/page-calculators.js' | relative_url }}?v=55e0aa4a5fbd" defer></script>
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v=8f758c9ec396">
+  {% if page.page_role %}
+  <link rel="stylesheet" href="{{ '/assets/css/archetypes.css' | relative_url }}?v={{ site.ui_bundle_version | default: '1' | uri_escape }}">
+  {% endif %}
   {% if site.data.site_integrations %}
-  <link rel="stylesheet" href="{{ '/assets/css/site-integrations.css' | relative_url }}?v={{ site.ui_bundle_version | default: '1' | uri_escape }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site-integrations.css' | relative_url }}?v=6b6c33cfdf0a">
   {% endif %}
 
 

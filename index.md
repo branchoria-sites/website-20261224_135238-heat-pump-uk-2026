@@ -5,7 +5,7 @@ page_heading_title: "Choosing a Heat Pump for a Typical UK Home in 2026"
 heading_title: "Choosing a Heat Pump for a Typical UK Home in 2026"
 permalink: /
 home: true
-last_modified_at: "2026-12-24 13:41:14"
+last_modified_at: "2026-12-24 19:59:19"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -299,10 +299,10 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Shape
+  home_stat_shape: Structure
   home_stat_pages: Pages
-  home_stat_depth: Depth
-  home_stat_widest_layer: Widest layer
+  home_stat_depth: Levels
+  home_stat_widest_layer: Broadest section
   home_stat_main_branches: Main branches
   home_stat_major_sections: Major sections
   levels_label: levels
@@ -393,19 +393,19 @@ social_card_layout: image
 </nav>
 <dl class="home-structure-stats">
 <div class="home-structure-stat">
-<dt>Shape</dt>
-<dd>L1 6</dd>
+<dt>Structure</dt>
+<dd>6 sections</dd>
 </div>
 <div class="home-structure-stat">
 <dt>Pages</dt>
 <dd>7 pages</dd>
 </div>
 <div class="home-structure-stat">
-<dt>Depth</dt>
+<dt>Levels</dt>
 <dd>2 levels</dd>
 </div>
 <div class="home-structure-stat">
-<dt>Widest layer</dt>
+<dt>Broadest section</dt>
 <dd>6 items</dd>
 </div>
 </dl>

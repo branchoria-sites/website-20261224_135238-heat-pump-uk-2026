@@ -334,10 +334,10 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Shape
+  home_stat_shape: Structure
   home_stat_pages: Pages
-  home_stat_depth: Depth
-  home_stat_widest_layer: Widest layer
+  home_stat_depth: Levels
+  home_stat_widest_layer: Broadest section
   home_stat_main_branches: Main branches
   home_stat_major_sections: Major sections
   levels_label: levels
@@ -495,6 +495,12 @@ image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_gr
 share_hook: How the options compare on cost
 social_card_layout: image
 social_image_alt: 'Preview card for "Air source vs ground source heat pumps: which suits a typical UK home?", with the selected article image beside the title.'
+archetype: consumer_research
+page_role: overview
+role_data:
+  summary: For most typical gas-heated UK homes in 2026, an air source heat pump is the practical default, and a ground source system is a specialist option worth pricing only where you have the land, the budget and a long-term reason to stay put. Air source units are the most common type in the UK because they need less space and are easier to install; ground source systems typically deliver at the higher end of the 300–400%…
+  heading: Choosing A Heat Pump For A Typical Air Source Vs Ground Source Heat
+source_count: 16
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
 
@@ -518,8 +524,8 @@ Related page in this guide: [Grants and support]({{ 'what-grants-and-financial-s
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/installation-process/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Installation process</span><span class="article-branch-link-heading">What does installation involve, how long does it take and what disruption should homeowners expect?</span></a></li>
 <li><a href="{{ '/how-heat-pumps-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How heat pumps work</span><span class="article-branch-link-heading">How does a heat pump work?</span></a></li>
+<li><a href="{{ '/installation-process/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Installation process</span><span class="article-branch-link-heading">What does installation involve, how long does it take and what disruption should homeowners expect?</span></a></li>
 <li><a href="{{ '/what-grants-and-financial-support/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants and support</span><span class="article-branch-link-heading">What grants and financial support are available for heat pumps in the UK in 2026?</span></a></li>
 <li><a href="{{ '/costs-and-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Costs and payback</span><span class="article-branch-link-heading">How much does it cost to buy, install and run a heat pump in the UK in 2026?</span></a></li>
 <li><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Choosing a Heat Pump for a Typical UK Home in 2026</span></a></li>
@@ -555,7 +561,7 @@ Consider ground source when you have suitable land for a trench or borehole, a h
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/hubp4eh-xxQ" title="Is a heat pump worth it in the UK?" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=hubp4eh-xxQ" target="_blank" rel="noopener noreferrer">Is a heat pump worth it in the UK?</a></p><p class="youtube-embed-meta">Channel: Wealth, Health &amp; Life with Seb</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=hubp4eh-xxQ" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=hubp4eh-xxQ">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/49lMQBfuQco" title="Size Really Does Matter When It Comes to a Heat Pump!" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=49lMQBfuQco" target="_blank" rel="noopener noreferrer">Size Really Does Matter When It Comes to a Heat Pump!</a></p><p class="youtube-embed-meta">Channel: Everything Electric TECH</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=49lMQBfuQco" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=49lMQBfuQco">Open on YouTube</a></p></div></div></div>
 
 ## How the options compare on cost {#how-the-options-compare-on-cost}
 
@@ -569,7 +575,7 @@ Grants narrow rather than remove the gap. The Boiler Upgrade Scheme currently of
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/doLGzm_WGaY" title="Considering a ground source heat pump? Watch this first..." loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=doLGzm_WGaY" target="_blank" rel="noopener noreferrer">Considering a ground source heat pump? Watch this first...</a></p><p class="youtube-embed-meta">Channel: Elite Renewables</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=doLGzm_WGaY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=doLGzm_WGaY">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/xi6SLXByy_Q" title="Heatpumps showdown for UK homes." loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=xi6SLXByy_Q" target="_blank" rel="noopener noreferrer">Heatpumps showdown for UK homes.</a></p><p class="youtube-embed-meta">Channel: Nano Tech Travel Review</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=xi6SLXByy_Q" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=xi6SLXByy_Q">Open on YouTube</a></p></div></div></div>
 
 ## How the options compare on performance and suitability {#how-the-options-compare-on-performance-and-suitability}
 
@@ -597,7 +603,7 @@ Air-to-air systems also have a cooling benefit in hot weather, which is becoming
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/xi6SLXByy_Q" title="Heatpumps showdown for UK homes." loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=xi6SLXByy_Q" target="_blank" rel="noopener noreferrer">Heatpumps showdown for UK homes.</a></p><p class="youtube-embed-meta">Channel: Nano Tech Travel Review</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=xi6SLXByy_Q" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=xi6SLXByy_Q">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/hubp4eh-xxQ" title="Is a heat pump worth it in the UK?" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=hubp4eh-xxQ" target="_blank" rel="noopener noreferrer">Is a heat pump worth it in the UK?</a></p><p class="youtube-embed-meta">Channel: Wealth, Health &amp; Life with Seb</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=hubp4eh-xxQ" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=hubp4eh-xxQ">Open on YouTube</a></p></div></div></div>
 
 ## Which option fits which situation {#which-option-fits-which-situation}
 
@@ -621,22 +627,22 @@ Before committing, ask any installer to justify the chosen source with a heat-lo
 
 ## Endnotes {#endnotes}
 
-| 1. **Ground Source vs Air Source Heat Pumps – Which is Best for You \ | EDF.** [https://www.edfenergy.com/energywise/ground-source-vs-air-source-heat-pumps](https://www.edfenergy.com/energywise/ground-source-vs-air-source-heat-pumps). Accessed 24 December 2026. |  |
+| 1.<a id="endnote-1"></a>**Ground Source vs Air Source Heat Pumps – Which is Best for You \ | EDF.** [https://www.edfenergy.com/energywise/ground-source-vs-air-source-heat-pumps](https://www.edfenergy.com/energywise/ground-source-vs-air-source-heat-pumps). Accessed 24 December 2026. |  |
 | --- | --- | --- |
 | --- | --- |  |
-| 2. **Air source heat pump \ | Wikipedia.** [https://en.wikipedia.org/wiki/Air\_source\_heat\_pump](https://en.wikipedia.org/wiki/Air_source_heat_pump). Accessed 24 December 2026. |  |
-| 3. **Air source vs ground source heat pumps – here’s which is best for your home \ | Yahoo News UK.** [https://uk.news.yahoo.com/air-source-vs-ground-source-120815470.html](https://uk.news.yahoo.com/air-source-vs-ground-source-120815470.html). Accessed 24 December 2026. |  |
-| 4. **Comparative Environmental Impact of Ground Source Heat Pumps and Air Source Heat Pumps for Dwellings with high and low insulation profiles \ | EGU24.** [https://meetingorganizer.copernicus.org/EGU24/EGU24-8009.html](https://meetingorganizer.copernicus.org/EGU24/EGU24-8009.html). Accessed 24 December 2026. |  |
-| 5. **Air source heat pumps \ | Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/air-source-heat-pumps/](https://energysavingtrust.org.uk/advice/air-source-heat-pumps/). Accessed 24 December 2026. |  |
-| 6. **Using air-to-air heat pumps for air conditioning \ | Which?.** [https://www.which.co.uk/news/article/how-a-heat-pump-can-cool-your-home-a7Ww66u1hLZW](https://www.which.co.uk/news/article/how-a-heat-pump-can-cool-your-home-a7Ww66u1hLZW). Accessed 24 December 2026. |  |
-| 7. **Environmental benefits with shared-loop ground source heat pump systems compared to air source heat pumps systems \ | EGU25.** [https://meetingorganizer.copernicus.org/EGU25/EGU25-10802.html](https://meetingorganizer.copernicus.org/EGU25/EGU25-10802.html). Accessed 24 December 2026. |  |
-| 8. **Heat pump \ | Wikipedia.** [https://en.wikipedia.org/wiki/Heat\_pump](https://en.wikipedia.org/wiki/Heat_pump). Accessed 24 December 2026. |  |
-| 9. **Air source vs ground source heat pumps: Experts compare the pros and cons \ | The Independent.** [https://www.independent.co.uk/home-improvement/air-source-vs-ground-heat-pumps-pros-cons-b3068000.html](https://www.independent.co.uk/home-improvement/air-source-vs-ground-heat-pumps-pros-cons-b3068000.html). Accessed 24 December 2026. |  |
-| 10. **Heat exchanger technology and applications: ground source heat pump system for buildings heating and cooling \ | MOJ Applied Bionics and Biomechanics.** [https://medcraveonline.com/MOJABB/heat-exchanger-technology-and-applications-ground-source-heat-pump-system-for-buildings-heating-and-cooling.html](https://medcraveonline.com/MOJABB/heat-exchanger-technology-and-applications-ground-source-heat-pump-system-for-buildings-heating-and-cooling.html). Accessed 24 December 2026. |  |
-11. **What it’s really like to have [a heat pump]({{ '/suitability-for-older-homes/' | relative_url }}) \| Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI). Accessed 24 December 2026.
+| 2.<a id="endnote-2"></a>**Air source heat pump \ | Wikipedia.** [https://en.wikipedia.org/wiki/Air\_source\_heat\_pump](https://en.wikipedia.org/wiki/Air_source_heat_pump). Accessed 24 December 2026. |  |
+| 3.<a id="endnote-3"></a>**Air source vs ground source heat pumps – here’s which is best for your home \ | Yahoo News UK.** [https://uk.news.yahoo.com/air-source-vs-ground-source-120815470.html](https://uk.news.yahoo.com/air-source-vs-ground-source-120815470.html). Accessed 24 December 2026. |  |
+| 4.<a id="endnote-4"></a>**Comparative Environmental Impact of Ground Source Heat Pumps and Air Source Heat Pumps for Dwellings with high and low insulation profiles \ | EGU24.** [https://meetingorganizer.copernicus.org/EGU24/EGU24-8009.html](https://meetingorganizer.copernicus.org/EGU24/EGU24-8009.html). Accessed 24 December 2026. |  |
+| 5.<a id="endnote-5"></a>**Air source heat pumps \ | Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/air-source-heat-pumps/](https://energysavingtrust.org.uk/advice/air-source-heat-pumps/). Accessed 24 December 2026. |  |
+| 6.<a id="endnote-6"></a>**Using air-to-air heat pumps for air conditioning \ | Which?.** [https://www.which.co.uk/news/article/how-a-heat-pump-can-cool-your-home-a7Ww66u1hLZW](https://www.which.co.uk/news/article/how-a-heat-pump-can-cool-your-home-a7Ww66u1hLZW). Accessed 24 December 2026. |  |
+| 7.<a id="endnote-7"></a>**Environmental benefits with shared-loop ground source heat pump systems compared to air source heat pumps systems \ | EGU25.** [https://meetingorganizer.copernicus.org/EGU25/EGU25-10802.html](https://meetingorganizer.copernicus.org/EGU25/EGU25-10802.html). Accessed 24 December 2026. |  |
+| 8.<a id="endnote-8"></a>**Heat pump \ | Wikipedia.** [https://en.wikipedia.org/wiki/Heat\_pump](https://en.wikipedia.org/wiki/Heat_pump). Accessed 24 December 2026. |  |
+| 9.<a id="endnote-9"></a>**Air source vs ground source heat pumps: Experts compare the pros and cons \ | The Independent.** [https://www.independent.co.uk/home-improvement/air-source-vs-ground-heat-pumps-pros-cons-b3068000.html](https://www.independent.co.uk/home-improvement/air-source-vs-ground-heat-pumps-pros-cons-b3068000.html). Accessed 24 December 2026. |  |
+| 10.<a id="endnote-10"></a>**Heat exchanger technology and applications: ground source heat pump system for buildings heating and cooling \ | MOJ Applied Bionics and Biomechanics.** [https://medcraveonline.com/MOJABB/heat-exchanger-technology-and-applications-ground-source-heat-pump-system-for-buildings-heating-and-cooling.html](https://medcraveonline.com/MOJABB/heat-exchanger-technology-and-applications-ground-source-heat-pump-system-for-buildings-heating-and-cooling.html). Accessed 24 December 2026. |  |
+11.<a id="endnote-11"></a>**What it’s really like to have [a heat pump]({{ '/suitability-for-older-homes/' | relative_url }}) \| Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI). Accessed 24 December 2026.
 
-| 12. **Energy Efficiency Technologies – Air Source Heat Pump vs. Ground Source Heat Pump \ | Journal of Sustainable Development.** [https://www.ccsenet.org/journal/index.php/jsd/article/view/2986](https://www.ccsenet.org/journal/index.php/jsd/article/view/2986). Accessed 24 December 2026. |  |
-| 13. **Energy Performance Evaluation of Shallow Ground Source Heat Pumps for Residential Buildings \ | Energies.** [https://www.mdpi.com/1996-1073/15/3/1025](https://www.mdpi.com/1996-1073/15/3/1025). Accessed 24 December 2026. |  |
-| 14. **Ground Source Heat Pumps \ | Journal of Clean Energy Technologies.** [https://www.jocet.org/show-24-315-1.html](https://www.jocet.org/show-24-315-1.html). Accessed 24 December 2026. |  |
-| 15. **Ground Source Heat Pumps in Buildings Revisited and Prospects \ | Energies.** [https://www.mdpi.com/1996-1073/17/13/3329](https://www.mdpi.com/1996-1073/17/13/3329). Accessed 24 December 2026. |  |
-| 16. **Homeowners could get up to £9,000 towards a heat pump installation in 2027 \ | AOL.** [https://www.aol.co.uk/articles/heat-pump-grants-uk-2026-143659000.html](https://www.aol.co.uk/articles/heat-pump-grants-uk-2026-143659000.html). Accessed 24 December 2026. |  |
+| 12.<a id="endnote-12"></a>**Energy Efficiency Technologies – Air Source Heat Pump vs. Ground Source Heat Pump \ | Journal of Sustainable Development.** [https://www.ccsenet.org/journal/index.php/jsd/article/view/2986](https://www.ccsenet.org/journal/index.php/jsd/article/view/2986). Accessed 24 December 2026. |  |
+| 13.<a id="endnote-13"></a>**Energy Performance Evaluation of Shallow Ground Source Heat Pumps for Residential Buildings \ | Energies.** [https://www.mdpi.com/1996-1073/15/3/1025](https://www.mdpi.com/1996-1073/15/3/1025). Accessed 24 December 2026. |  |
+| 14.<a id="endnote-14"></a>**Ground Source Heat Pumps \ | Journal of Clean Energy Technologies.** [https://www.jocet.org/show-24-315-1.html](https://www.jocet.org/show-24-315-1.html). Accessed 24 December 2026. |  |
+| 15.<a id="endnote-15"></a>**Ground Source Heat Pumps in Buildings Revisited and Prospects \ | Energies.** [https://www.mdpi.com/1996-1073/17/13/3329](https://www.mdpi.com/1996-1073/17/13/3329). Accessed 24 December 2026. |  |
+| 16.<a id="endnote-16"></a>**Homeowners could get up to £9,000 towards a heat pump installation in 2027 \ | AOL.** [https://www.aol.co.uk/articles/heat-pump-grants-uk-2026-143659000.html](https://www.aol.co.uk/articles/heat-pump-grants-uk-2026-143659000.html). Accessed 24 December 2026. |  |

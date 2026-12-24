@@ -334,10 +334,10 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Shape
+  home_stat_shape: Structure
   home_stat_pages: Pages
-  home_stat_depth: Depth
-  home_stat_widest_layer: Widest layer
+  home_stat_depth: Levels
+  home_stat_widest_layer: Broadest section
   home_stat_main_branches: Main branches
   home_stat_major_sections: Major sections
   levels_label: levels
@@ -448,9 +448,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: choosing_a_heat_pump_for_a_typical_54fd28
-  title: Choosing a Heat Pump for a Typical UK Home in 2026
+  title: choosing a heat pump for a typical UK home in 2026
   permalink: /choosing-a-heat-pump-for-a-typical-uk/
-  short_title: Choosing a Heat Pump for a Typical UK Home in 2026
+  short_title: choosing a heat pump for a typical UK home in 2026
   heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -501,6 +501,17 @@ image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_
 share_hook: The direct answer on What grants and financial support are available for heat pumps in the UK in 2026
 social_card_layout: image
 social_image_alt: Preview card for "What grants and financial support are available for heat pumps in the UK in 2026?", with the selected article image beside the title.
+archetype: consumer_research
+page_role: overview
+role_data:
+  key_facts:
+  - Country. England and Wales use the Boiler Upgrade Scheme; Scotland has Home Energy Scotland; Wales has Nest Wales.
+  - Fuel being replaced. Off-gas oil and LPG homes are reported to be eligible for the enhanced £9,000 figure until 31 March 2027.
+  - Technology. Air source and ground source systems fall under the standard route; air-to-air has a separate reported £2,500 rate subject to MCS certification.
+  - Household circumstances. Lower-income and EPC D–G households may qualify for fully funded routes that do not exist for the general population. Grant UK stresses that some properties are not eligible at all.
+  summary: 'For most homeowners in England and Wales, the main support in 2026 is the Boiler Upgrade Scheme: £7,500 off an air source or ground source heat pump, rising to £9,000 for eligible households replacing oil or LPG heating until 31 March 2027, and a reported £2,500 rate for qualifying air-to-air systems once MCS certification arrangements are in place. Scotland has the Home Energy Scotland Grant and Loan Scheme, while…'
+  heading: Choosing A Heat Pump For A Typical What Grants And Financial Support
+source_count: 12
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
 
@@ -526,11 +537,11 @@ For most homeowners in England and Wales, the main support in 2026 is the Boiler
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Choosing a Heat Pump for a Typical UK Home in 2026</span></a></li>
 <li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Is a heat pump suitable for an older or poorly insulated UK home?</span></a></li>
 <li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which suits a typical UK home?</span></a></li>
 <li><a href="{{ '/installation-process/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Installation process</span><span class="article-branch-link-heading">What does installation involve, how long does it take and what disruption should homeowners expect?</span></a></li>
 <li><a href="{{ '/how-heat-pumps-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How heat pumps work</span><span class="article-branch-link-heading">How does a heat pump work?</span></a></li>
+<li><a href="{{ '/costs-and-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Costs and payback</span><span class="article-branch-link-heading">How much does it cost to buy, install and run a heat pump in the UK in 2026?</span></a></li>
 </ul>
 </section>
 </div>
@@ -572,7 +583,7 @@ For the Boiler Upgrade Scheme, Great British Energy reports no income test and n
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/TN3z8Q25BsA" title="Warm Homes Local Grant 2026: Who Qualifies and How to Apply (England)" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TN3z8Q25BsA" target="_blank" rel="noopener noreferrer">Warm Homes Local Grant 2026: Who Qualifies and How to Apply (England)</a></p><p class="youtube-embed-meta">Channel: Warm Home UK</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TN3z8Q25BsA" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TN3z8Q25BsA">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/fGH7l8r3vKo" title="UK Warm Homes Plan Explained: Heat Pump Costs, Grants &amp; Real Savings in 2026" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=fGH7l8r3vKo" target="_blank" rel="noopener noreferrer">UK Warm Homes Plan Explained: Heat Pump Costs, Grants &amp; Real Savings in 2026</a></p><p class="youtube-embed-meta">Channel: Heat Geek</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=fGH7l8r3vKo" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=fGH7l8r3vKo">Open on YouTube</a></p></div></div></div>
 
 ## What the official and independent evidence says {#what-the-official-and-independent-evidence-says}
 
@@ -600,7 +611,7 @@ Finally, timing matters. The £9,000 oil and LPG enhancement is reported to run 
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/DjO5NVkP1Ys" title="The REALITY Of Living With A HEAT PUMP! What NOBODY Tells You..." loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=DjO5NVkP1Ys" target="_blank" rel="noopener noreferrer">The REALITY Of Living With A HEAT PUMP! What NOBODY Tells You...</a></p><p class="youtube-embed-meta">Channel: Everything Home</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=DjO5NVkP1Ys" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=DjO5NVkP1Ys">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/BRP5DRpLtjw" title="UK Solar Grants 2026: Free Solar, Batteries &amp; Heat Pump Funding Explained" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=BRP5DRpLtjw" target="_blank" rel="noopener noreferrer">UK Solar Grants 2026: Free Solar, Batteries &amp; Heat Pump Funding Explained</a></p><p class="youtube-embed-meta">Channel: CRG Direct Solar</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=BRP5DRpLtjw" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=BRP5DRpLtjw">Open on YouTube</a></p></div></div></div>
 
 ## Risks, caveats and what could change the answer {#risks-caveats-and-what-could-change-the-answer}
 
@@ -634,23 +645,23 @@ The grants available in 2026 are substantial enough to change the economics of s
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/49lMQBfuQco" title="Size Really Does Matter When It Comes to a Heat Pump!" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=49lMQBfuQco" target="_blank" rel="noopener noreferrer">Size Really Does Matter When It Comes to a Heat Pump!</a></p><p class="youtube-embed-meta">Channel: Everything Electric TECH</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=49lMQBfuQco" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=49lMQBfuQco">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/12q_jUcgfoY" title="Warm Homes Loan Scheme Explained (up to £20k for a Heat Pump, from 2026)" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=12q_jUcgfoY" target="_blank" rel="noopener noreferrer">Warm Homes Loan Scheme Explained (up to £20k for a Heat Pump, from 2026)</a></p><p class="youtube-embed-meta">Channel: DiscreteHeat</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=12q_jUcgfoY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=12q_jUcgfoY">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 
-1. **Exploring Barriers to Residential Heat Pump Adoption: A UK Case Study of User Behaviour \| Energies.** [https://www.mdpi.com/1996-1073/19/10/2312](https://www.mdpi.com/1996-1073/19/10/2312). Accessed 24 December 2026.
+1.<a id="endnote-1"></a>**Exploring Barriers to Residential Heat Pump Adoption: A UK Case Study of User Behaviour \| Energies.** [https://www.mdpi.com/1996-1073/19/10/2312](https://www.mdpi.com/1996-1073/19/10/2312). Accessed 24 December 2026.
 
 | --- | --- |
-2. **UK Heat pump group argues for enhanced incentive funding \| H&V News.** [https://www.hvnplus.co.uk/news/uk-heat-pump-group-argues-for-enhanced-incentive-funding-21-12-2026/](https://www.hvnplus.co.uk/news/uk-heat-pump-group-argues-for-enhanced-incentive-funding-21-12-2026/). Accessed 24 December 2026.
+2.<a id="endnote-2"></a>**UK Heat pump group argues for enhanced incentive funding \| H&V News.** [https://www.hvnplus.co.uk/news/uk-heat-pump-group-argues-for-enhanced-incentive-funding-21-12-2026/](https://www.hvnplus.co.uk/news/uk-heat-pump-group-argues-for-enhanced-incentive-funding-21-12-2026/). Accessed 24 December 2026.
 
 | --- | --- |
-3. **UK Heat Pump Grants in 2026: What Homeowners Need to Know \| Grant UK.** [https://www.grantuk.com/about/blog/heat-pump-grants-and-incentives-in-the-uk/](https://www.grantuk.com/about/blog/heat-pump-grants-and-incentives-in-the-uk/). Accessed 24 December 2026.
-4. **Warm Homes Plan (HTML) \| GOV.UK.** [https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html](https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html). Accessed 24 December 2026.
-5. **Domestic heat pumps: A rapid assessment of an emerging UK market \| Oxford University Research Archive.** [https://ora.ox.ac.uk/objects/uuid:aea767ac-3ce5-43f9-ae01-88e104ef71d2/files/s9019s412q](https://ora.ox.ac.uk/objects/uuid:aea767ac-3ce5-43f9-ae01-88e104ef71d2/files/s9019s412q). Accessed 24 December 2026.
-6. **Ministers urged to abandon ‘short-sighted’ plans to cut heat pump grants \| Morning Star.** [https://morningstaronline.co.uk/article/ministers-urged-abandon-short-sighted-plans-cut-heat-pump-grants](https://morningstaronline.co.uk/article/ministers-urged-abandon-short-sighted-plans-cut-heat-pump-grants). Accessed 24 December 2026.
-7. **Heat Pump Grants UK (2026/27): £7,500-£9,000 BUS & Free Schemes \| Great British Energy.** [https://greatbritishenergy.com/heat-pump-grants/](https://greatbritishenergy.com/heat-pump-grants/). Accessed 24 December 2026.
-8. **Green Energy Grants in the UK (2026): What Funding Is Available and Who Qualifies? \| Omni3.** [https://www.omni3.co.uk/insights/green-energy-grants-uk-2026/](https://www.omni3.co.uk/insights/green-energy-grants-uk-2026/). Accessed 24 December 2026.
-9. **Government grants for heat pumps \| OVO.** [https://solar-and-heating.ovo.com/blog/air-source-heat-pump-grants](https://solar-and-heating.ovo.com/blog/air-source-heat-pump-grants). Accessed 24 December 2026.
-10. **Reframing heat pump transitions: a care perspective \| Buildings and Cities.** [https://journal-buildingscities.org/articles/10.5334/bc.816](https://journal-buildingscities.org/articles/10.5334/bc.816). Accessed 24 December 2026.
-11. **Heat pump deployment in Wales \| UK Energy Research Centre.** [https://ukerc.rl.ac.uk/cgi-bin/publicationsDiscover.pl?Action=detail&publicationid=c8cda3df-51a9-4d38-9e29-d26660ebfa19](https://ukerc.rl.ac.uk/cgi-bin/publicationsDiscover.pl?Action=detail&publicationid=c8cda3df-51a9-4d38-9e29-d26660ebfa19). Accessed 24 December 2026.
-12. **Heat pumps – five Government actions to accelerate deployment \| Oxford University Research Archive.** [https://ora.ox.ac.uk/objects/uuid:c01aa24f-d151-4cb8-a05f-78604fc1dfc3/files/sr207tq991](https://ora.ox.ac.uk/objects/uuid:c01aa24f-d151-4cb8-a05f-78604fc1dfc3/files/sr207tq991). Accessed 24 December 2026.
+3.<a id="endnote-3"></a>**UK Heat Pump Grants in 2026: What Homeowners Need to Know \| Grant UK.** [https://www.grantuk.com/about/blog/heat-pump-grants-and-incentives-in-the-uk/](https://www.grantuk.com/about/blog/heat-pump-grants-and-incentives-in-the-uk/). Accessed 24 December 2026.
+4.<a id="endnote-4"></a>**Warm Homes Plan (HTML) \| GOV.UK.** [https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html](https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html). Accessed 24 December 2026.
+5.<a id="endnote-5"></a>**Domestic heat pumps: A rapid assessment of an emerging UK market \| Oxford University Research Archive.** [https://ora.ox.ac.uk/objects/uuid:aea767ac-3ce5-43f9-ae01-88e104ef71d2/files/s9019s412q](https://ora.ox.ac.uk/objects/uuid:aea767ac-3ce5-43f9-ae01-88e104ef71d2/files/s9019s412q). Accessed 24 December 2026.
+6.<a id="endnote-6"></a>**Ministers urged to abandon ‘short-sighted’ plans to cut heat pump grants \| Morning Star.** [https://morningstaronline.co.uk/article/ministers-urged-abandon-short-sighted-plans-cut-heat-pump-grants](https://morningstaronline.co.uk/article/ministers-urged-abandon-short-sighted-plans-cut-heat-pump-grants). Accessed 24 December 2026.
+7.<a id="endnote-7"></a>**Heat Pump Grants UK (2026/27): £7,500-£9,000 BUS & Free Schemes \| Great British Energy.** [https://greatbritishenergy.com/heat-pump-grants/](https://greatbritishenergy.com/heat-pump-grants/). Accessed 24 December 2026.
+8.<a id="endnote-8"></a>**Green Energy Grants in the UK (2026): What Funding Is Available and Who Qualifies? \| Omni3.** [https://www.omni3.co.uk/insights/green-energy-grants-uk-2026/](https://www.omni3.co.uk/insights/green-energy-grants-uk-2026/). Accessed 24 December 2026.
+9.<a id="endnote-9"></a>**Government grants for heat pumps \| OVO.** [https://solar-and-heating.ovo.com/blog/air-source-heat-pump-grants](https://solar-and-heating.ovo.com/blog/air-source-heat-pump-grants). Accessed 24 December 2026.
+10.<a id="endnote-10"></a>**Reframing heat pump transitions: a care perspective \| Buildings and Cities.** [https://journal-buildingscities.org/articles/10.5334/bc.816](https://journal-buildingscities.org/articles/10.5334/bc.816). Accessed 24 December 2026.
+11.<a id="endnote-11"></a>**Heat pump deployment in Wales \| UK Energy Research Centre.** [https://ukerc.rl.ac.uk/cgi-bin/publicationsDiscover.pl?Action=detail&publicationid=c8cda3df-51a9-4d38-9e29-d26660ebfa19](https://ukerc.rl.ac.uk/cgi-bin/publicationsDiscover.pl?Action=detail&publicationid=c8cda3df-51a9-4d38-9e29-d26660ebfa19). Accessed 24 December 2026.
+12.<a id="endnote-12"></a>**Heat pumps – five Government actions to accelerate deployment \| Oxford University Research Archive.** [https://ora.ox.ac.uk/objects/uuid:c01aa24f-d151-4cb8-a05f-78604fc1dfc3/files/sr207tq991](https://ora.ox.ac.uk/objects/uuid:c01aa24f-d151-4cb8-a05f-78604fc1dfc3/files/sr207tq991). Accessed 24 December 2026.
