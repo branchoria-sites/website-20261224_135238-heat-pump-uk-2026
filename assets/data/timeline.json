@@ -4,8 +4,8 @@
   "date": "2009",
   "text": "A 2009 academic comparison covers the technical parameters alongside practical and economic factors for air source and ground source systems , and a 2018 paper on ground source heat exchangers describes the earth, groundwater and surface water as heat sources with high efficiency potential .",
   "markers": [
-   10,
-   12
+   3,
+   15
   ],
   "page": "/air-source-vs-ground-source-heat-pumps/",
   "page_title": "Air source vs ground source heat pumps: which suits a typical UK home?"
@@ -15,31 +15,50 @@
   "date": "2009",
   "text": "An academic comparison from 2009 provides a more technical air-source versus ground-source discussion, but it is older than the 2026 policy and product context .",
   "markers": [
-   4
+   10
   ],
   "page": "/how-heat-pumps-work/",
   "page_title": "How does a heat pump work?"
  },
  {
-  "year": 2024,
-  "date": "2024",
-  "text": "Axiom Eco Homes says over 60,000 heat pumps went into UK homes in 2024 and that MCS expects the figure to roughly double through 2025–26 .",
-  "markers": [
-   4
-  ],
-  "page": "/choosing-a-heat-pump-for-a-typical-uk/",
-  "page_title": "Choosing a Heat Pump for a Typical UK Home in 2026"
+  "year": 2023,
+  "date": "2023",
+  "text": "Criterion Official statistics and scheme rules RecommendedGOV.UK, Ofgem Independent field trialsEnergy Systems Catapult Peer-reviewed researchOxford, UKERC, MDPI Consumer and comparison sourcesWhich?, EST, Carbon Brief, Nesta What it is good for Grant amounts, eligibility, deployment numbers, price cap Measured performance in real UK homes Mechanisms, market context and barriers Installed cost ran",
+  "markers": [],
+  "page": "/which-official-data-reports-and-consumer/",
+  "page_title": "Which official data, reports and consumer sources underpin this guide?"
  },
  {
   "year": 2024,
   "date": "2024",
-  "text": "EDF says ground source heat pumps usually reach the higher end of the 300–400% efficiency range , and a 2024 literature review describes ground source systems as a proven renewable technology with attractive energy and environmental performance .",
+  "text": "A 2024 review describes ground source systems as a proven renewable technology with attractive energy and environmental performance .",
   "markers": [
-   1,
-   15
+   4
   ],
   "page": "/air-source-vs-ground-source-heat-pumps/",
   "page_title": "Air source vs ground source heat pumps: which suits a typical UK home?"
+ },
+ {
+  "year": 2025,
+  "date": "2025",
+  "text": "Since 29 May 2025, permitted development in England requires air source heat pump installations to comply with the MCS 020a noise limit of 37 dB LAeq over five minutes at the nearest noise-sensitive receptor .",
+  "markers": [
+   13,
+   14
+  ],
+  "page": "/what-are-the-most-common-myths/",
+  "page_title": "What are the most common myths and questions about heat pumps?"
+ },
+ {
+  "year": 2025,
+  "date": "2025",
+  "text": "Since 29 May 2025, permitted development in England requires air source heat pump installations to comply with the MCS 020a noise limit of 37 dB LAeq over five minutes at the nearest noise-sensitive receptor .",
+  "markers": [
+   9,
+   10
+  ],
+  "page": "/what-are-the-key-terms-units/",
+  "page_title": "What are the key terms, units and standards homeowners should understand?"
  },
  {
   "year": 2025,
@@ -50,13 +69,35 @@
   "page_title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?"
  },
  {
-  "year": 2026,
-  "date": "2026",
-  "text": "For most typical gas-heated UK homes in 2026, a heat pump is now a credible replacement for a boiler—but only when the home is surveyed properly, insulated where needed, sized for its actual heat loss and installed by someone who understands low-temperature heating .",
+  "year": 2025,
+  "date": "2025",
+  "text": "The good news for most homeowners is that air source heat pumps are usually permitted development in England, provided they meet the conditions — including a noise limit that has been tightened since May 2025 .",
   "markers": [
    1,
-   4,
-   10
+   2
+  ],
+  "page": "/noise-and-planning/",
+  "page_title": "Heat pump noise, planning permission and permitted development in the UK"
+ },
+ {
+  "year": 2025,
+  "date": "2025",
+  "text": "Those conditions cover where the unit is placed, how much outdoor space it needs, the number of units and — since 29 May 2025 — the noise it produces .",
+  "markers": [
+   1,
+   4
+  ],
+  "page": "/noise-and-planning/",
+  "page_title": "Heat pump noise, planning permission and permitted development in the UK"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "For most typical gas-heated UK homes in 2026, a heat pump is a credible replacement for a boiler — but only when the home is surveyed properly, insulated where needed, sized for its actual heat loss and installed by someone who understands low-temperature heating .",
+  "markers": [
+   6,
+   7,
+   8
   ],
   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
   "page_title": "Choosing a Heat Pump for a Typical UK Home in 2026"
@@ -64,17 +105,9 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Grants and supportWhat grants and financial support are available for heat pumps in the UK in 2026?",
-  "markers": [],
-  "page": "/choosing-a-heat-pump-for-a-typical-uk/",
-  "page_title": "Choosing a Heat Pump for a Typical UK Home in 2026"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "Heat Geek’s 2026 guide notes £9,000 support for homes on oil .",
+  "text": "Which? reports that an air source heat pump typically costs around £12,800 installed before the grant, based on Boiler Upgrade Scheme installation data for July to September 2026, leaving many households paying well under £6,000 after the £7,500 grant .",
   "markers": [
-   1
+   10
   ],
   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
   "page_title": "Choosing a Heat Pump for a Typical UK Home in 2026"
@@ -90,19 +123,9 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "A 2026 market report describes the sector as being at an inflection point, with installation numbers growing but installer capacity stretched and the gap to government targets still large .",
+  "text": "Which? reports a median installed cost of £12,826 for air source heat pumps installed under the Boiler Upgrade Scheme between July and September 2026, with a typical capacity of 8.0 kW .",
   "markers": [
-   7
-  ],
-  "page": "/choosing-a-heat-pump-for-a-typical-uk/",
-  "page_title": "Choosing a Heat Pump for a Typical UK Home in 2026"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "Heat Geek’s 2026 guide says £9,000 is available to homes on oil .",
-  "markers": [
-   1
+   10
   ],
   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
   "page_title": "Choosing a Heat Pump for a Typical UK Home in 2026"
@@ -142,26 +165,10 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Grants and supportWhat grants and financial support are available for heat pumps in the UK in 2026?",
+  "text": "Median installed cost around £12,800 before grant (Which?, Jul–Sep 2026 BUS data).",
   "markers": [],
-  "page": "/air-source-vs-ground-source-heat-pumps/",
-  "page_title": "Air source vs ground source heat pumps: which suits a typical UK home?"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "Costs and paybackHow much does it cost to buy, install and run a heat pump in the UK in 2026?",
-  "markers": [],
-  "page": "/air-source-vs-ground-source-heat-pumps/",
-  "page_title": "Air source vs ground source heat pumps: which suits a typical UK home?"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "Choosing a Heat Pump for a Typical UK Home in 2026",
-  "markers": [],
-  "page": "/air-source-vs-ground-source-heat-pumps/",
-  "page_title": "Air source vs ground source heat pumps: which suits a typical UK home?"
+  "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+  "page_title": "Choosing a Heat Pump for a Typical UK Home in 2026"
  },
  {
   "year": 2026,
@@ -176,6 +183,16 @@
   "date": "2026",
   "text": "This comparison belongs to our wider guide to choosing a heat pump for a typical UK home in 2026, which covers cost, grants, suitability, installation and maintenance.",
   "markers": [],
+  "page": "/air-source-vs-ground-source-heat-pumps/",
+  "page_title": "Air source vs ground source heat pumps: which suits a typical UK home?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Which? reports a median installed cost of £12,826 for air source heat pumps installed under the Boiler Upgrade Scheme between July and September 2026, with a typical capacity of 8.0 kW .",
+  "markers": [
+   7
+  ],
   "page": "/air-source-vs-ground-source-heat-pumps/",
   "page_title": "Air source vs ground source heat pumps: which suits a typical UK home?"
  },
@@ -198,23 +215,177 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Choosing a Heat Pump for a Typical UK Home in 2026 Installation processWhat does installation involve, how long does it take and what disruption should homeowners expect?",
+  "text": "Criterion Air source heat pump RecommendedMost common UK type Ground source heat pumpSpecialist option Typical UK installed cost Around £12,800 median before grantWhich? analysis of Jul–Sep 2026 BUS installations Site-specific; ground works add substantial costNo robust independent UK average Outdoor space needed One outdoor unit with clear airflow space Garden for trenches or access for boreholes",
   "markers": [],
-  "page": "/how-heat-pumps-work/",
-  "page_title": "How does a heat pump work?"
+  "page": "/air-source-vs-ground-source-heat-pumps/",
+  "page_title": "Air source vs ground source heat pumps: which suits a typical UK home?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Choosing a heat pump for a typical UK home in 2026 is not one decision but five linked ones: whether your home is ready, which type of heat pump fits, what it will cost after grants, how it will be installed and maintained, and how it will be run on your tariff.",
+  "markers": [],
+  "page": "/the-big-picture/",
+  "page_title": "The big picture: how choosing a heat pump for a typical UK home in 2026 fits together"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "This page is part of our wider guide to choosing a heat pump for a typical UK home in 2026.",
+  "markers": [],
+  "page": "/the-big-picture/",
+  "page_title": "The big picture: how choosing a heat pump for a typical UK home in 2026 fits together"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Which? reports a median installed air source cost of £12,826 before the grant, based on Boiler Upgrade Scheme installations between July and September 2026 .",
+  "markers": [
+   10
+  ],
+  "page": "/the-big-picture/",
+  "page_title": "The big picture: how choosing a heat pump for a typical UK home in 2026 fits together"
  },
  {
   "year": 2026,
   "date": "2026",
   "text": "Grants and supportWhat grants and financial support are available for heat pumps in the UK in 2026?",
   "markers": [],
-  "page": "/how-heat-pumps-work/",
-  "page_title": "How does a heat pump work?"
+  "page": "/the-big-picture/",
+  "page_title": "The big picture: how choosing a heat pump for a typical UK home in 2026 fits together"
  },
  {
   "year": 2026,
   "date": "2026",
-  "text": "For the wider decision—whether a heat pump suits your home, what it will cost and which grant applies—start with our main guide to choosing a heat pump for a typical UK home in 2026.",
+  "text": "Choosing a Heat Pump for a Typical UK Home in 2026",
+  "markers": [],
+  "page": "/the-big-picture/",
+  "page_title": "The big picture: how choosing a heat pump for a typical UK home in 2026 fits together"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Ofgem’s price cap sets electricity at 26.32p per kWh and gas at 7.97p per kWh for October to December 2026, rising to 32.69p and 10.96p from January 2027 .",
+  "markers": [
+   14
+  ],
+  "page": "/the-big-picture/",
+  "page_title": "The big picture: how choosing a heat pump for a typical UK home in 2026 fits together"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Median installed cost around £12,800 before grant (Which?, Jul–Sep 2026 BUS data).",
+  "markers": [],
+  "page": "/the-big-picture/",
+  "page_title": "The big picture: how choosing a heat pump for a typical UK home in 2026 fits together"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "This page is part of our wider guide to choosing a heat pump for a typical UK home in 2026.",
+  "markers": [],
+  "page": "/how-reliable-are-heat-pumps-in-cold/",
+  "page_title": "How reliable are heat pumps in cold weather, and what do independent field trials show?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Choosing a Heat Pump for a Typical UK Home in 2026 Grants and supportWhat grants and financial support are available for heat pumps in the UK in 2026?",
+  "markers": [],
+  "page": "/how-reliable-are-heat-pumps-in-cold/",
+  "page_title": "How reliable are heat pumps in cold weather, and what do independent field trials show?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Ofgem’s price cap sets electricity at 26.32p per kWh and gas at 7.97p per kWh for October to December 2026, and the ratio matters for the comparison .",
+  "markers": [
+   15
+  ],
+  "page": "/how-reliable-are-heat-pumps-in-cold/",
+  "page_title": "How reliable are heat pumps in cold weather, and what do independent field trials show?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "For the wider decision, return to our main guide to choosing a heat pump for a typical UK home in 2026; for the technology, see how a heat pump works; and for common objections, see the heat-pump FAQ.",
+  "markers": [],
+  "page": "/how-reliable-are-heat-pumps-in-cold/",
+  "page_title": "How reliable are heat pumps in cold weather, and what do independent field trials show?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "This page is part of our wider guide to choosing a heat pump for a typical UK home in 2026.",
+  "markers": [],
+  "page": "/what-are-the-most-common-myths/",
+  "page_title": "What are the most common myths and questions about heat pumps?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Choosing a Heat Pump for a Typical UK Home in 2026 Grants and supportWhat grants and financial support are available for heat pumps in the UK in 2026?",
+  "markers": [],
+  "page": "/what-are-the-most-common-myths/",
+  "page_title": "What are the most common myths and questions about heat pumps?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Ofgem’s price cap sets electricity at 26.32p per kWh and gas at 7.97p per kWh for October to December 2026 .",
+  "markers": [
+   12
+  ],
+  "page": "/what-are-the-most-common-myths/",
+  "page_title": "What are the most common myths and questions about heat pumps?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "For the wider decision, return to our main guide to choosing a heat pump for a typical UK home in 2026.",
+  "markers": [],
+  "page": "/what-are-the-most-common-myths/",
+  "page_title": "What are the most common myths and questions about heat pumps?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "This glossary explains the key terms, units and standards a UK homeowner is likely to meet when choosing a heat pump in 2026, in plain language and with the official source for each standard.",
+  "markers": [],
+  "page": "/what-are-the-key-terms-units/",
+  "page_title": "What are the key terms, units and standards homeowners should understand?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "This page is part of our wider guide to choosing a heat pump for a typical UK home in 2026.",
+  "markers": [],
+  "page": "/what-are-the-key-terms-units/",
+  "page_title": "What are the key terms, units and standards homeowners should understand?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Ofgem’s price cap sets electricity at 26.32p per kWh and gas at 7.97p per kWh for October to December 2026 . dB LAeq,5min.",
+  "markers": [
+   18
+  ],
+  "page": "/what-are-the-key-terms-units/",
+  "page_title": "What are the key terms, units and standards homeowners should understand?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "For the wider decision, return to our main guide to choosing a heat pump for a typical UK home in 2026; for the technology, see how a heat pump works; and for the evidence base, see which official data, reports and consumer sources underpin this guide.",
+  "markers": [],
+  "page": "/what-are-the-key-terms-units/",
+  "page_title": "What are the key terms, units and standards homeowners should understand?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "For the wider decision — whether a heat pump suits your home, what it will cost and which grant applies — start with our main guide to choosing a heat pump for a typical UK home in 2026.",
   "markers": [],
   "page": "/how-heat-pumps-work/",
   "page_title": "How does a heat pump work?"
@@ -230,15 +401,7 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Grants and supportWhat grants and financial support are available for heat pumps in the UK in 2026?",
-  "markers": [],
-  "page": "/costs-and-payback/",
-  "page_title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "For a typical gas-heated UK home in 2026, the practical headline is this: an air source heat pump typically costs about £7,000–£15,000 installed before a grant, and the Boiler Upgrade Scheme can reduce that by £7,500—leaving many homeowners with a net cost somewhere between roughly £0 and £7,500 depending on the property and the work needed .",
+  "text": "For a typical gas-heated UK home in 2026, the practical headline is this: an air source heat pump typically costs around £8,000–£15,000 installed before a grant, and the Boiler Upgrade Scheme reduces that by £7,500 — leaving many homeowners with a net cost somewhere between roughly £500 and £7,500 depending on the property and the work needed .",
   "markers": [
    1,
    2,
@@ -251,9 +414,9 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Running costs are the second half of the decision: several 2026 guides put annual running costs around £540–£1,000 and suggest savings of 30–70% versus gas in “appropriate properties”, but those figures depend on insulation, tariff, system design and occupancy .",
+  "text": "Which? reports a median installed cost of £12,826 for air source heat pumps installed under the Boiler Upgrade Scheme between July and September 2026, with a typical capacity of 8.0 kW, leaving most households paying under £5,500 after the grant .",
   "markers": [
-   1
+   3
   ],
   "page": "/costs-and-payback/",
   "page_title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?"
@@ -277,7 +440,7 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Heat Pump HQ gives a typical air source installation range of £8,000–£14,000 and notes that the Boiler Upgrade Scheme amounts are set out in Ofgem’s v5 guidance from 28 April 2026 .",
+  "text": "Which? reports that an air source heat pump typically costs around £12,800 installed before the grant, based on Boiler Upgrade Scheme installation data for July to September 2026, with a typical capacity of 8.0 kW and most households paying under £5,500 after the £7,500 grant .",
   "markers": [
    3
   ],
@@ -287,9 +450,9 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "It also reports that the £2,500 grant for qualifying air-to-air heat pumps rarely applies to a single room and that, as of early December 2026, almost nobody had received it, so it should not be budgeted for yet .",
+  "text": "Ofgem’s price cap for October to December 2026 sets electricity at 26.32p per kWh with a standing charge of 54.83p per day, and gas at 7.97p per kWh .",
   "markers": [
-   7
+   14
   ],
   "page": "/costs-and-payback/",
   "page_title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?"
@@ -297,9 +460,9 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "The Guardian reported in December 2026 that the Boiler Upgrade Scheme was receiving an average of 13,000 applications a month in October and November—triple the level earlier in the year—and that industry analysis warned the scheme could run short of money unless funding was increased .",
+  "text": "Government statistics for November 2026 show the scheme continues to process applications, but funding levels are set through government decisions .",
   "markers": [
-   6
+   17
   ],
   "page": "/costs-and-payback/",
   "page_title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?"
@@ -315,47 +478,10 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "A 2026 market report describes the UK heat-pump sector as growing but with installer capacity stretched .",
-  "markers": [
-   3
-  ],
+  "text": "Annual running costs are modelled for a typical gas-heated home on the October–December 2026 Ofgem price cap; your own figures will differ with insulation, tariff and system design.",
+  "markers": [],
   "page": "/costs-and-payback/",
   "page_title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "The standard Boiler Upgrade Scheme grant is £7,500, with higher support for some oil and LPG households reported in 2026 guides .",
-  "markers": [
-   1,
-   4
-  ],
-  "page": "/costs-and-payback/",
-  "page_title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "Follow this branch More in this section Grants and supportWhat grants and financial support are available for heat pumps in the UK in 2026?",
-  "markers": [],
-  "page": "/suitability-for-older-homes/",
-  "page_title": "Is a heat pump suitable for an older or poorly insulated UK home?"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "Choosing a Heat Pump for a Typical UK Home in 2026 Installation processWhat does installation involve, how long does it take and what disruption should homeowners expect?",
-  "markers": [],
-  "page": "/suitability-for-older-homes/",
-  "page_title": "Is a heat pump suitable for an older or poorly insulated UK home?"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "Costs and paybackHow much does it cost to buy, install and run a heat pump in the UK in 2026?",
-  "markers": [],
-  "page": "/suitability-for-older-homes/",
-  "page_title": "Is a heat pump suitable for an older or poorly insulated UK home?"
  },
  {
   "year": 2026,
@@ -368,39 +494,208 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Heat Geek’s 2026 guide warns that installation quality has not kept pace with demand, which is why a proper survey and commissioning matter as much as the headline price .",
-  "markers": [
-   12
-  ],
-  "page": "/suitability-for-older-homes/",
-  "page_title": "Is a heat pump suitable for an older or poorly insulated UK home?"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "For a typical air source installation, 2026 guides cluster around £7,000–£15,000 before grants, with the Boiler Upgrade Scheme reducing the cost by £7,500 in England and Wales for eligible households .",
-  "markers": [
-   14,
-   15
-  ],
-  "page": "/suitability-for-older-homes/",
-  "page_title": "Is a heat pump suitable for an older or poorly insulated UK home?"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "Grants and supportWhat grants and financial support are available for heat pumps in the UK in 2026?",
+  "text": "Follow this branch More in this section Grants and supportWhat grants and financial support are available for heat pumps in the UK in 2026?",
   "markers": [],
-  "page": "/installation-process/",
-  "page_title": "What does installation involve, how long does it take and what disruption should homeowners expect?"
+  "page": "/suitability-for-older-homes/",
+  "page_title": "Is a heat pump suitable for an older or poorly insulated UK home?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Choosing a Heat Pump for a Typical UK Home in 2026 How reliable are heat pumps in cold weather, and what do independent...How reliable are heat pumps in cold weather, and what do independent field trials show?",
+  "markers": [],
+  "page": "/suitability-for-older-homes/",
+  "page_title": "Is a heat pump suitable for an older or poorly insulated UK home?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "For a typical air source installation, 2026 guides cluster around £8,000–£15,000 before grants, with the Boiler Upgrade Scheme reducing the cost by £7,500 in England and Wales for eligible households .",
+  "markers": [
+   2,
+   13
+  ],
+  "page": "/suitability-for-older-homes/",
+  "page_title": "Is a heat pump suitable for an older or poorly insulated UK home?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Which? reports a median installed cost of £12,826 for air source heat pumps installed under the scheme between July and September 2026 .",
+  "markers": [
+   3
+  ],
+  "page": "/suitability-for-older-homes/",
+  "page_title": "Is a heat pump suitable for an older or poorly insulated UK home?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Ofgem’s price cap sets electricity at 26.32p per kWh and gas at 7.97p per kWh for October to December 2026, so the running-cost comparison depends on the ratio between those prices and the heat pump’s seasonal efficiency .",
+  "markers": [
+   16
+  ],
+  "page": "/suitability-for-older-homes/",
+  "page_title": "Is a heat pump suitable for an older or poorly insulated UK home?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "This page is part of our wider guide to choosing a heat pump for a typical UK home in 2026.",
+  "markers": [],
+  "page": "/maintenance-and-lifespan/",
+  "page_title": "What are the common problems, maintenance needs and lifespan of a heat pump?"
  },
  {
   "year": 2026,
   "date": "2026",
   "text": "Costs and paybackHow much does it cost to buy, install and run a heat pump in the UK in 2026?",
   "markers": [],
-  "page": "/installation-process/",
-  "page_title": "What does installation involve, how long does it take and what disruption should homeowners expect?"
+  "page": "/maintenance-and-lifespan/",
+  "page_title": "What are the common problems, maintenance needs and lifespan of a heat pump?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "For the wider decision, return to our main guide to choosing a heat pump for a typical UK home in 2026; for costs, see costs and payback; and for common objections, see the heat-pump FAQ.",
+  "markers": [],
+  "page": "/maintenance-and-lifespan/",
+  "page_title": "What are the common problems, maintenance needs and lifespan of a heat pump?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "This page is part of our wider guide to choosing a heat pump for a typical UK home in 2026.",
+  "markers": [],
+  "page": "/noise-and-planning/",
+  "page_title": "Heat pump noise, planning permission and permitted development in the UK"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "For the wider decision, return to our main guide to choosing a heat pump for a typical UK home in 2026; for the technology, see how a heat pump works; and for common questions, see the heat-pump FAQ.",
+  "markers": [],
+  "page": "/noise-and-planning/",
+  "page_title": "Heat pump noise, planning permission and permitted development in the UK"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "This page is part of our wider guide to choosing a heat pump for a typical UK home in 2026.",
+  "markers": [],
+  "page": "/smart-tariffs-time-of-use-electricity/",
+  "page_title": "Smart tariffs, time of use electricity and heat pump running costs"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Ofgem’s price cap sets the default tariff rates: electricity at 26.32p per kWh with a standing charge of 54.83p per day for October to December 2026, rising to 32.69p per kWh from January 2027 .",
+  "markers": [
+   4,
+   5
+  ],
+  "page": "/smart-tariffs-time-of-use-electricity/",
+  "page_title": "Smart tariffs, time of use electricity and heat pump running costs"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Gas is capped at 7.97p per kWh for October to December 2026, rising to 10.96p per kWh from January 2027 .",
+  "markers": [
+   4
+  ],
+  "page": "/smart-tariffs-time-of-use-electricity/",
+  "page_title": "Smart tariffs, time of use electricity and heat pump running costs"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Costs and paybackHow much does it cost to buy, install and run a heat pump in the UK in 2026?",
+  "markers": [],
+  "page": "/smart-tariffs-time-of-use-electricity/",
+  "page_title": "Smart tariffs, time of use electricity and heat pump running costs"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "For the wider decision, return to our main guide to choosing a heat pump for a typical UK home in 2026; for costs, see costs and payback; and for the technology, see how a heat pump works.",
+  "markers": [],
+  "page": "/smart-tariffs-time-of-use-electricity/",
+  "page_title": "Smart tariffs, time of use electricity and heat pump running costs"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Criterion Flat-rate tariffSame price all day Time-of-use tariff RecommendedCheaper off-peak, dearer at peak Price per kWh Same rate at all times; Ofgem cap 26.32p/kWh Oct–Dec 2026 Lower off-peak, higher peak; rates vary by tariff Need for a smart meter Not required Usually required Ability to shift demand No price incentive to shift Strong incentive with a cylinder and good controls Best fit House",
+  "markers": [],
+  "page": "/smart-tariffs-time-of-use-electricity/",
+  "page_title": "Smart tariffs, time of use electricity and heat pump running costs"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Based on a typical gas-heated home with a heat pump SPF of around 2.8 and Ofgem’s October–December 2026 price cap.",
+  "markers": [],
+  "page": "/smart-tariffs-time-of-use-electricity/",
+  "page_title": "Smart tariffs, time of use electricity and heat pump running costs"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "This page is part of our wider guide to choosing a heat pump for a typical UK home in 2026.",
+  "markers": [],
+  "page": "/which-official-data-reports-and-consumer/",
+  "page_title": "Which official data, reports and consumer sources underpin this guide?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Government statistics for November 2026 and the wider statistics collection provide the official deployment and scheme data .",
+  "markers": [
+   5,
+   6
+  ],
+  "page": "/which-official-data-reports-and-consumer/",
+  "page_title": "Which official data, reports and consumer sources underpin this guide?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Energy price data comes from Ofgem’s price cap unit rates and standing charges, which set electricity at 26.32p per kWh and gas at 7.97p per kWh for October to December 2026 .",
+  "markers": [
+   8
+  ],
+  "page": "/which-official-data-reports-and-consumer/",
+  "page_title": "Which official data, reports and consumer sources underpin this guide?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Costs and paybackHow much does it cost to buy, install and run a heat pump in the UK in 2026?",
+  "markers": [],
+  "page": "/which-official-data-reports-and-consumer/",
+  "page_title": "Which official data, reports and consumer sources underpin this guide?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "A 2026 case study of a household heat pump journey in a pre-Second World War family home, using 4.7 years of data, examines barriers through both rational and other factors .",
+  "markers": [
+   16
+  ],
+  "page": "/which-official-data-reports-and-consumer/",
+  "page_title": "Which official data, reports and consumer sources underpin this guide?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Which? reports a median installed cost of £12,826 for air source heat pumps installed under the Boiler Upgrade Scheme between July and September 2026, and has documented a spread of real UK installations .",
+  "markers": [
+   21,
+   22
+  ],
+  "page": "/which-official-data-reports-and-consumer/",
+  "page_title": "Which official data, reports and consumer sources underpin this guide?"
  },
  {
   "year": 2026,
@@ -413,9 +708,9 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Heat Pump HQ’s 2026 suitability checklist describes what an installer is actually checking: insulation, heat-loss surveys, radiators, hot water, outdoor space, planning rules and noise .",
+  "text": "A 2026 installer checklist describes what an installer is actually checking: insulation, heat-loss surveys, radiators, hot water, outdoor space, planning rules and noise .",
   "markers": [
-   6
+   4
   ],
   "page": "/installation-process/",
   "page_title": "What does installation involve, how long does it take and what disruption should homeowners expect?"
@@ -423,20 +718,30 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Heat Geek’s 2026 guide notes the market has grown rapidly while installation quality has not always kept up .",
+  "text": "For most homeowners in England and Wales, the main support in 2026 is the Boiler Upgrade Scheme: £7,500 off an air source or ground source heat pump, rising to £9,000 for eligible households replacing oil or LPG heating until 31 March 2027, and £2,500 for qualifying air-to-air systems .",
   "markers": [
-   5
+   1,
+   2,
+   3
   ],
-  "page": "/installation-process/",
-  "page_title": "What does installation involve, how long does it take and what disruption should homeowners expect?"
+  "page": "/what-grants-and-financial-support/",
+  "page_title": "What grants and financial support are available for heat pumps in the UK in 2026?"
  },
  {
   "year": 2026,
   "date": "2026",
-  "text": "For most homeowners in England and Wales, the main support in 2026 is the Boiler Upgrade Scheme: £7,500 off an air source or ground source heat pump, rising to £9,000 for eligible households replacing oil or LPG heating until 31 March 2027, and a reported £2,500 rate for qualifying air-to-air systems once MCS certification arrangements are in place .",
+  "text": "This page is part of our wider guide to choosing a heat pump for a typical UK home in 2026.",
+  "markers": [],
+  "page": "/what-grants-and-financial-support/",
+  "page_title": "What grants and financial support are available for heat pumps in the UK in 2026?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "The £9,000 enhancement for oil and LPG households was introduced from 21 July 2026 and runs until 31 March 2027 .",
   "markers": [
-   7,
-   9
+   2,
+   10
   ],
   "page": "/what-grants-and-financial-support/",
   "page_title": "What grants and financial support are available for heat pumps in the UK in 2026?"
@@ -452,67 +757,10 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "This page is part of our wider guide to choosing a heat pump for a typical UK home in 2026.",
-  "markers": [],
-  "page": "/what-grants-and-financial-support/",
-  "page_title": "What grants and financial support are available for heat pumps in the UK in 2026?"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "OVO says the scheme was expanded and that from 21 July 2026 some households could access up to £9,000 .",
+  "text": "Government statistics for November 2026 show the scheme continues to process applications and publish monthly data .",
   "markers": [
-   9
-  ],
-  "page": "/what-grants-and-financial-support/",
-  "page_title": "What grants and financial support are available for heat pumps in the UK in 2026?"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "Grant UK also places these schemes in the context of the Warm Homes Plan launched in January 2026, which committed billions of pounds to home upgrades intended to cut energy bills and reduce fuel poverty .",
-  "markers": [
-   3
-  ],
-  "page": "/what-grants-and-financial-support/",
-  "page_title": "What grants and financial support are available for heat pumps in the UK in 2026?"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "The official Warm Homes Plan page confirms the affordability framing and notes measures including an average £150 reduction in energy costs from April 2026, though it is a policy document rather than a grant application page .",
-  "markers": [
-   4
-  ],
-  "page": "/what-grants-and-financial-support/",
-  "page_title": "What grants and financial support are available for heat pumps in the UK in 2026?"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "Grant UK’s account of the January 2026 plan confirms billions of pounds committed and a range of schemes across England, Scotland and Wales .",
-  "markers": [
-   3
-  ],
-  "page": "/what-grants-and-financial-support/",
-  "page_title": "What grants and financial support are available for heat pumps in the UK in 2026?"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "Reporting in October 2026 indicated that ministers were being urged to abandon plans to cut the heat-pump subsidy scheme; the same article noted that grants had helped drive a 56% jump in heat-pump installations in 2024 and a further 7% in the following year, and that the Boiler Upgrade Scheme offered up to £9,000 .",
-  "markers": [
-   6
-  ],
-  "page": "/what-grants-and-financial-support/",
-  "page_title": "What grants and financial support are available for heat pumps in the UK in 2026?"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "Trade press reporting in December 2026 similarly says a UK heat-pump group is arguing for enhanced incentive funding .",
-  "markers": [
-   2
+   13,
+   14
   ],
   "page": "/what-grants-and-financial-support/",
   "page_title": "What grants and financial support are available for heat pumps in the UK in 2026?"
@@ -522,18 +770,7 @@
   "date": "2026",
   "text": "A 2026 university case study of a household heat pump journey in a pre-Second World War family home, using 4.7 years of data, examines barriers through both rational and other factors; it notes that heat-pump adoption is falling behind expectations .",
   "markers": [
-   1
-  ],
-  "page": "/what-grants-and-financial-support/",
-  "page_title": "What grants and financial support are available for heat pumps in the UK in 2026?"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "Reporting indicates the subsidy was under political pressure in late 2026 , and trade coverage says industry groups are pressing for enhanced funding .",
-  "markers": [
-   2,
-   6
+   17
   ],
   "page": "/what-grants-and-financial-support/",
   "page_title": "What grants and financial support are available for heat pumps in the UK in 2026?"
@@ -543,8 +780,17 @@
   "date": "2026",
   "text": "The grants available in 2026 are substantial enough to change the economics of switching from a gas or oil boiler to a heat pump for many households .",
   "markers": [
-   7
+   1,
+   2
   ],
+  "page": "/what-grants-and-financial-support/",
+  "page_title": "What grants and financial support are available for heat pumps in the UK in 2026?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Heat pump grants and support across the UK in 2026 The main routes by nation, amount and who they are for.",
+  "markers": [],
   "page": "/what-grants-and-financial-support/",
   "page_title": "What grants and financial support are available for heat pumps in the UK in 2026?"
  }

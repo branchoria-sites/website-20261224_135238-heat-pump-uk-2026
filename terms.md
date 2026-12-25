@@ -3,7 +3,7 @@ layout: default
 title: "Terms"
 permalink: /terms/
 description: "Terms of use for this informational site."
-last_modified_at: "2026-12-25 01:31:57"
+last_modified_at: "2026-12-25 03:53:06"
 structured_data_article: false
 toc_items:
   - level: 2

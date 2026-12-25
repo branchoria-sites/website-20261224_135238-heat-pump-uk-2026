@@ -1,7 +1,7 @@
 {
   "site_id": "brief-20261224-heat-pump-2026",
   "status": "measured",
-  "pages_read": 8,
+  "pages_read": 16,
   "pages_with_violations": 0,
   "pages": [
     {
@@ -27,6 +27,90 @@
     },
     {
       "path": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2.md",
       "status": "clean",
       "audit": {
         "schema_version": 1,
@@ -111,6 +195,90 @@
     },
     {
       "path": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
       "status": "clean",
       "audit": {
         "schema_version": 1,

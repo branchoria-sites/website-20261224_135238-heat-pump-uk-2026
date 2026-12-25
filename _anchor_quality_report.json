@@ -1,12 +1,61 @@
 {
   "schema_version": 1,
-  "links_scanned": 98,
-  "unreadable_destination_total": 71,
+  "links_scanned": 285,
+  "unreadable_destination_total": 245,
   "links": [
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28.md",
-      "anchor": "https://www.heatgeek.com/heat-pump-guide-2026",
-      "target": "https://www.heatgeek.com/heat-pump-guide-2026",
+      "anchor": "https://www.gov.uk/apply-boiler-upgrade-scheme",
+      "target": "https://www.gov.uk/apply-boiler-upgrade-scheme",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28.md",
+      "anchor": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+      "target": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28.md",
+      "anchor": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
+      "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28.md",
+      "anchor": "https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html",
+      "target": "https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28.md",
+      "anchor": "https://www.gov.uk/government/statistics/heat-pump-deployment-statistics-june-2026/heat-pump-deployment-statistics-june-2026-summary",
+      "target": "https://www.gov.uk/government/statistics/heat-pump-deployment-statistics-june-2026/heat-pump-deployment-statistics-june-2026-summary",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28.md",
+      "anchor": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "target": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28.md",
+      "anchor": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+      "target": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28.md",
+      "anchor": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
       "generic": false,
       "probable_mismatch": false
     },
@@ -19,120 +68,43 @@
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28.md",
-      "anchor": "https://ora.ox.ac.uk/objects/uuid:aea767ac-3ce5-43f9-ae01-88e104ef71d2/files/s9019s412q",
-      "target": "https://ora.ox.ac.uk/objects/uuid:aea767ac-3ce5-43f9-ae01-88e104ef71d2/files/s9019s412q",
+      "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd",
+      "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28.md",
-      "anchor": "https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/",
-      "target": "https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/",
+      "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI",
+      "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28.md",
-      "anchor": "https://heatpumphq.co.uk/blog/best-heat-pumps-uk-2026/",
-      "target": "https://heatpumphq.co.uk/blog/best-heat-pumps-uk-2026/",
+      "anchor": "https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation",
+      "target": "https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28.md",
-      "anchor": "https://www.hvnplus.co.uk/news/uk-heat-pump-group-argues-for-enhanced-incentive-funding-21-12-2026/",
-      "target": "https://www.hvnplus.co.uk/news/uk-heat-pump-group-argues-for-enhanced-incentive-funding-21-12-2026/",
+      "anchor": "https://mcscertified.com/find-an-installer/",
+      "target": "https://mcscertified.com/find-an-installer/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28.md",
-      "anchor": "https://homeheatpumpguide.co.uk/blog/state-of-heat-pumps-uk-2026-report",
-      "target": "https://homeheatpumpguide.co.uk/blog/state-of-heat-pumps-uk-2026-report",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28.md",
-      "anchor": "https://www.theguardian.com/environment/2026/jan/20/uk-warm-homes-plan-gas-boilers-billions-heat-pumps",
-      "target": "https://www.theguardian.com/environment/2026/jan/20/uk-warm-homes-plan-gas-boilers-billions-heat-pumps",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28.md",
-      "anchor": "https://www.fmb.org.uk/homepicks/heat-pumps/best-air-source-heat-pumps/",
-      "target": "https://www.fmb.org.uk/homepicks/heat-pumps/best-air-source-heat-pumps/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28.md",
-      "anchor": "https://www.independent.co.uk/home-improvement/best-heat-pumps-uk-b3064163.html",
-      "target": "https://www.independent.co.uk/home-improvement/best-heat-pumps-uk-b3064163.html",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28.md",
-      "anchor": "https://www.heatpumpcompared.co.uk/guides/best-heat-pump-uk",
-      "target": "https://www.heatpumpcompared.co.uk/guides/best-heat-pump-uk",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28.md",
-      "anchor": "how heat pumps",
-      "target": "/how-heat-pumps-work/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28.md",
-      "anchor": "https://www.theguardian.com/environment/2026/aug/12/heat-pumps-cool-home-heatwave-hot-weather",
-      "target": "https://www.theguardian.com/environment/2026/aug/12/heat-pumps-cool-home-heatwave-hot-weather",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28.md",
-      "anchor": "https://en.wikipedia.org/wiki/Air\\_source\\_heat\\_pump",
-      "target": "https://en.wikipedia.org/wiki/Air_source_heat_pump",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28.md",
-      "anchor": "https://iopscience.iop.org/article/10.1088/2516-1083/ade94a",
-      "target": "https://iopscience.iop.org/article/10.1088/2516-1083/ade94a",
+      "anchor": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+      "target": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
-      "anchor": "https://www.edfenergy.com/energywise/ground-source-vs-air-source-heat-pumps",
-      "target": "https://www.edfenergy.com/energywise/ground-source-vs-air-source-heat-pumps",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
-      "anchor": "https://en.wikipedia.org/wiki/Air\\_source\\_heat\\_pump",
-      "target": "https://en.wikipedia.org/wiki/Air_source_heat_pump",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
-      "anchor": "https://uk.news.yahoo.com/air-source-vs-ground-source-120815470.html",
-      "target": "https://uk.news.yahoo.com/air-source-vs-ground-source-120815470.html",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
-      "anchor": "https://meetingorganizer.copernicus.org/EGU24/EGU24-8009.html",
-      "target": "https://meetingorganizer.copernicus.org/EGU24/EGU24-8009.html",
+      "anchor": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
       "generic": false,
       "probable_mismatch": false
     },
@@ -140,34 +112,6 @@
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
       "anchor": "https://energysavingtrust.org.uk/advice/air-source-heat-pumps/",
       "target": "https://energysavingtrust.org.uk/advice/air-source-heat-pumps/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
-      "anchor": "https://www.which.co.uk/news/article/how-a-heat-pump-can-cool-your-home-a7Ww66u1hLZW",
-      "target": "https://www.which.co.uk/news/article/how-a-heat-pump-can-cool-your-home-a7Ww66u1hLZW",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
-      "anchor": "https://meetingorganizer.copernicus.org/EGU25/EGU25-10802.html",
-      "target": "https://meetingorganizer.copernicus.org/EGU25/EGU25-10802.html",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
-      "anchor": "https://en.wikipedia.org/wiki/Heat\\_pump",
-      "target": "https://en.wikipedia.org/wiki/Heat_pump",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
-      "anchor": "https://www.independent.co.uk/home-improvement/air-source-vs-ground-heat-pumps-pros-cons-b3068000.html",
-      "target": "https://www.independent.co.uk/home-improvement/air-source-vs-ground-heat-pumps-pros-cons-b3068000.html",
       "generic": false,
       "probable_mismatch": false
     },
@@ -180,6 +124,13 @@
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
+      "anchor": "https://www.mdpi.com/1996-1073/17/13/3329",
+      "target": "https://www.mdpi.com/1996-1073/17/13/3329",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
       "anchor": "a heat pump",
       "target": "/suitability-for-older-homes/",
       "generic": false,
@@ -187,22 +138,29 @@
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
-      "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI",
-      "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI",
+      "anchor": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+      "target": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
-      "anchor": "https://www.ccsenet.org/journal/index.php/jsd/article/view/2986",
-      "target": "https://www.ccsenet.org/journal/index.php/jsd/article/view/2986",
+      "anchor": "https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
-      "anchor": "https://www.mdpi.com/1996-1073/15/3/1025",
-      "target": "https://www.mdpi.com/1996-1073/15/3/1025",
+      "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd",
+      "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
+      "anchor": "https://www.which.co.uk/news/article/how-a-heat-pump-can-cool-your-home-a7Ww66u1hLZW",
+      "target": "https://www.which.co.uk/news/article/how-a-heat-pump-can-cool-your-home-a7Ww66u1hLZW",
       "generic": false,
       "probable_mismatch": false
     },
@@ -215,64 +173,652 @@
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
-      "anchor": "https://www.mdpi.com/1996-1073/17/13/3329",
-      "target": "https://www.mdpi.com/1996-1073/17/13/3329",
+      "anchor": "https://meetingorganizer.copernicus.org/EGU25/EGU25-10802.html",
+      "target": "https://meetingorganizer.copernicus.org/EGU25/EGU25-10802.html",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
-      "anchor": "https://www.carrier.com/us/en/residential/hvac-resources/heat-pumps/what-is-a-heat-pump-how-does-it-work/",
-      "target": "https://www.carrier.com/us/en/residential/hvac-resources/heat-pumps/what-is-a-heat-pump-how-does-it-work/",
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
+      "anchor": "https://www.mdpi.com/1996-1073/15/3/1025",
+      "target": "https://www.mdpi.com/1996-1073/15/3/1025",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
-      "anchor": "https://openalex.org/works/W4239911097",
-      "target": "https://openalex.org/works/W4239911097",
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
+      "anchor": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+      "target": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
-      "anchor": "https://www.youtube.com/watch?v=mWSybmZgQO4",
-      "target": "https://www.youtube.com/watch?v=mWSybmZgQO4",
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
+      "anchor": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
+      "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
+      "anchor": "https://energysavingtrust.org.uk/energy-at-home/energy-support/financial-support-for-home-energy/",
+      "target": "https://energysavingtrust.org.uk/energy-at-home/energy-support/financial-support-for-home-energy/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
       "anchor": "https://www.ccsenet.org/journal/index.php/jsd/article/view/2986",
       "target": "https://www.ccsenet.org/journal/index.php/jsd/article/view/2986",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
+      "anchor": "https://meetingorganizer.copernicus.org/EGU24/EGU24-8009.html",
+      "target": "https://meetingorganizer.copernicus.org/EGU24/EGU24-8009.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
+      "anchor": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "target": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
+      "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI",
+      "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://www.gov.uk/apply-boiler-upgrade-scheme",
+      "target": "https://www.gov.uk/apply-boiler-upgrade-scheme",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+      "target": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "target": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation",
+      "target": "https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://www.mdpi.com/1996-1073/17/13/3329",
+      "target": "https://www.mdpi.com/1996-1073/17/13/3329",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://energysavingtrust.org.uk/advice/air-source-heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/advice/air-source-heat-pumps/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/",
+      "target": "https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://www.planningportal.co.uk/permission/common-projects/heat-pumps/planning-permission-air-source-heat-pump",
+      "target": "https://www.planningportal.co.uk/permission/common-projects/heat-pumps/planning-permission-air-source-heat-pump",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd",
+      "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf",
+      "target": "https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/how-to-buy-a-heat-pump-aPlrd8J12MM4",
+      "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/how-to-buy-a-heat-pump-aPlrd8J12MM4",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf",
+      "target": "https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+      "target": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/",
+      "target": "https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+      "target": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI",
+      "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://ora.ox.ac.uk/objects/uuid:aea767ac-3ce5-43f9-ae01-88e104ef71d2/files/s9019s412q",
+      "target": "https://ora.ox.ac.uk/objects/uuid:aea767ac-3ce5-43f9-ae01-88e104ef71d2/files/s9019s412q",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://www.mdpi.com/1996-1073/19/10/2312",
+      "target": "https://www.mdpi.com/1996-1073/19/10/2312",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://journal-buildingscities.org/articles/10.5334/bc.816",
+      "target": "https://journal-buildingscities.org/articles/10.5334/bc.816",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html",
+      "target": "https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://www.gov.uk/government/statistics/heat-pump-deployment-statistics-june-2026/heat-pump-deployment-statistics-june-2026-summary",
+      "target": "https://www.gov.uk/government/statistics/heat-pump-deployment-statistics-june-2026/heat-pump-deployment-statistics-june-2026-summary",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7.md",
+      "anchor": "https://mcscertified.com/find-an-installer/",
+      "target": "https://mcscertified.com/find-an-installer/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1.md",
+      "anchor": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+      "target": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1.md",
+      "anchor": "https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1.md",
+      "anchor": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "target": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1.md",
+      "anchor": "https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf",
+      "target": "https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1.md",
+      "anchor": "https://www.britishgas.co.uk/heating/guides/air-source-heat-pumps-explained.html",
+      "target": "https://www.britishgas.co.uk/heating/guides/air-source-heat-pumps-explained.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1.md",
       "anchor": "https://www.daikin.co.uk/en\\_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html",
       "target": "https://www.daikin.co.uk/en_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
-      "anchor": "https://en.wikipedia.org/wiki/Heat\\_pump",
-      "target": "https://en.wikipedia.org/wiki/Heat_pump",
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1.md",
+      "anchor": "https://www.mdpi.com/1996-1073/18/13/3255",
+      "target": "https://www.mdpi.com/1996-1073/18/13/3255",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
-      "anchor": "https://en.wikipedia.org/wiki/Air\\_source\\_heat\\_pump",
-      "target": "https://en.wikipedia.org/wiki/Air_source_heat_pump",
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1.md",
+      "anchor": "https://www.mdpi.com/1996-1073/17/13/3329",
+      "target": "https://www.mdpi.com/1996-1073/17/13/3329",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
-      "anchor": "https://www.britishgas.co.uk/heating/guides/air-source-heat-pumps-explained.html",
-      "target": "https://www.britishgas.co.uk/heating/guides/air-source-heat-pumps-explained.html",
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1.md",
+      "anchor": "https://www.mdpi.com/1996-1073/7/8/5460",
+      "target": "https://www.mdpi.com/1996-1073/7/8/5460",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1.md",
+      "anchor": "https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation",
+      "target": "https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1.md",
+      "anchor": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1.md",
+      "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI",
+      "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1.md",
+      "anchor": "https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/",
+      "target": "https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1.md",
+      "anchor": "heat pump noise",
+      "target": "/noise-and-planning/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1.md",
+      "anchor": "https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations",
+      "target": "https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1.md",
+      "anchor": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+      "target": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1.md",
+      "anchor": "https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/",
+      "target": "https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump",
+      "target": "https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://interactive.carbonbrief.org/factcheck/heatpumps/index.html",
+      "target": "https://interactive.carbonbrief.org/factcheck/heatpumps/index.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "target": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd",
+      "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+      "target": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation",
+      "target": "https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf",
+      "target": "https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://homeheatpumpguide.co.uk/blog/are-heat-pumps-worth-it-for-an-old-house",
+      "target": "https://homeheatpumpguide.co.uk/blog/are-heat-pumps-worth-it-for-an-old-house",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/",
+      "target": "https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+      "target": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/",
+      "target": "https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "heat pump noise",
+      "target": "/noise-and-planning/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations",
+      "target": "https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://mcscertified.com/wp-content/uploads/2025/05/MCS-020-a-Issue-1.1-Final.pdf",
+      "target": "https://mcscertified.com/wp-content/uploads/2025/05/MCS-020-a-Issue-1.1-Final.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://energysavingtrust.org.uk/advice/air-source-heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/advice/air-source-heat-pumps/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+      "target": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
+      "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://www.gov.uk/apply-warm-homes-local-grant",
+      "target": "https://www.gov.uk/apply-warm-homes-local-grant",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://www.homeenergyscotland.org/home-energy-scotland-grant-loan",
+      "target": "https://www.homeenergyscotland.org/home-energy-scotland-grant-loan",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest",
+      "target": "https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/how-to-buy-a-heat-pump-aPlrd8J12MM4",
+      "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/how-to-buy-a-heat-pump-aPlrd8J12MM4",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://mcscertified.com/find-an-installer/",
+      "target": "https://mcscertified.com/find-an-installer/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4.md",
+      "anchor": "https://www.planningportal.co.uk/permission/common-projects/heat-pumps/planning-permission-air-source-heat-pump",
+      "target": "https://www.planningportal.co.uk/permission/common-projects/heat-pumps/planning-permission-air-source-heat-pump",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2.md",
+      "anchor": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+      "target": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2.md",
+      "anchor": "https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2.md",
+      "anchor": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "target": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2.md",
+      "anchor": "https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf",
+      "target": "https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2.md",
+      "anchor": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2.md",
+      "anchor": "https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation",
+      "target": "https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2.md",
+      "anchor": "https://mcscertified.com/",
+      "target": "https://mcscertified.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2.md",
+      "anchor": "https://mcscertified.com/find-an-installer/",
+      "target": "https://mcscertified.com/find-an-installer/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2.md",
+      "anchor": "https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/",
+      "target": "https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2.md",
+      "anchor": "heat pump noise",
+      "target": "/noise-and-planning/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2.md",
+      "anchor": "https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations",
+      "target": "https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2.md",
+      "anchor": "https://mcscertified.com/wp-content/uploads/2025/05/MCS-020-a-Issue-1.1-Final.pdf",
+      "target": "https://mcscertified.com/wp-content/uploads/2025/05/MCS-020-a-Issue-1.1-Final.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2.md",
+      "anchor": "https://www.gov.uk/apply-boiler-upgrade-scheme",
+      "target": "https://www.gov.uk/apply-boiler-upgrade-scheme",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2.md",
+      "anchor": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+      "target": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2.md",
+      "anchor": "https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf",
+      "target": "https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2.md",
+      "anchor": "https://www.trustmark.org.uk/",
+      "target": "https://www.trustmark.org.uk/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2.md",
+      "anchor": "https://www.gov.uk/get-new-energy-certificate",
+      "target": "https://www.gov.uk/get-new-energy-certificate",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2.md",
+      "anchor": "https://www.planningportal.co.uk/permission/common-projects/heat-pumps/planning-permission-air-source-heat-pump",
+      "target": "https://www.planningportal.co.uk/permission/common-projects/heat-pumps/planning-permission-air-source-heat-pump",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2.md",
+      "anchor": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+      "target": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
       "generic": false,
       "probable_mismatch": false
     },
@@ -285,6 +831,13 @@
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
+      "anchor": "https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
       "anchor": "https://en.wikipedia.org/wiki/Heat\\_pump\\_and\\_refrigeration\\_cycle",
       "target": "https://en.wikipedia.org/wiki/Heat_pump_and_refrigeration_cycle",
       "generic": false,
@@ -292,43 +845,99 @@
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
-      "anchor": "https://www.moneysavingexpert.com/utilities/heat-pump/",
-      "target": "https://www.moneysavingexpert.com/utilities/heat-pump/",
+      "anchor": "https://www.carrier.com/us/en/residential/hvac-resources/heat-pumps/what-is-a-heat-pump-how-does-it-work/",
+      "target": "https://www.carrier.com/us/en/residential/hvac-resources/heat-pumps/what-is-a-heat-pump-how-does-it-work/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
-      "anchor": "https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/",
-      "target": "https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/",
+      "anchor": "https://www.daikin.co.uk/en\\_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html",
+      "target": "https://www.daikin.co.uk/en_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
+      "anchor": "https://www.which.co.uk/news/article/how-a-heat-pump-can-cool-your-home-a7Ww66u1hLZW",
+      "target": "https://www.which.co.uk/news/article/how-a-heat-pump-can-cool-your-home-a7Ww66u1hLZW",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
+      "anchor": "https://www.britishgas.co.uk/heating/guides/air-source-heat-pumps-explained.html",
+      "target": "https://www.britishgas.co.uk/heating/guides/air-source-heat-pumps-explained.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
+      "anchor": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "target": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
+      "anchor": "https://www.mdpi.com/1996-1073/17/13/3329",
+      "target": "https://www.mdpi.com/1996-1073/17/13/3329",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
+      "anchor": "https://www.ccsenet.org/journal/index.php/jsd/article/view/2986",
+      "target": "https://www.ccsenet.org/journal/index.php/jsd/article/view/2986",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
+      "anchor": "https://openalex.org/works/W4239911097",
+      "target": "https://openalex.org/works/W4239911097",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
+      "anchor": "https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation",
+      "target": "https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
+      "anchor": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+      "target": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
+      "anchor": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+      "target": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
+      "anchor": "https://mcscertified.com/find-an-installer/",
+      "target": "https://mcscertified.com/find-an-installer/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
-      "anchor": "https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/",
-      "target": "https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/",
+      "anchor": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+      "target": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
-      "anchor": "https://coolpowerco.co.uk/heat-pump-costs-uk/",
-      "target": "https://coolpowerco.co.uk/heat-pump-costs-uk/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
-      "anchor": "https://heatpumphq.co.uk/blog/heat-pump-cost-uk-2026/",
-      "target": "https://heatpumphq.co.uk/blog/heat-pump-cost-uk-2026/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
-      "anchor": "https://www.renewableenergyhub.co.uk/main/heat-pumps-information/heat-pump-cost",
-      "target": "https://www.renewableenergyhub.co.uk/main/heat-pumps-information/heat-pump-cost",
+      "anchor": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
       "generic": false,
       "probable_mismatch": false
     },
@@ -341,15 +950,15 @@
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
-      "anchor": "https://www.theguardian.com/environment/2026/dec/11/heat-pump-grant-scheme-england-wales-may-run-out-money-industry-warns",
-      "target": "https://www.theguardian.com/environment/2026/dec/11/heat-pump-grant-scheme-england-wales-may-run-out-money-industry-warns",
+      "anchor": "https://www.mdpi.com/1996-1073/17/13/3329",
+      "target": "https://www.mdpi.com/1996-1073/17/13/3329",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
-      "anchor": "https://airconadviser.co.uk/guides/heating/air-to-air-heat-pump-cost",
-      "target": "https://airconadviser.co.uk/guides/heating/air-to-air-heat-pump-cost",
+      "anchor": "https://www.mdpi.com/1996-1073/15/3/1025",
+      "target": "https://www.mdpi.com/1996-1073/15/3/1025",
       "generic": false,
       "probable_mismatch": false
     },
@@ -362,85 +971,99 @@
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
-      "anchor": "https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/",
-      "target": "https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/",
+      "anchor": "https://interactive.carbonbrief.org/factcheck/heatpumps/index.html",
+      "target": "https://interactive.carbonbrief.org/factcheck/heatpumps/index.html",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
-      "anchor": "https://en.wikipedia.org/wiki/Heat\\_pump",
-      "target": "https://en.wikipedia.org/wiki/Heat_pump",
+      "anchor": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
+      "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
-      "anchor": "https://en.wikipedia.org/wiki/Air\\_source\\_heat\\_pump",
-      "target": "https://en.wikipedia.org/wiki/Air_source_heat_pump",
+      "anchor": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+      "target": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
-      "anchor": "https://www.eonnext.com/blog/my-home-is-not-insulated-can-i-get-a-heat-pump",
-      "target": "https://www.eonnext.com/blog/my-home-is-not-insulated-can-i-get-a-heat-pump",
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
+      "anchor": "https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
-      "anchor": "https://heatpumphq.co.uk/blog/is-my-home-suitable-for-a-heat-pump/",
-      "target": "https://heatpumphq.co.uk/blog/is-my-home-suitable-for-a-heat-pump/",
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
+      "anchor": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "target": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
-      "anchor": "https://www.homebuilding.co.uk/advice/are-heat-pumps-suitable-for-old-homes",
-      "target": "https://www.homebuilding.co.uk/advice/are-heat-pumps-suitable-for-old-homes",
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
+      "anchor": "https://mcscertified.com/find-an-installer/",
+      "target": "https://mcscertified.com/find-an-installer/",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
-      "anchor": "https://homeheatpumpguide.co.uk/blog/heat-pump-poorly-insulated-house",
-      "target": "https://homeheatpumpguide.co.uk/blog/heat-pump-poorly-insulated-house",
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
+      "anchor": "https://www.trustmark.org.uk/",
+      "target": "https://www.trustmark.org.uk/",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
-      "anchor": "https://www.mdpi.com/2073-4433/14/11/1617",
-      "target": "https://www.mdpi.com/2073-4433/14/11/1617",
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
+      "anchor": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+      "target": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
-      "anchor": "https://www.viessmann.co.uk/en/heating-advice/heat-pumps/do-heat-pumps-work-old-houses.html",
-      "target": "https://www.viessmann.co.uk/en/heating-advice/heat-pumps/do-heat-pumps-work-old-houses.html",
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
+      "anchor": "https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/",
+      "target": "https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
-      "anchor": "https://www.mdpi.com/1996-1073/7/8/5460",
-      "target": "https://www.mdpi.com/1996-1073/7/8/5460",
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
+      "anchor": "https://www.ofgem.gov.uk/data/bus-monthly-scheme-update",
+      "target": "https://www.ofgem.gov.uk/data/bus-monthly-scheme-update",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
-      "anchor": "https://homeheatpumpguide.co.uk/blog/are-heat-pumps-worth-it-for-an-old-house",
-      "target": "https://homeheatpumpguide.co.uk/blog/are-heat-pumps-worth-it-for-an-old-house",
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
+      "anchor": "https://www.gov.uk/government/statistics/boiler-upgrade-scheme-statistics-november-2026",
+      "target": "https://www.gov.uk/government/statistics/boiler-upgrade-scheme-statistics-november-2026",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
-      "anchor": "https://en.wikipedia.org/wiki/Air\\_source\\_heat\\_pump",
-      "target": "https://en.wikipedia.org/wiki/Air_source_heat_pump",
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
+      "anchor": "https://www.homeenergyscotland.org/home-energy-scotland-grant-loan",
+      "target": "https://www.homeenergyscotland.org/home-energy-scotland-grant-loan",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
+      "anchor": "https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest",
+      "target": "https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
+      "anchor": "https://www.gov.uk/government/statistics/heat-pump-deployment-statistics-june-2026/heat-pump-deployment-statistics-june-2026-summary",
+      "target": "https://www.gov.uk/government/statistics/heat-pump-deployment-statistics-june-2026/heat-pump-deployment-statistics-june-2026-summary",
       "generic": false,
       "probable_mismatch": false
     },
@@ -453,6 +1076,69 @@
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
+      "anchor": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
+      "anchor": "https://energysavingtrust.org.uk/advice/air-source-heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/advice/air-source-heat-pumps/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
+      "anchor": "https://homeheatpumpguide.co.uk/blog/are-heat-pumps-worth-it-for-an-old-house",
+      "target": "https://homeheatpumpguide.co.uk/blog/are-heat-pumps-worth-it-for-an-old-house",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
+      "anchor": "https://www.mdpi.com/1996-1073/17/13/3329",
+      "target": "https://www.mdpi.com/1996-1073/17/13/3329",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
+      "anchor": "https://www.viessmann.co.uk/en/heating-advice/heat-pumps/do-heat-pumps-work-old-houses.html",
+      "target": "https://www.viessmann.co.uk/en/heating-advice/heat-pumps/do-heat-pumps-work-old-houses.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
+      "anchor": "https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
+      "anchor": "https://www.gov.uk/get-new-energy-certificate",
+      "target": "https://www.gov.uk/get-new-energy-certificate",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
+      "anchor": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+      "target": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
+      "anchor": "https://www.mdpi.com/1996-1073/7/8/5460",
+      "target": "https://www.mdpi.com/1996-1073/7/8/5460",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
       "anchor": "https://www.mdpi.com/1996-1073/18/13/3255",
       "target": "https://www.mdpi.com/1996-1073/18/13/3255",
       "generic": false,
@@ -460,8 +1146,22 @@
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
-      "anchor": "https://www.heatgeek.com/heat-pump-guide-2026",
-      "target": "https://www.heatgeek.com/heat-pump-guide-2026",
+      "anchor": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "target": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
+      "anchor": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+      "target": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
+      "anchor": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
+      "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
       "generic": false,
       "probable_mismatch": false
     },
@@ -474,43 +1174,554 @@
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
-      "anchor": "https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/",
-      "target": "https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/",
+      "anchor": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+      "target": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
-      "anchor": "https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/",
-      "target": "https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/",
+      "anchor": "https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/",
+      "target": "https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
+      "anchor": "https://www.mdpi.com/2073-4433/14/11/1617",
+      "target": "https://www.mdpi.com/2073-4433/14/11/1617",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
+      "anchor": "https://mcscertified.com/find-an-installer/",
+      "target": "https://mcscertified.com/find-an-installer/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2.md",
+      "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI",
+      "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2.md",
+      "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/how-to-buy-a-heat-pump-aPlrd8J12MM4",
+      "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/how-to-buy-a-heat-pump-aPlrd8J12MM4",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2.md",
+      "anchor": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2.md",
+      "anchor": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "target": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2.md",
+      "anchor": "https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation",
+      "target": "https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2.md",
+      "anchor": "https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/",
+      "target": "https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2.md",
+      "anchor": "https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/",
+      "target": "https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2.md",
+      "anchor": "https://mcscertified.com/find-an-installer/",
+      "target": "https://mcscertified.com/find-an-installer/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2.md",
+      "anchor": "https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2.md",
+      "anchor": "heat pump noise",
+      "target": "/noise-and-planning/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2.md",
+      "anchor": "https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations",
+      "target": "https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2.md",
+      "anchor": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+      "target": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2.md",
+      "anchor": "https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf",
+      "target": "https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2.md",
+      "anchor": "https://www.trustmark.org.uk/",
+      "target": "https://www.trustmark.org.uk/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2.md",
+      "anchor": "https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump",
+      "target": "https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5.md",
+      "anchor": "https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/",
+      "target": "https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5.md",
+      "anchor": "https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations",
+      "target": "https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5.md",
+      "anchor": "https://www.planningportal.co.uk/permission/common-projects/heat-pumps/planning-permission-air-source-heat-pump",
+      "target": "https://www.planningportal.co.uk/permission/common-projects/heat-pumps/planning-permission-air-source-heat-pump",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5.md",
+      "anchor": "a heat pump",
+      "target": "/suitability-for-older-homes/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5.md",
+      "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI",
+      "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5.md",
+      "anchor": "https://mcscertified.com/wp-content/uploads/2025/05/MCS-020-a-Issue-1.1-Final.pdf",
+      "target": "https://mcscertified.com/wp-content/uploads/2025/05/MCS-020-a-Issue-1.1-Final.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5.md",
+      "anchor": "https://mcscertified.com/",
+      "target": "https://mcscertified.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5.md",
+      "anchor": "https://www.which.co.uk/news/article/how-a-heat-pump-can-cool-your-home-a7Ww66u1hLZW",
+      "target": "https://www.which.co.uk/news/article/how-a-heat-pump-can-cool-your-home-a7Ww66u1hLZW",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5.md",
+      "anchor": "https://mcscertified.com/find-an-installer/",
+      "target": "https://mcscertified.com/find-an-installer/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5.md",
+      "anchor": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5.md",
+      "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/how-to-buy-a-heat-pump-aPlrd8J12MM4",
+      "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/how-to-buy-a-heat-pump-aPlrd8J12MM4",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6.md",
+      "anchor": "https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/",
+      "target": "https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6.md",
+      "anchor": "https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6.md",
+      "anchor": "https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump",
+      "target": "https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6.md",
+      "anchor": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+      "target": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6.md",
+      "anchor": "https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-october-and-31-december-2026",
+      "target": "https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-october-and-31-december-2026",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6.md",
+      "anchor": "https://interactive.carbonbrief.org/factcheck/heatpumps/index.html",
+      "target": "https://interactive.carbonbrief.org/factcheck/heatpumps/index.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6.md",
+      "anchor": "https://www.ofgem.gov.uk/energy-policy-and-regulation/policy-and-regulatory-programmes/smart-meters",
+      "target": "https://www.ofgem.gov.uk/energy-policy-and-regulation/policy-and-regulatory-programmes/smart-meters",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6.md",
+      "anchor": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "target": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6.md",
+      "anchor": "https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf",
+      "target": "https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6.md",
+      "anchor": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+      "target": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6.md",
+      "anchor": "https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation",
+      "target": "https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6.md",
+      "anchor": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+      "target": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6.md",
+      "anchor": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
+      "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.gov.uk/apply-boiler-upgrade-scheme",
+      "target": "https://www.gov.uk/apply-boiler-upgrade-scheme",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+      "target": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
+      "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.ofgem.gov.uk/data/bus-monthly-scheme-update",
+      "target": "https://www.ofgem.gov.uk/data/bus-monthly-scheme-update",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.gov.uk/government/statistics/boiler-upgrade-scheme-statistics-november-2026",
+      "target": "https://www.gov.uk/government/statistics/boiler-upgrade-scheme-statistics-november-2026",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.gov.uk/government/collections/boiler-upgrade-scheme-statistics",
+      "target": "https://www.gov.uk/government/collections/boiler-upgrade-scheme-statistics",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.gov.uk/government/statistics/heat-pump-deployment-statistics-june-2026/heat-pump-deployment-statistics-june-2026-summary",
+      "target": "https://www.gov.uk/government/statistics/heat-pump-deployment-statistics-june-2026/heat-pump-deployment-statistics-june-2026-summary",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+      "target": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html",
+      "target": "https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "target": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf",
+      "target": "https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+      "target": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://ora.ox.ac.uk/objects/uuid:aea767ac-3ce5-43f9-ae01-88e104ef71d2/files/s9019s412q",
+      "target": "https://ora.ox.ac.uk/objects/uuid:aea767ac-3ce5-43f9-ae01-88e104ef71d2/files/s9019s412q",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://ora.ox.ac.uk/objects/uuid:c01aa24f-d151-4cb8-a05f-78604fc1dfc3/files/sr207tq991",
+      "target": "https://ora.ox.ac.uk/objects/uuid:c01aa24f-d151-4cb8-a05f-78604fc1dfc3/files/sr207tq991",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://ukerc.rl.ac.uk/cgi-bin/publicationsDiscover.pl?Action=detail&publicationid=c8cda3df-51a9-4d38-9e29-d26660ebfa19",
+      "target": "https://ukerc.rl.ac.uk/cgi-bin/publicationsDiscover.pl?Action=detail&publicationid=c8cda3df-51a9-4d38-9e29-d26660ebfa19",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.mdpi.com/1996-1073/19/10/2312",
+      "target": "https://www.mdpi.com/1996-1073/19/10/2312",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://journal-buildingscities.org/articles/10.5334/bc.816",
+      "target": "https://journal-buildingscities.org/articles/10.5334/bc.816",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.mdpi.com/1996-1073/18/13/3255",
+      "target": "https://www.mdpi.com/1996-1073/18/13/3255",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.mdpi.com/1996-1073/17/13/3329",
+      "target": "https://www.mdpi.com/1996-1073/17/13/3329",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://meetingorganizer.copernicus.org/EGU24/EGU24-8009.html",
+      "target": "https://meetingorganizer.copernicus.org/EGU24/EGU24-8009.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
       "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd",
       "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
-      "anchor": "https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/",
-      "target": "https://axiomecohomes.co.uk/heating-systems/air-source-heat-pumps-uk-guide-2026/",
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI",
+      "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/how-to-buy-a-heat-pump-aPlrd8J12MM4",
+      "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/how-to-buy-a-heat-pump-aPlrd8J12MM4",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.which.co.uk/news/article/heat-pump-calculator-abldt2T1MkWB",
+      "target": "https://www.which.co.uk/news/article/heat-pump-calculator-abldt2T1MkWB",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://energysavingtrust.org.uk/energy-at-home/energy-support/financial-support-for-home-energy/",
+      "target": "https://energysavingtrust.org.uk/energy-at-home/energy-support/financial-support-for-home-energy/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump",
+      "target": "https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://interactive.carbonbrief.org/factcheck/heatpumps/index.html",
+      "target": "https://interactive.carbonbrief.org/factcheck/heatpumps/index.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/",
+      "target": "https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://mcscertified.com/",
+      "target": "https://mcscertified.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://mcscertified.com/wp-content/uploads/2025/05/MCS-020-a-Issue-1.1-Final.pdf",
+      "target": "https://mcscertified.com/wp-content/uploads/2025/05/MCS-020-a-Issue-1.1-Final.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations",
+      "target": "https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.planningportal.co.uk/permission/common-projects/heat-pumps/planning-permission-air-source-heat-pump",
+      "target": "https://www.planningportal.co.uk/permission/common-projects/heat-pumps/planning-permission-air-source-heat-pump",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.trustmark.org.uk/",
+      "target": "https://www.trustmark.org.uk/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3.md",
+      "anchor": "https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation",
+      "target": "https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
-      "anchor": "https://en.wikipedia.org/wiki/Air\\_source\\_heat\\_pump",
-      "target": "https://en.wikipedia.org/wiki/Air_source_heat_pump",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
-      "anchor": "https://www.independent.co.uk/home-improvement/best-heat-pumps-uk-b3064163.html",
-      "target": "https://www.independent.co.uk/home-improvement/best-heat-pumps-uk-b3064163.html",
+      "anchor": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
+      "target": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
       "generic": false,
       "probable_mismatch": false
     },
@@ -518,20 +1729,6 @@
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
       "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd",
       "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
-      "anchor": "https://www.heatgeek.com/heat-pump-guide-2026",
-      "target": "https://www.heatgeek.com/heat-pump-guide-2026",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
-      "anchor": "https://heatpumphq.co.uk/blog/is-my-home-suitable-for-a-heat-pump/",
-      "target": "https://heatpumphq.co.uk/blog/is-my-home-suitable-for-a-heat-pump/",
       "generic": false,
       "probable_mismatch": false
     },
@@ -544,43 +1741,8 @@
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
-      "anchor": "https://www.edfenergy.com/energywise/ground-source-vs-air-source-heat-pumps",
-      "target": "https://www.edfenergy.com/energywise/ground-source-vs-air-source-heat-pumps",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
-      "anchor": "https://www.eonnext.com/blog/my-home-is-not-insulated-can-i-get-a-heat-pump",
-      "target": "https://www.eonnext.com/blog/my-home-is-not-insulated-can-i-get-a-heat-pump",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
-      "anchor": "https://heatpumphq.co.uk/blog/heat-pump-cost-uk-2026/",
-      "target": "https://heatpumphq.co.uk/blog/heat-pump-cost-uk-2026/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
-      "anchor": "https://solar-and-heating.ovo.com/blog/air-source-heat-pump-grants",
-      "target": "https://solar-and-heating.ovo.com/blog/air-source-heat-pump-grants",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
-      "anchor": "https://www.grantuk.com/about/blog/heat-pump-grants-and-incentives-in-the-uk/",
-      "target": "https://www.grantuk.com/about/blog/heat-pump-grants-and-incentives-in-the-uk/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
-      "anchor": "https://www.daikin.co.uk/en\\_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html",
-      "target": "https://www.daikin.co.uk/en_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html",
+      "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/how-to-buy-a-heat-pump-aPlrd8J12MM4",
+      "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/how-to-buy-a-heat-pump-aPlrd8J12MM4",
       "generic": false,
       "probable_mismatch": false
     },
@@ -593,13 +1755,6 @@
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
-      "anchor": "https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html",
-      "target": "https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
       "anchor": "https://energysavingtrust.org.uk/advice/air-source-heat-pumps/",
       "target": "https://energysavingtrust.org.uk/advice/air-source-heat-pumps/",
       "generic": false,
@@ -607,29 +1762,176 @@
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
-      "anchor": "https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/",
-      "target": "https://www.boilercentral.com/boiler-advice/how-much-do-heat-pumps-cost/",
+      "anchor": "https://www.planningportal.co.uk/permission/common-projects/heat-pumps/planning-permission-air-source-heat-pump",
+      "target": "https://www.planningportal.co.uk/permission/common-projects/heat-pumps/planning-permission-air-source-heat-pump",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
+      "anchor": "heat pump noise",
+      "target": "/noise-and-planning/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
+      "anchor": "https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations",
+      "target": "https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
+      "anchor": "https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf",
+      "target": "https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
+      "anchor": "https://mcscertified.com/find-an-installer/",
+      "target": "https://mcscertified.com/find-an-installer/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
+      "anchor": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "target": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
+      "anchor": "https://www.mdpi.com/1996-1073/17/13/3329",
+      "target": "https://www.mdpi.com/1996-1073/17/13/3329",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
+      "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/guides",
+      "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/guides",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
+      "anchor": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+      "target": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
+      "anchor": "https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation",
+      "target": "https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
+      "anchor": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+      "target": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
+      "anchor": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
+      "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
+      "anchor": "https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html",
+      "target": "https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331.md",
+      "anchor": "https://www.trustmark.org.uk/",
+      "target": "https://www.trustmark.org.uk/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
-      "anchor": "https://www.mdpi.com/1996-1073/19/10/2312",
-      "target": "https://www.mdpi.com/1996-1073/19/10/2312",
+      "anchor": "https://www.gov.uk/apply-boiler-upgrade-scheme",
+      "target": "https://www.gov.uk/apply-boiler-upgrade-scheme",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
-      "anchor": "https://www.hvnplus.co.uk/news/uk-heat-pump-group-argues-for-enhanced-incentive-funding-21-12-2026/",
-      "target": "https://www.hvnplus.co.uk/news/uk-heat-pump-group-argues-for-enhanced-incentive-funding-21-12-2026/",
+      "anchor": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+      "target": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
-      "anchor": "https://www.grantuk.com/about/blog/heat-pump-grants-and-incentives-in-the-uk/",
-      "target": "https://www.grantuk.com/about/blog/heat-pump-grants-and-incentives-in-the-uk/",
+      "anchor": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
+      "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
+      "anchor": "https://www.gov.uk/apply-warm-homes-local-grant",
+      "target": "https://www.gov.uk/apply-warm-homes-local-grant",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
+      "anchor": "https://www.homeenergyscotland.org/home-energy-scotland-grant-loan",
+      "target": "https://www.homeenergyscotland.org/home-energy-scotland-grant-loan",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
+      "anchor": "https://www.mygov.scot/funding-energy-saving-improvements/home-energy-scotland-grant-loan",
+      "target": "https://www.mygov.scot/funding-energy-saving-improvements/home-energy-scotland-grant-loan",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
+      "anchor": "https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest",
+      "target": "https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
+      "anchor": "https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf",
+      "target": "https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
+      "anchor": "https://mcscertified.com/find-an-installer/",
+      "target": "https://mcscertified.com/find-an-installer/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
+      "anchor": "https://www.ofgem.gov.uk/data/bus-monthly-scheme-update",
+      "target": "https://www.ofgem.gov.uk/data/bus-monthly-scheme-update",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
+      "anchor": "https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest/eligibility",
+      "target": "https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest/eligibility",
       "generic": false,
       "probable_mismatch": false
     },
@@ -637,6 +1939,20 @@
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
       "anchor": "https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html",
       "target": "https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
+      "anchor": "https://www.gov.uk/government/statistics/boiler-upgrade-scheme-statistics-november-2026",
+      "target": "https://www.gov.uk/government/statistics/boiler-upgrade-scheme-statistics-november-2026",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
+      "anchor": "https://www.gov.uk/government/collections/boiler-upgrade-scheme-statistics",
+      "target": "https://www.gov.uk/government/collections/boiler-upgrade-scheme-statistics",
       "generic": false,
       "probable_mismatch": false
     },
@@ -649,29 +1965,15 @@
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
-      "anchor": "https://morningstaronline.co.uk/article/ministers-urged-abandon-short-sighted-plans-cut-heat-pump-grants",
-      "target": "https://morningstaronline.co.uk/article/ministers-urged-abandon-short-sighted-plans-cut-heat-pump-grants",
+      "anchor": "https://ora.ox.ac.uk/objects/uuid:c01aa24f-d151-4cb8-a05f-78604fc1dfc3/files/sr207tq991",
+      "target": "https://ora.ox.ac.uk/objects/uuid:c01aa24f-d151-4cb8-a05f-78604fc1dfc3/files/sr207tq991",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
-      "anchor": "https://greatbritishenergy.com/heat-pump-grants/",
-      "target": "https://greatbritishenergy.com/heat-pump-grants/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
-      "anchor": "https://www.omni3.co.uk/insights/green-energy-grants-uk-2026/",
-      "target": "https://www.omni3.co.uk/insights/green-energy-grants-uk-2026/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
-      "anchor": "https://solar-and-heating.ovo.com/blog/air-source-heat-pump-grants",
-      "target": "https://solar-and-heating.ovo.com/blog/air-source-heat-pump-grants",
+      "anchor": "https://www.mdpi.com/1996-1073/19/10/2312",
+      "target": "https://www.mdpi.com/1996-1073/19/10/2312",
       "generic": false,
       "probable_mismatch": false
     },
@@ -684,8 +1986,15 @@
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
-      "anchor": "https://ora.ox.ac.uk/objects/uuid:c01aa24f-d151-4cb8-a05f-78604fc1dfc3/files/sr207tq991",
-      "target": "https://ora.ox.ac.uk/objects/uuid:c01aa24f-d151-4cb8-a05f-78604fc1dfc3/files/sr207tq991",
+      "anchor": "https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump",
+      "target": "https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
+      "anchor": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+      "target": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
       "generic": false,
       "probable_mismatch": false
     }
@@ -710,6 +2019,6 @@
   },
   "grants_authority": false,
   "site_id": "brief-20261224-heat-pump-2026",
-  "pages_read": 8,
+  "pages_read": 16,
   "status": "measured"
 }

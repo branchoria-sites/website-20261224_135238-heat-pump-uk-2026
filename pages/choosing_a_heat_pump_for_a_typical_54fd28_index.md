@@ -10,11 +10,11 @@ page_heading_title: 'choosing a heat pump for a typical UK home in 2026: All Top
 nav_short_title: All Topics
 permalink: /choosing-a-heat-pump-for-a-typical-uk-home-in-2026/contents/
 description: Guide to sub-topic pages of choosing a heat pump for a typical UK home
-  in 2026, covering Air vs ground source, How heat pumps work and Costs and payback
-  and more.
+  in 2026, covering Air vs ground source, The big picture and How reliable are heat
+  pumps in cold weather, and what do... and more.
 breadcrumb_title: 'choosing a heat pump for a typical UK home in 2026: All Topics'
-date: '2026-12-25 01:31:02'
-last_modified_at: '2026-12-25 01:31:02'
+date: '2026-12-25 03:50:44'
+last_modified_at: '2026-12-25 03:50:44'
 media_optional: true
 layout: default
 is_topic_index: true
@@ -28,7 +28,7 @@ parent_nav_short_title: choosing a heat pump for a typical UK home in 2026
 parent_permalink: /choosing-a-heat-pump-for-a-typical-uk/
 seo_title: 'choosing a heat pump for a typical UK home in 2026: All'
 header:
-  og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28-overview-social-ca9c21801d.jpg
+  og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28-overview-social-2b88bf82cd.jpg
 social_image_alt: Preview card for "Choosing a Heat Pump for a Typical UK Home in
   2026", with the selected article image beside the title.
 ---
@@ -37,8 +37,16 @@ social_image_alt: Preview card for "Choosing a Heat Pump for a Typical UK Home i
 The following pages expand on the main [choosing a heat pump for a typical UK home in 2026]({{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}) page and cover its key branches in.
 
 - [Air vs ground source]({{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }})
+- [The big picture]({{ '/the-big-picture/' | relative_url }})
+- [How reliable are heat pumps in cold weather, and what do...]({{ '/how-reliable-are-heat-pumps-in-cold/' | relative_url }})
+- [What are the most common myths and questions about heat pumps? | UK]({{ '/what-are-the-most-common-myths/' | relative_url }})
+- [What are the key terms, units and standards homeowners should...]({{ '/what-are-the-key-terms-units/' | relative_url }})
 - [How heat pumps work]({{ '/how-heat-pumps-work/' | relative_url }})
 - [Costs and payback]({{ '/costs-and-payback/' | relative_url }})
 - [Suitability for older homes]({{ '/suitability-for-older-homes/' | relative_url }})
+- [Maintenance and lifespan]({{ '/maintenance-and-lifespan/' | relative_url }})
+- [Noise and planning]({{ '/noise-and-planning/' | relative_url }})
+- [Smart tariffs, time of use electricity and heat pump running costs]({{ '/smart-tariffs-time-of-use-electricity/' | relative_url }})
+- [Which official data, reports and consumer sources underpin this...]({{ '/which-official-data-reports-and-consumer/' | relative_url }})
 - [Installation process]({{ '/installation-process/' | relative_url }})
 - [Grants and support]({{ '/what-grants-and-financial-support/' | relative_url }})

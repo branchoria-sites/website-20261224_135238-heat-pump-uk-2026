@@ -12,9 +12,9 @@
     "primary_topic_ids": [],
     "primary_subject_ids": []
   },
-  "release_id": "release-cba6503d30188a3b4da9",
+  "release_id": "release-8064df203dfbbb95eb9c",
   "previous_release_id": "",
-  "generated_at": "2026-12-25T01:31:55Z",
+  "generated_at": "2026-12-25T03:53:03Z",
   "entity_entrypoints": [],
   "pages": [
     {
@@ -23,7 +23,7 @@
       "identity_source": "article_manifest",
       "canonical_url": "/choosing-a-heat-pump-for-a-typical-uk/",
       "title": "Choosing a Heat Pump for a Typical UK Home in 2026",
-      "summary": "For most typical gas-heated UK homes in 2026, a heat pump is now a credible replacement for a boiler—but only when the home is surveyed properly, insulated where needed, sized for its actual heat loss and installed by someone who understands low-temperature heating.",
+      "summary": "For most typical gas-heated UK homes in 2026, a heat pump is a credible replacement for a boiler — but only when the home is surveyed properly, insulated where needed, sized for its actual heat loss and installed by someone who understands low-temperature heating.",
       "hierarchy": {
         "level": 1,
         "parent_id": null
@@ -37,9 +37,9 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:17f72f3017e48d8cf413ec0735622f9e9c665bc7257890873038970a0afd8584",
+      "content_fingerprint": "sha256:2042ec91a4d52783ff767303ff3d0bf026b46438beffa3d50d15556a824abb0e",
       "reconciliation_fingerprint": "sha256:719b489b17bc617b2f53872e9e96ba409241aa2cfff65244e8136a16d70ebd18",
-      "updated_at": "2026-12-25T01:31:23Z"
+      "updated_at": "2026-12-25T03:51:12Z"
     },
     {
       "id": "page:air-source-vs-ground-source-heat-pumps-which-suits-a-typical-uk",
@@ -64,7 +64,107 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:93a17c88e2167921e0ca82520531af4f3a1adf1243d189d393918322cc7348df",
       "reconciliation_fingerprint": "sha256:1c73c2614c8f1d70e907bbbe9ea2b369bdddbfab4b521e73a6c036445009cd0a",
-      "updated_at": "2026-12-25T01:31:39Z"
+      "updated_at": "2026-12-25T03:51:35Z"
+    },
+    {
+      "id": "page:the-big-picture-how-choosing-a-heat-pump-for-a-typical-uk-home-i",
+      "logical_id": "page:the-big-picture-how-choosing-a-heat-pump-for-a-typical-uk-home-i",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "/the-big-picture/",
+      "title": "The big picture: how choosing a heat pump for a typical UK home in 2026 fits together",
+      "summary": "A section overview page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that answers 'The big picture: how choosing a heat pump for a typical UK home in 2026 fits together' as part of a guide to choosing a heat pump for a typical UK home in 2026.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "brief-20261224-heat-pump-2026:page:05dfc15d6dcb792c05510ccb"
+      },
+      "tags": [
+        "choosing-a-heat-pump-for-a-typical-uk-home-in-2026",
+        "the-big-picture-how-choosing-a-heat-pump-for-a-t"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:9809ccf577e976d67d6fe3339a8f48cfeb5834ab674234b79ff5496b8d858554",
+      "reconciliation_fingerprint": "sha256:dd3032a1e3bc0c0114425c833f3b8b3c7742fd1255b846eae15ea562106d4492",
+      "updated_at": "2026-12-25T03:52:58Z"
+    },
+    {
+      "id": "page:how-reliable-are-heat-pumps-in-cold-weather-and-what-do-independ",
+      "logical_id": "page:how-reliable-are-heat-pumps-in-cold-weather-and-what-do-independ",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "/how-reliable-are-heat-pumps-in-cold/",
+      "title": "How reliable are heat pumps in cold weather, and what do independent field trials show?",
+      "summary": "A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that answers 'How reliable are heat pumps in cold weather, and what do independent field trials show?' as part of a guide to choosing a heat pump for a typical UK home in 2026.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "brief-20261224-heat-pump-2026:page:05dfc15d6dcb792c05510ccb"
+      },
+      "tags": [
+        "choosing-a-heat-pump-for-a-typical-uk-home-in-2026",
+        "cold-weather-reliability"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:5f85d414413a5ed9f2c6bb3b74797529072089670a6138c3b739113180552148",
+      "reconciliation_fingerprint": "sha256:33338bd02582f4191b37359079dba2d4aa2ed280ca2d50c422e5826f211875ed",
+      "updated_at": "2026-12-25T03:52:14Z"
+    },
+    {
+      "id": "page:what-are-the-most-common-myths-and-questions-about-heat-pumps",
+      "logical_id": "page:what-are-the-most-common-myths-and-questions-about-heat-pumps",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "/what-are-the-most-common-myths/",
+      "title": "What are the most common myths and questions about heat pumps?",
+      "summary": "A faq page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that answers 'What are the most common myths and questions about heat pumps?' as part of a guide to choosing a heat pump for a typical UK home in 2026.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "brief-20261224-heat-pump-2026:page:05dfc15d6dcb792c05510ccb"
+      },
+      "tags": [
+        "choosing-a-heat-pump-for-a-typical-uk-home-in-2026",
+        "what-are-the-most-common-myths-and-questions-abo"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:a0f56b4b96e8f85ec41f8a0b9929a6bd26037b4af7cc1b4576d63c0fc82fcc7c",
+      "reconciliation_fingerprint": "sha256:d0084a488b924292c054a567b157e76006632493c892fb75827cd5f1e04c0d5a",
+      "updated_at": "2026-12-25T03:52:40Z"
+    },
+    {
+      "id": "page:what-are-the-key-terms-units-and-standards-homeowners-should-und",
+      "logical_id": "page:what-are-the-key-terms-units-and-standards-homeowners-should-und",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "/what-are-the-key-terms-units/",
+      "title": "What are the key terms, units and standards homeowners should understand?",
+      "summary": "A glossary page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that answers 'What are the key terms, units and standards homeowners should understand?' as part of a guide to choosing a heat pump for a typical UK home in 2026.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "brief-20261224-heat-pump-2026:page:05dfc15d6dcb792c05510ccb"
+      },
+      "tags": [
+        "choosing-a-heat-pump-for-a-typical-uk-home-in-2026",
+        "glossary"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:5a0df8da4add34f8adb7ca138d732f50e0e5feceb04de67942e527062b131f4a",
+      "reconciliation_fingerprint": "sha256:bf6bb00d47a381c25148b596a85a3ecfd64ecb23dd19df5a2244a9eaf8ff491f",
+      "updated_at": "2026-12-25T03:52:17Z"
     },
     {
       "id": "page:how-does-a-heat-pump-work",
@@ -89,7 +189,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:72d047b4ccf7bedad7fe1df2021b793d21d62557c641a127b46998193d222ecd",
       "reconciliation_fingerprint": "sha256:579de5a910ab26a6ed8e105cd5af30a3ebe3b920b0da9e156348788fab5b76be",
-      "updated_at": "2026-12-25T01:31:29Z"
+      "updated_at": "2026-12-25T03:51:23Z"
     },
     {
       "id": "page:how-much-does-it-cost-to-buy-install-and-run-a-heat-pump-in-the",
@@ -114,7 +214,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:1bbfb496e0bb9710760960e79f5f351905c6b61f6b9fa4a2466a1e99f40fb62b",
       "reconciliation_fingerprint": "sha256:4586ebb461180f0b5a0ec1515b88597a190e6fd1d0eda26d819cd647f96cad58",
-      "updated_at": "2026-12-25T01:31:45Z"
+      "updated_at": "2026-12-25T03:51:43Z"
     },
     {
       "id": "brief-20261224-heat-pump-2026:page:1b38cf4bec33d3b7f9ea1fd3",
@@ -122,7 +222,7 @@
       "identity_source": "generated_parent_logical_id",
       "canonical_url": "/choosing-a-heat-pump-for-a-typical-uk-home-in-2026/contents/",
       "title": "All Topics",
-      "summary": "Guide to sub-topic pages of choosing a heat pump for a typical UK home in 2026, covering Air vs ground source, How heat pumps work and Costs and payback and more.",
+      "summary": "Guide to sub-topic pages of choosing a heat pump for a typical UK home in 2026, covering Air vs ground source, The big picture and How reliable are heat pumps in cold weather, and what do... and more.",
       "hierarchy": {
         "level": 2,
         "parent_id": "brief-20261224-heat-pump-2026:page:05dfc15d6dcb792c05510ccb"
@@ -134,9 +234,9 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:dd260f3ce987de33ae2771eed35f67359a07361c1180328b77b76f05703bf922",
+      "content_fingerprint": "sha256:4c885003b3fe5234db8517b6d1388d05b367db3547e6cecb1312c5744a0e844b",
       "reconciliation_fingerprint": "sha256:ddcfadd0b108f04aaca83a6d9afda0ba99189e5a8cf16e56592a037bf73d16f0",
-      "updated_at": "2026-12-25T01:31:02Z"
+      "updated_at": "2026-12-25T03:50:44Z"
     },
     {
       "id": "page:is-a-heat-pump-suitable-for-an-older-or-poorly-insulated-uk-home",
@@ -161,7 +261,107 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:04831c2945d65e9806282b02fd2a919d3053782e2b0605f6d5c20f36ec1d0904",
       "reconciliation_fingerprint": "sha256:054fa579dd13c57bdf630a7f747f413a4b762e1995d0b1a9ee9c2fd6a4d50acc",
-      "updated_at": "2026-12-25T01:31:52Z"
+      "updated_at": "2026-12-25T03:51:55Z"
+    },
+    {
+      "id": "page:what-are-the-common-problems-maintenance-needs-and-lifespan-of-a",
+      "logical_id": "page:what-are-the-common-problems-maintenance-needs-and-lifespan-of-a",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "/maintenance-and-lifespan/",
+      "title": "Maintenance and lifespan",
+      "summary": "A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that answers 'What are the common problems, maintenance needs and lifespan of a heat pump?' as part of a guide to choosing a heat pump for a typical UK home in 2026.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "brief-20261224-heat-pump-2026:page:05dfc15d6dcb792c05510ccb"
+      },
+      "tags": [
+        "choosing-a-heat-pump-for-a-typical-uk-home-in-2026",
+        "maintenance-and-lifespan"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:3b0399ddafe2eccc3b7c9008c76a6e02b675a039e81e584a9d1d5481fd14b399",
+      "reconciliation_fingerprint": "sha256:a46e70c9dcb3c056a137942d10030401faab922508be701b7be93ac81c459d8b",
+      "updated_at": "2026-12-25T03:52:04Z"
+    },
+    {
+      "id": "page:heat-pump-noise-planning-permission-and-permitted-development-in",
+      "logical_id": "page:heat-pump-noise-planning-permission-and-permitted-development-in",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "/noise-and-planning/",
+      "title": "Noise and planning",
+      "summary": "A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that answers 'Heat pump noise, planning permission and permitted development in the UK' as part of a guide to choosing a heat pump for a typical UK home in 2026.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "brief-20261224-heat-pump-2026:page:05dfc15d6dcb792c05510ccb"
+      },
+      "tags": [
+        "choosing-a-heat-pump-for-a-typical-uk-home-in-2026",
+        "noise-and-planning"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:5cb3dccb23d046398685c65b87dcff1d3f6b4c863d02f252290e5083d4397f75",
+      "reconciliation_fingerprint": "sha256:c38634ef3f93e890f2d33291d0eb43b0c9a2c253fb396348e12d880191e10b32",
+      "updated_at": "2026-12-25T03:52:40Z"
+    },
+    {
+      "id": "page:smart-tariffs-time-of-use-electricity-and-heat-pump-running-cost",
+      "logical_id": "page:smart-tariffs-time-of-use-electricity-and-heat-pump-running-cost",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "/smart-tariffs-time-of-use-electricity/",
+      "title": "Smart tariffs, time of use electricity and heat pump running costs",
+      "summary": "A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that answers 'Smart tariffs, time-of-use electricity and heat pump running costs' as part of a guide to choosing a heat pump for a typical UK home in 2026.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "brief-20261224-heat-pump-2026:page:05dfc15d6dcb792c05510ccb"
+      },
+      "tags": [
+        "choosing-a-heat-pump-for-a-typical-uk-home-in-2026",
+        "smart-tariffs"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:c6e345e6b86ddfaed62ff3012e1b0660ad6f6e5f868b8d7fe19b03106b0a6c3e",
+      "reconciliation_fingerprint": "sha256:f1f9359e24fecc2f0a9f1335eb8efa4a428c5a88ab414b4cc5cdacc9ea0f67d7",
+      "updated_at": "2026-12-25T03:52:47Z"
+    },
+    {
+      "id": "page:which-official-data-reports-and-consumer-sources-underpin-this-g",
+      "logical_id": "page:which-official-data-reports-and-consumer-sources-underpin-this-g",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "/which-official-data-reports-and-consumer/",
+      "title": "Which official data, reports and consumer sources underpin this guide?",
+      "summary": "A sources page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that answers 'Which official data, reports and consumer sources underpin this guide?' as part of a guide to choosing a heat pump for a typical UK home in 2026.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "brief-20261224-heat-pump-2026:page:05dfc15d6dcb792c05510ccb"
+      },
+      "tags": [
+        "choosing-a-heat-pump-for-a-typical-uk-home-in-2026",
+        "sources"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:d9bd601ec384544fd81767f9f48fb8c47278df08f1fa79c4145e2de0fd799a32",
+      "reconciliation_fingerprint": "sha256:fb3ed4269118075aed572cef2598cc84f7fb659d70ab76c715f125ed9fe985ea",
+      "updated_at": "2026-12-25T03:52:24Z"
     },
     {
       "id": "page:what-does-installation-involve-how-long-does-it-take-and-what-di",
@@ -186,7 +386,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:833fa7fd7cf832a8dcc4816dba0c6d22f34841e43a74bee760a531a6ea88a1e3",
       "reconciliation_fingerprint": "sha256:a33f1205b5b2d7989c0dbea49b23b9423b2309b2357371064ae9c332cdbb7fd0",
-      "updated_at": "2026-12-25T01:31:53Z"
+      "updated_at": "2026-12-25T03:51:55Z"
     },
     {
       "id": "page:what-grants-and-financial-support-are-available-for-heat-pumps-i",
@@ -211,7 +411,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:05a79f8a8471291325ef353e2bc48681806a3065a020d5612a9fdc1b332c7963",
       "reconciliation_fingerprint": "sha256:01a669530354245c71a17b6c3ed4762c9ef0d8b0ced655f6f501196d9b310ef3",
-      "updated_at": "2026-12-25T01:31:37Z"
+      "updated_at": "2026-12-25T03:51:34Z"
     }
   ]
 }

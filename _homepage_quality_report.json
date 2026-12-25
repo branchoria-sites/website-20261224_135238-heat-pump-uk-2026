@@ -4,7 +4,7 @@
   "test_view_switcher_enabled": false,
   "home_shape_variant": "vertical",
   "home_shape_variant_auto": "catalog",
-  "home_shape_hierarchy_viz": "tree-diagram",
+  "home_shape_hierarchy_viz": "cluster-diagram",
   "home_shape_selection_strategy": "legacy-resolvers",
   "copy_policy": "polished",
   "hero_title": "Choosing a Heat Pump for a Typical UK Home in 2026",

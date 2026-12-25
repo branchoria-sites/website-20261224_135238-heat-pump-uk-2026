@@ -1,18 +1,130 @@
 {
-  "generated_at_utc": "2026-12-25T01:32:49.100110Z",
+  "generated_at_utc": "2026-12-25T03:54:37.276614Z",
   "mode": "warn_only",
   "summary": {
     "pages_with_stage2_metadata": 7,
-    "pages_with_zero_infographics": 1,
-    "pages_review_recommended": 1,
+    "pages_with_zero_infographics": 9,
+    "pages_review_recommended": 9,
     "warning_reason_counts": {
-      "missing_infographic_metadata": 1
+      "missing_infographic_metadata": 9
     }
   },
   "pages": [
     {
+      "basename": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7",
+      "title": "The big picture: how choosing a heat pump for a typical UK home in 2026 fits together",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1",
+      "title": "How reliable are heat pumps in cold weather, and what do independent field trials show?",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4",
+      "title": "What are the most common myths and questions about heat pumps?",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2",
+      "title": "What are the key terms, units and standards homeowners should understand?",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
       "basename": "choosing_a_heat_pump_for_a_typical_54fd28_index",
       "title": "choosing a heat pump for a typical UK home in 2026: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2",
+      "title": "What are the common problems, maintenance needs and lifespan of a heat pump?",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5",
+      "title": "Heat pump noise, planning permission and permitted development in the UK",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6",
+      "title": "Smart tariffs, time of use electricity and heat pump running costs",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3",
+      "title": "Which official data, reports and consumer sources underpin this guide?",
       "infographic_count": 0,
       "templates": [],
       "roles": [],

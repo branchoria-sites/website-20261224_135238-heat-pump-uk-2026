@@ -12,6 +12,11 @@
         "path": "/costs-and-payback/",
         "title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?",
         "property_id": "brief-20261224-heat-pump-2026"
+      },
+      {
+        "path": "/how-reliable-are-heat-pumps-in-cold/",
+        "title": "How reliable are heat pumps in cold weather, and what do independent field trials show?",
+        "property_id": "brief-20261224-heat-pump-2026"
       }
     ],
     "brief-20261224-heat-pump-2026::what": [
@@ -24,15 +29,30 @@
         "path": "/installation-process/",
         "title": "What does installation involve, how long does it take and what disruption should homeowners expect?",
         "property_id": "brief-20261224-heat-pump-2026"
+      },
+      {
+        "path": "/maintenance-and-lifespan/",
+        "title": "What are the common problems, maintenance needs and lifespan of a heat pump?",
+        "property_id": "brief-20261224-heat-pump-2026"
+      },
+      {
+        "path": "/what-are-the-key-terms-units/",
+        "title": "What are the key terms, units and standards homeowners should understand?",
+        "property_id": "brief-20261224-heat-pump-2026"
+      },
+      {
+        "path": "/what-are-the-most-common-myths/",
+        "title": "What are the most common myths and questions about heat pumps?",
+        "property_id": "brief-20261224-heat-pump-2026"
       }
     ]
   },
   "across_scope_groups": {},
   "summary": {
-    "total_records": 8,
-    "records_parsed": 8,
+    "total_records": 16,
+    "records_parsed": 16,
     "skipped_records": 0,
-    "present_titles": 7,
+    "present_titles": 15,
     "absent_titles": 0,
     "short_titles": 1,
     "absent_or_short_titles": 1,

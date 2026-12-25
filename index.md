@@ -5,7 +5,7 @@ page_heading_title: "Choosing a Heat Pump for a Typical UK Home in 2026"
 heading_title: "Choosing a Heat Pump for a Typical UK Home in 2026"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 01:32:01"
+last_modified_at: "2026-12-25 03:53:10"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -376,7 +376,7 @@ image: /assets/images/social-preview-social-073a045f96.jpg
 social_image_alt: Preview card for "Choosing a Heat Pump for a Typical UK Home in 2026", with the article title in UK Heat Pump Guide 2026 branding.
 social_card_layout: image
 ---
-<section class="home-structure-intro home-structure-intro--public-compact home-structure-intro--branch-explorer" data-home-public-intro>
+<section class="home-structure-intro home-structure-intro--public-compact home-structure-intro--branch-index" data-home-public-intro>
 <div class="home-structure-intro-copy">
 <p class="home-structure-intro-kicker">Topic guide</p>
 <h1 class="home-structure-intro-title">Choosing a Heat Pump for a Typical UK Home in 2026</h1>
@@ -400,22 +400,22 @@ social_card_layout: image
 </div>
 <div class="home-structure-stat">
 <dt>Pages</dt>
-<dd>7 pages</dd>
+<dd>15 pages</dd>
 </div>
 <div class="home-structure-stat">
 <dt>Guides</dt>
-<dd>6 guides</dd>
+<dd>14 guides</dd>
 </div>
 <div class="home-structure-stat">
-<dt>Sections</dt>
-<dd>6 sections</dd>
+<dt>Major sections</dt>
+<dd>14 sections</dd>
 </div>
 </dl>
 </section>
 
-<section class="home-adaptive-home home-adaptive-home--branch-explorer" data-home-archetype="branch-explorer" data-home-level-1-count="1" data-home-level-1-tier="solo" data-home-top-child-tier="balanced" data-home-max-breadth="6" data-home-max-depth="1">
+<section class="home-adaptive-home home-adaptive-home--branch-index" data-home-archetype="branch-index" data-home-level-1-count="1" data-home-level-1-tier="solo" data-home-top-child-tier="overflow" data-home-max-breadth="14" data-home-max-depth="1">
 <section id="home-full-index" class="home-mode-panel is-active home-adaptive-secondary" data-home-mode-panel="vertical" data-home-mode-label="Vertical">
-<section id="home-vertical-view" class="home-hierarchy-band home-vertical-shell" data-home-vertical-map aria-labelledby="home-vertical-heading" data-home-vertical-l1-count="6" data-home-vertical-top-count="1">
+<section id="home-vertical-view" class="home-hierarchy-band home-vertical-shell" data-home-vertical-map aria-labelledby="home-vertical-heading" data-home-vertical-l1-count="14" data-home-vertical-top-count="1">
 <div class="home-hierarchy-band-head">
 <h2 class="home-band-heading" id="home-vertical-heading">Topic Tree</h2>
 </div>
@@ -431,10 +431,10 @@ social_card_layout: image
 <span class="ct-node-content">
 <span class="ct-node-label">UK Heat Pump Guide 2026</span>
 <span class="ct-node-title-full">Choosing a Heat Pump for a Typical UK Home in 2026</span>
-<span class="ct-node-summary">For most typical gas-heated UK homes in 2026, a heat pump is now a credible replacement for a boiler—but only when the home is surveyed properly, insulated where needed, sized for its actual heat loss and installed by someone who understands low-temperature heating.</span>
+<span class="ct-node-summary">For most typical gas-heated UK homes in 2026, a heat pump is a credible replacement for a boiler — but only when the home is surveyed properly, insulated where needed, sized for its actual heat loss and installed by someone who understands low-temperature heating.</span>
 </span>
 </a>
-<span class="ct-node-badge" title="7 pages" aria-label="7 pages">7 pages</span>
+<span class="ct-node-badge" title="15 pages" aria-label="15 pages">15 pages</span>
 <div class="home-vertical-card-actions">
 <a class="topic-card-link home-vertical-read-more" href="{{ 'choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" title="UK Heat Pump Guide 2026" aria-label="Browse the topic hub for UK Heat Pump Guide 2026">Browse the topic hub for UK Heat Pump Guide 2026</a>
 </div>
@@ -521,6 +521,26 @@ social_card_layout: image
 </div>
 </div>
 </div>
+<div class="home-vertical-node is-collapsed" data-depth="2" data-level="2" data-node-id="node-choosing-a-heat-pump-for-a-typical-54fd28-cold-weather-reliability-b2e4d1" data-semantic-level="l1">
+<div class="home-vertical-node-row">
+<span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
+<div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-choosing-a-heat-pump-for-a-typical-54fd28-cold-weather-reliability-b2e4d1" data-node-kind="branch" data-semantic-level="l1">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'how-reliable-are-heat-pumps-in-cold/' | relative_url }}" title="How reliable are heat pumps in cold weather, and what do independent field trials show? | UK Heat Pump Guide 2026">
+<div class="ct-node-thumb">
+<img src="{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+</div>
+<span class="ct-node-content">
+<span class="ct-node-label">How reliable are heat pumps in cold weather...</span>
+<span class="ct-node-title-full">How reliable are heat pumps in cold weather, and what do independent field trials show?</span>
+<span class="ct-node-summary">A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...</span>
+</span>
+</a>
+<div class="home-vertical-card-actions">
+<a class="topic-card-link home-vertical-read-more" href="{{ 'how-reliable-are-heat-pumps-in-cold/' | relative_url }}" title="How reliable are heat pumps in cold weather, and what do independent field trials show? | UK Heat Pump Guide 2026" aria-label="Browse the topic hub for How reliable are heat pumps in cold weather, and what do independent field trials show">Browse the topic hub for How reliable are heat…</a>
+</div>
+</div>
+</div>
+</div>
 <div class="home-vertical-node is-collapsed" data-depth="2" data-level="2" data-node-id="node-choosing-a-heat-pump-for-a-typical-54fd28-what-does-installation-involve-how-cd7331" data-semantic-level="l1">
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
@@ -537,6 +557,66 @@ social_card_layout: image
 </a>
 <div class="home-vertical-card-actions">
 <a class="topic-card-link home-vertical-read-more" href="{{ 'installation-process/' | relative_url }}" title="What does installation involve, how long does it take and what disruption should homeowners expect? | UK Heat Pump Guide 2026" aria-label="Browse the topic hub for Installation process">Browse the topic hub for Installation process</a>
+</div>
+</div>
+</div>
+</div>
+<div class="home-vertical-node is-collapsed" data-depth="2" data-level="2" data-node-id="node-choosing-a-heat-pump-for-a-typical-54fd28-maintenance-lifespan-a1f3c2" data-semantic-level="l1">
+<div class="home-vertical-node-row">
+<span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
+<div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-choosing-a-heat-pump-for-a-typical-54fd28-maintenance-lifespan-a1f3c2" data-node-kind="branch" data-semantic-level="l1">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'maintenance-and-lifespan/' | relative_url }}" title="What are the common problems, maintenance needs and lifespan of a heat pump? | UK Heat Pump Guide 2026">
+<div class="ct-node-thumb">
+<img src="{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+</div>
+<span class="ct-node-content">
+<span class="ct-node-label">Maintenance and lifespan</span>
+<span class="ct-node-title-full">What are the common problems, maintenance needs and lifespan of a heat pump?</span>
+<span class="ct-node-summary">A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...</span>
+</span>
+</a>
+<div class="home-vertical-card-actions">
+<a class="topic-card-link home-vertical-read-more" href="{{ 'maintenance-and-lifespan/' | relative_url }}" title="What are the common problems, maintenance needs and lifespan of a heat pump? | UK Heat Pump Guide 2026" aria-label="Browse the topic hub for Maintenance and lifespan">Browse the topic hub for Maintenance…</a>
+</div>
+</div>
+</div>
+</div>
+<div class="home-vertical-node is-collapsed" data-depth="2" data-level="2" data-node-id="node-choosing-a-heat-pump-for-a-typical-54fd28-noise-planning-f6d8b5" data-semantic-level="l1">
+<div class="home-vertical-node-row">
+<span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
+<div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-choosing-a-heat-pump-for-a-typical-54fd28-noise-planning-f6d8b5" data-node-kind="branch" data-semantic-level="l1">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'noise-and-planning/' | relative_url }}" title="Heat pump noise, planning permission and permitted development in the UK | UK Heat Pump Guide 2026">
+<div class="ct-node-thumb">
+<img src="{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+</div>
+<span class="ct-node-content">
+<span class="ct-node-label">Noise and planning</span>
+<span class="ct-node-title-full">Heat pump noise, planning permission and permitted development in the UK</span>
+<span class="ct-node-summary">A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...</span>
+</span>
+</a>
+<div class="home-vertical-card-actions">
+<a class="topic-card-link home-vertical-read-more" href="{{ 'noise-and-planning/' | relative_url }}" title="Heat pump noise, planning permission and permitted development in the UK | UK Heat Pump Guide 2026" aria-label="Browse the topic hub for Noise and planning">Browse the topic hub for Noise and planning</a>
+</div>
+</div>
+</div>
+</div>
+<div class="home-vertical-node is-collapsed" data-depth="2" data-level="2" data-node-id="node-choosing-a-heat-pump-for-a-typical-54fd28-smart-tariffs-a7e9c6" data-semantic-level="l1">
+<div class="home-vertical-node-row">
+<span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
+<div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-choosing-a-heat-pump-for-a-typical-54fd28-smart-tariffs-a7e9c6" data-node-kind="branch" data-semantic-level="l1">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'smart-tariffs-time-of-use-electricity/' | relative_url }}" title="Smart tariffs, time of use electricity and heat pump running costs | UK Heat Pump Guide 2026">
+<div class="ct-node-thumb">
+<img src="{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+</div>
+<span class="ct-node-content">
+<span class="ct-node-label">Smart tariffs, time of use electricity and heat...</span>
+<span class="ct-node-title-full">Smart tariffs, time of use electricity and heat pump running costs</span>
+<span class="ct-node-summary">A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...</span>
+</span>
+</a>
+<div class="home-vertical-card-actions">
+<a class="topic-card-link home-vertical-read-more" href="{{ 'smart-tariffs-time-of-use-electricity/' | relative_url }}" title="Smart tariffs, time of use electricity and heat pump running costs | UK Heat Pump Guide 2026" aria-label="Browse the topic hub for Smart tariffs, time of use electricity and heat pump running costs">Browse the topic hub for Smart tariffs, time…</a>
 </div>
 </div>
 </div>
@@ -561,10 +641,90 @@ social_card_layout: image
 </div>
 </div>
 </div>
+<div class="home-vertical-node is-collapsed" data-depth="2" data-level="2" data-node-id="node-choosing-a-heat-pump-for-a-typical-54fd28-big-picture-b8fad7" data-semantic-level="l1">
+<div class="home-vertical-node-row">
+<span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
+<div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-choosing-a-heat-pump-for-a-typical-54fd28-big-picture-b8fad7" data-node-kind="branch" data-semantic-level="l1">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'the-big-picture/' | relative_url }}" title="The big picture: how choosing a heat pump for a typical UK home in 2026 fits together | UK Heat Pump Guide 2026">
+<div class="ct-node-thumb">
+<img src="{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+</div>
+<span class="ct-node-content">
+<span class="ct-node-label">The big picture</span>
+<span class="ct-node-title-full">The big picture: how choosing a heat pump for a typical UK home in 2026 fits together</span>
+<span class="ct-node-summary">A section overview page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump...</span>
+</span>
+</a>
+<div class="home-vertical-card-actions">
+<a class="topic-card-link home-vertical-read-more" href="{{ 'the-big-picture/' | relative_url }}" title="The big picture: how choosing a heat pump for a typical UK home in 2026 fits together | UK Heat Pump Guide 2026" aria-label="Browse the topic hub for The big picture">Browse the topic hub for The big picture</a>
 </div>
 </div>
 </div>
-<script type="application/json" data-home-vertical-data>{"mode": "tree-diagram", "nodes": [{"id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "kind": "root", "depth": 0, "level": 1, "basename": "choosing_a_heat_pump_for_a_typical_54fd28", "label": "UK Heat Pump Guide 2026", "display_label": "UK Heat Pump Guide 2026", "full_label": "UK Heat Pump Guide 2026", "catchy_title": "Choosing a Heat Pump for a Typical UK Home in 2026", "url": "{{ 'choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}", "parent_id": "", "count": 7, "semantic_level": "root", "child_total": 6, "level_label": "Overview", "summary": "For most typical gas-heated UK homes in 2026, a heat pump is now a credible replacement for a boiler—but only when the home is surveyed properly, insulated where needed, sized for its actual heat loss and installed by someone who", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for UK Heat Pump Guide 2026"}, {"id": "node-choosing-a-heat-pump-for-a-typical-54fd28-air-source-vs-ground-source-heat-p-e12618", "kind": "branch", "depth": 1, "level": 2, "basename": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618", "label": "Air vs ground source", "display_label": "Air vs ground source", "full_label": "Air source vs ground source heat pumps: which suits a typical UK home? | UK Heat Pump Guide 2026", "catchy_title": "Air source vs ground source heat pumps: which suits a typical UK home?", "url": "{{ 'air-source-vs-ground-source-heat-pumps/' | relative_url }}", "parent_id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 0, "summary": "A comparison page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Air vs ground source"}, {"id": "node-choosing-a-heat-pump-for-a-typical-54fd28-how-much-does-it-cost-to-buy-insta-93283a", "kind": "branch", "depth": 1, "level": 2, "basename": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a", "label": "Costs and payback", "display_label": "Costs and payback", "full_label": "How much does it cost to buy, install and run a heat pump in the UK in 2026? | UK Heat Pump Guide 2026", "catchy_title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?", "url": "{{ 'costs-and-payback/' | relative_url }}", "parent_id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 1, "summary": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Costs and payback"}, {"id": "node-choosing-a-heat-pump-for-a-typical-54fd28-what-grants-and-financial-support-18afb9", "kind": "branch", "depth": 1, "level": 2, "basename": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9", "label": "Grants and support", "display_label": "Grants and support", "full_label": "What grants and financial support are available for heat pumps in the UK in 2026? | UK Heat Pump Guide 2026", "catchy_title": "What grants and financial support are available for heat pumps in the UK in 2026?", "url": "{{ 'what-grants-and-financial-support/' | relative_url }}", "parent_id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 2, "summary": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Grants and support"}, {"id": "node-choosing-a-heat-pump-for-a-typical-54fd28-how-does-a-heat-pump-work-b25b54", "kind": "branch", "depth": 1, "level": 2, "basename": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54", "label": "How heat pumps work", "display_label": "How heat pumps work", "full_label": "How does a heat pump work? | UK Heat Pump Guide 2026", "catchy_title": "How does a heat pump work?", "url": "{{ 'how-heat-pumps-work/' | relative_url }}", "parent_id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 3, "summary": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for How heat pumps work"}, {"id": "node-choosing-a-heat-pump-for-a-typical-54fd28-what-does-installation-involve-how-cd7331", "kind": "branch", "depth": 1, "level": 2, "basename": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331", "label": "Installation process", "display_label": "Installation process", "full_label": "What does installation involve, how long does it take and what disruption should homeowners expect? | UK Heat Pump Guide 2026", "catchy_title": "What does installation involve, how long does it take and what disruption should homeowners expect?", "url": "{{ 'installation-process/' | relative_url }}", "parent_id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 4, "summary": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Installation process"}, {"id": "node-choosing-a-heat-pump-for-a-typical-54fd28-is-a-heat-pump-suitable-for-an-old-2da56b", "kind": "branch", "depth": 1, "level": 2, "basename": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b", "label": "Suitability for older homes", "display_label": "Suitability for older homes", "full_label": "Is a heat pump suitable for an older or poorly insulated UK home? | UK Heat Pump Guide 2026", "catchy_title": "Is a heat pump suitable for an older or poorly insulated UK home?", "url": "{{ 'suitability-for-older-homes/' | relative_url }}", "parent_id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 5, "summary": "A decision guide page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump...", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Suitability for older…", "cta_aria": "Browse the topic hub for Suitability for older homes"}]}</script>
+</div>
+<div class="home-vertical-node is-collapsed" data-depth="2" data-level="2" data-node-id="node-choosing-a-heat-pump-for-a-typical-54fd28-glossary-c3a5e2" data-semantic-level="l1">
+<div class="home-vertical-node-row">
+<span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
+<div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-choosing-a-heat-pump-for-a-typical-54fd28-glossary-c3a5e2" data-node-kind="branch" data-semantic-level="l1">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'what-are-the-key-terms-units/' | relative_url }}" title="What are the key terms, units and standards homeowners should understand? | UK Heat Pump Guide 2026">
+<div class="ct-node-thumb">
+<img src="{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+</div>
+<span class="ct-node-content">
+<span class="ct-node-label">What are the key terms, units and standards...</span>
+<span class="ct-node-title-full">What are the key terms, units and standards homeowners should understand?</span>
+<span class="ct-node-summary">A glossary page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...</span>
+</span>
+</a>
+<div class="home-vertical-card-actions">
+<a class="topic-card-link home-vertical-read-more" href="{{ 'what-are-the-key-terms-units/' | relative_url }}" title="What are the key terms, units and standards homeowners should understand? | UK Heat Pump Guide 2026" aria-label="Browse the topic hub for What are the key terms, units and standards homeowners should understand">Browse the topic hub for What are the key…</a>
+</div>
+</div>
+</div>
+</div>
+<div class="home-vertical-node is-collapsed" data-depth="2" data-level="2" data-node-id="node-choosing-a-heat-pump-for-a-typical-54fd28-faq-e5c7a4" data-semantic-level="l1">
+<div class="home-vertical-node-row">
+<span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
+<div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-choosing-a-heat-pump-for-a-typical-54fd28-faq-e5c7a4" data-node-kind="branch" data-semantic-level="l1">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'what-are-the-most-common-myths/' | relative_url }}" title="What are the most common myths and questions about heat pumps? | UK Heat Pump Guide 2026">
+<div class="ct-node-thumb">
+<img src="{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+</div>
+<span class="ct-node-content">
+<span class="ct-node-label">What are the most common myths and questions...</span>
+<span class="ct-node-title-full">What are the most common myths and questions about heat pumps?</span>
+<span class="ct-node-summary">A faq page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...</span>
+</span>
+</a>
+<div class="home-vertical-card-actions">
+<a class="topic-card-link home-vertical-read-more" href="{{ 'what-are-the-most-common-myths/' | relative_url }}" title="What are the most common myths and questions about heat pumps? | UK Heat Pump Guide 2026" aria-label="Browse the topic hub for What are the most common myths and questions about heat pumps">Browse the topic hub for What are the most…</a>
+</div>
+</div>
+</div>
+</div>
+<div class="home-vertical-node is-collapsed" data-depth="2" data-level="2" data-node-id="node-choosing-a-heat-pump-for-a-typical-54fd28-sources-d4b6f3" data-semantic-level="l1">
+<div class="home-vertical-node-row">
+<span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
+<div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-choosing-a-heat-pump-for-a-typical-54fd28-sources-d4b6f3" data-node-kind="branch" data-semantic-level="l1">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'which-official-data-reports-and-consumer/' | relative_url }}" title="Which official data, reports and consumer sources underpin this guide? | UK Heat Pump Guide 2026">
+<div class="ct-node-thumb">
+<img src="{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+</div>
+<span class="ct-node-content">
+<span class="ct-node-label">Which official data, reports and consumer sources...</span>
+<span class="ct-node-title-full">Which official data, reports and consumer sources underpin this guide?</span>
+<span class="ct-node-summary">A sources page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...</span>
+</span>
+</a>
+<div class="home-vertical-card-actions">
+<a class="topic-card-link home-vertical-read-more" href="{{ 'which-official-data-reports-and-consumer/' | relative_url }}" title="Which official data, reports and consumer sources underpin this guide? | UK Heat Pump Guide 2026" aria-label="Browse the topic hub for Which official data, reports and consumer sources underpin this guide">Browse the topic hub for Which official data…</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script type="application/json" data-home-vertical-data>{"mode": "cluster-diagram", "nodes": [{"id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "kind": "root", "depth": 0, "level": 1, "basename": "choosing_a_heat_pump_for_a_typical_54fd28", "label": "UK Heat Pump Guide 2026", "display_label": "UK Heat Pump Guide 2026", "full_label": "UK Heat Pump Guide 2026", "catchy_title": "Choosing a Heat Pump for a Typical UK Home in 2026", "url": "{{ 'choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}", "parent_id": "", "count": 15, "semantic_level": "root", "child_total": 14, "level_label": "Overview", "summary": "For most typical gas-heated UK homes in 2026, a heat pump is a credible replacement for a boiler — but only when the home is surveyed properly, insulated where needed, sized for its actual heat loss and installed by someone who understands", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for UK Heat Pump Guide 2026"}, {"id": "node-choosing-a-heat-pump-for-a-typical-54fd28-air-source-vs-ground-source-heat-p-e12618", "kind": "branch", "depth": 1, "level": 2, "basename": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618", "label": "Air vs ground source", "display_label": "Air vs ground source", "full_label": "Air source vs ground source heat pumps: which suits a typical UK home? | UK Heat Pump Guide 2026", "catchy_title": "Air source vs ground source heat pumps: which suits a typical UK home?", "url": "{{ 'air-source-vs-ground-source-heat-pumps/' | relative_url }}", "parent_id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 0, "summary": "A comparison page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Air vs ground source"}, {"id": "node-choosing-a-heat-pump-for-a-typical-54fd28-how-much-does-it-cost-to-buy-insta-93283a", "kind": "branch", "depth": 1, "level": 2, "basename": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a", "label": "Costs and payback", "display_label": "Costs and payback", "full_label": "How much does it cost to buy, install and run a heat pump in the UK in 2026? | UK Heat Pump Guide 2026", "catchy_title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?", "url": "{{ 'costs-and-payback/' | relative_url }}", "parent_id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 1, "summary": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Costs and payback"}, {"id": "node-choosing-a-heat-pump-for-a-typical-54fd28-what-grants-and-financial-support-18afb9", "kind": "branch", "depth": 1, "level": 2, "basename": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9", "label": "Grants and support", "display_label": "Grants and support", "full_label": "What grants and financial support are available for heat pumps in the UK in 2026? | UK Heat Pump Guide 2026", "catchy_title": "What grants and financial support are available for heat pumps in the UK in 2026?", "url": "{{ 'what-grants-and-financial-support/' | relative_url }}", "parent_id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 2, "summary": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Grants and support"}, {"id": "node-choosing-a-heat-pump-for-a-typical-54fd28-how-does-a-heat-pump-work-b25b54", "kind": "branch", "depth": 1, "level": 2, "basename": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54", "label": "How heat pumps work", "display_label": "How heat pumps work", "full_label": "How does a heat pump work? | UK Heat Pump Guide 2026", "catchy_title": "How does a heat pump work?", "url": "{{ 'how-heat-pumps-work/' | relative_url }}", "parent_id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 3, "summary": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for How heat pumps work"}, {"id": "node-choosing-a-heat-pump-for-a-typical-54fd28-cold-weather-reliability-b2e4d1", "kind": "branch", "depth": 1, "level": 2, "basename": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1", "label": "How reliable are heat pumps in cold weather...", "display_label": "How reliable are heat pumps in cold weather...", "full_label": "How reliable are heat pumps in cold weather, and what do independent field trials show? | UK Heat Pump Guide 2026", "catchy_title": "How reliable are heat pumps in cold weather, and what do independent field trials show?", "url": "{{ 'how-reliable-are-heat-pumps-in-cold/' | relative_url }}", "parent_id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 4, "summary": "A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for How reliable are heat…", "cta_aria": "Browse the topic hub for How reliable are heat pumps in cold weather, and what do independent field trials show"}, {"id": "node-choosing-a-heat-pump-for-a-typical-54fd28-what-does-installation-involve-how-cd7331", "kind": "branch", "depth": 1, "level": 2, "basename": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331", "label": "Installation process", "display_label": "Installation process", "full_label": "What does installation involve, how long does it take and what disruption should homeowners expect? | UK Heat Pump Guide 2026", "catchy_title": "What does installation involve, how long does it take and what disruption should homeowners expect?", "url": "{{ 'installation-process/' | relative_url }}", "parent_id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 5, "summary": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Installation process"}, {"id": "node-choosing-a-heat-pump-for-a-typical-54fd28-maintenance-lifespan-a1f3c2", "kind": "branch", "depth": 1, "level": 2, "basename": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2", "label": "Maintenance and lifespan", "display_label": "Maintenance and lifespan", "full_label": "What are the common problems, maintenance needs and lifespan of a heat pump? | UK Heat Pump Guide 2026", "catchy_title": "What are the common problems, maintenance needs and lifespan of a heat pump?", "url": "{{ 'maintenance-and-lifespan/' | relative_url }}", "parent_id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 6, "summary": "A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Maintenance…", "cta_aria": "Browse the topic hub for Maintenance and lifespan"}, {"id": "node-choosing-a-heat-pump-for-a-typical-54fd28-noise-planning-f6d8b5", "kind": "branch", "depth": 1, "level": 2, "basename": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5", "label": "Noise and planning", "display_label": "Noise and planning", "full_label": "Heat pump noise, planning permission and permitted development in the UK | UK Heat Pump Guide 2026", "catchy_title": "Heat pump noise, planning permission and permitted development in the UK", "url": "{{ 'noise-and-planning/' | relative_url }}", "parent_id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 7, "summary": "A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Noise and planning"}, {"id": "node-choosing-a-heat-pump-for-a-typical-54fd28-smart-tariffs-a7e9c6", "kind": "branch", "depth": 1, "level": 2, "basename": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6", "label": "Smart tariffs, time of use electricity and heat...", "display_label": "Smart tariffs, time of use electricity and heat...", "full_label": "Smart tariffs, time of use electricity and heat pump running costs | UK Heat Pump Guide 2026", "catchy_title": "Smart tariffs, time of use electricity and heat pump running costs", "url": "{{ 'smart-tariffs-time-of-use-electricity/' | relative_url }}", "parent_id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 8, "summary": "A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Smart tariffs, time…", "cta_aria": "Browse the topic hub for Smart tariffs, time of use electricity and heat pump running costs"}, {"id": "node-choosing-a-heat-pump-for-a-typical-54fd28-is-a-heat-pump-suitable-for-an-old-2da56b", "kind": "branch", "depth": 1, "level": 2, "basename": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b", "label": "Suitability for older homes", "display_label": "Suitability for older homes", "full_label": "Is a heat pump suitable for an older or poorly insulated UK home? | UK Heat Pump Guide 2026", "catchy_title": "Is a heat pump suitable for an older or poorly insulated UK home?", "url": "{{ 'suitability-for-older-homes/' | relative_url }}", "parent_id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 9, "summary": "A decision guide page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump...", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Suitability for older…", "cta_aria": "Browse the topic hub for Suitability for older homes"}, {"id": "node-choosing-a-heat-pump-for-a-typical-54fd28-big-picture-b8fad7", "kind": "branch", "depth": 1, "level": 2, "basename": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7", "label": "The big picture", "display_label": "The big picture", "full_label": "The big picture: how choosing a heat pump for a typical UK home in 2026 fits together | UK Heat Pump Guide 2026", "catchy_title": "The big picture: how choosing a heat pump for a typical UK home in 2026 fits together", "url": "{{ 'the-big-picture/' | relative_url }}", "parent_id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 10, "summary": "A section overview page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump...", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for The big picture"}, {"id": "node-choosing-a-heat-pump-for-a-typical-54fd28-glossary-c3a5e2", "kind": "branch", "depth": 1, "level": 2, "basename": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2", "label": "What are the key terms, units and standards...", "display_label": "What are the key terms, units and standards...", "full_label": "What are the key terms, units and standards homeowners should understand? | UK Heat Pump Guide 2026", "catchy_title": "What are the key terms, units and standards homeowners should understand?", "url": "{{ 'what-are-the-key-terms-units/' | relative_url }}", "parent_id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 11, "summary": "A glossary page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for What are the key…", "cta_aria": "Browse the topic hub for What are the key terms, units and standards homeowners should understand"}, {"id": "node-choosing-a-heat-pump-for-a-typical-54fd28-faq-e5c7a4", "kind": "branch", "depth": 1, "level": 2, "basename": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4", "label": "What are the most common myths and questions...", "display_label": "What are the most common myths and questions...", "full_label": "What are the most common myths and questions about heat pumps? | UK Heat Pump Guide 2026", "catchy_title": "What are the most common myths and questions about heat pumps?", "url": "{{ 'what-are-the-most-common-myths/' | relative_url }}", "parent_id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 12, "summary": "A faq page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for What are the most…", "cta_aria": "Browse the topic hub for What are the most common myths and questions about heat pumps"}, {"id": "node-choosing-a-heat-pump-for-a-typical-54fd28-sources-d4b6f3", "kind": "branch", "depth": 1, "level": 2, "basename": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3", "label": "Which official data, reports and consumer sources...", "display_label": "Which official data, reports and consumer sources...", "full_label": "Which official data, reports and consumer sources underpin this guide? | UK Heat Pump Guide 2026", "catchy_title": "Which official data, reports and consumer sources underpin this guide?", "url": "{{ 'which-official-data-reports-and-consumer/' | relative_url }}", "parent_id": "node-choosing-a-heat-pump-for-a-typical-54fd28", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 13, "summary": "A sources page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...", "image": "{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Which official data…", "cta_aria": "Browse the topic hub for Which official data, reports and consumer sources underpin this guide"}]}</script>
 </section>
 </section>
 <div class="home-adaptive-utility home-adaptive-utility--full">
@@ -576,7 +736,7 @@ social_card_layout: image
 </div>
 <span class="home-mode-disclosure-meta">
 <span class="home-mode-disclosure-current-label">Scope</span>
-<span class="home-mode-disclosure-current">7 pages</span>
+<span class="home-mode-disclosure-current">15 pages</span>
 </span>
 </div>
 <div class="home-detailed-catalog-body">

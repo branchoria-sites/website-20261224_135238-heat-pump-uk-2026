@@ -1,18 +1,126 @@
 {
-  "pages": [],
-  "role_counts": {},
+  "pages": [
+    {
+      "archetype": "consumer_research",
+      "item_count": 0,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Choosing a Heat Pump for a Typical UK Home in 2026"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 0,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Air source vs ground source heat pumps: which suits a typical UK home?"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 6,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "The big picture: how choosing a heat pump for a typical UK home in 2026 fits together"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 6,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "How reliable are heat pumps in cold weather, and what do independent field trials show?"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 0,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "What are the most common myths and questions about heat pumps?"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 6,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "What are the key terms, units and standards homeowners should understand?"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 6,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "How does a heat pump work?"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 0,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 2,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Is a heat pump suitable for an older or poorly insulated UK home?"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 6,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "What are the common problems, maintenance needs and lifespan of a heat pump?"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 4,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Heat pump noise, planning permission and permitted development in the UK"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 6,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Smart tariffs, time of use electricity and heat pump running costs"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 0,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Which official data, reports and consumer sources underpin this guide?"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 4,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "What does installation involve, how long does it take and what disruption should homeowners expect?"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 4,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "What grants and financial support are available for heat pumps in the UK in 2026?"
+    }
+  ],
+  "role_counts": {
+    "overview": 15
+  },
   "schema_version": 1,
   "site": {
-    "archetype": "generic",
-    "brief_chars": 0,
-    "confidence": "low",
+    "archetype": "consumer_research",
+    "brief_chars": 4273,
+    "confidence": "medium",
     "scores": {
-      "consumer_research": 0.0,
-      "decision": 2.0,
-      "educational": 0.0,
+      "consumer_research": 8.200000000000001,
+      "decision": 4.6,
+      "educational": 5.4,
       "historical": 2.0999999999999996
     },
-    "source": "default",
+    "source": "brief",
     "workflow_config_found": true
   }
 }

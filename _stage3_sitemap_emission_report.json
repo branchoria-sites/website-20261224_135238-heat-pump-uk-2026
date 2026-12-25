@@ -3,7 +3,7 @@
   "site_url": "",
   "baseurl": "",
   "plugin_present": false,
-  "public_page_count": 8,
+  "public_page_count": 16,
   "sitemap_excluded_page_count": 0,
   "findings": [
     "missing_site_url",
