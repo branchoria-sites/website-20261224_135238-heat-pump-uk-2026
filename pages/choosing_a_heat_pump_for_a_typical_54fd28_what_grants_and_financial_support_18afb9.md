@@ -540,8 +540,8 @@ next_link:
   permalink: /how-heat-pumps-work/
   short_title: How heat pumps work
   heading_title: How does a heat pump work?
-date: '2026-12-25 05:25:41'
-last_modified_at: '2026-12-25 05:25:41'
+date: '2026-12-25 12:25:55'
+last_modified_at: '2026-12-25 12:25:55'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9-overview-social-edcec44dfd.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9-overview.webp
@@ -561,6 +561,7 @@ role_data:
   - Technology. Air source and ground source systems fall under the standard £7,500 route; biomass gets £5,000; air-to-air has a separate £2,500 rate subject to MCS certification.
   - Household circumstances. Lower-income and EPC E or D households may qualify for fully funded routes that do not exist for the general population.
   summary: 'For most homeowners in England and Wales, the main support in 2026 is the Boiler Upgrade Scheme: £7,500 off an air source or ground source heat pump, rising to £9,000 for eligible households replacing oil or LPG heating until 31 March 2027, and £2,500 for qualifying air-to-air systems. Scotland has the Home Energy Scotland Grant and Loan Scheme, while lower-income households may qualify for fully funded…'
+  intro: 'For most homeowners in England and Wales, the main support in 2026 is the Boiler Upgrade Scheme: £7,500 off an air source or ground source heat pump, rising to £9,000 for eligible households replacing oil or LPG heating until 31 March 2027, and £2,500 for qualifying air-to-air systems. Scotland has the Home Energy Scotland Grant and Loan Scheme, while lower-income households may qualify for fully funded…'
   heading: What grants and financial support are available for heat pumps in the UK in 2026?
 source_count: 20
 decision_summary:
@@ -575,7 +576,7 @@ decision_summary:
   - 'Warm Homes: Local Grant can provide fully funded installations for eligible low-income households.'
   - Ofgem’s monthly update shows the scheme is demand-led, so confirm funding before committing.
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 Related pages in this guide: [Cold-weather reliability]({{ 'how-reliable-are-heat-pumps-in-cold/' | relative_url }}), [How heat pumps work]({{ 'how-heat-pumps-work/' | relative_url }}) and [Glossary]({{ 'what-are-the-key-terms-units/' | relative_url }}).
 
@@ -780,23 +781,23 @@ The grants available in 2026 are substantial enough to change the economics of s
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> **Apply for the Boiler Upgrade Scheme — GOV.UK.** [https://www.gov.uk/apply-boiler-upgrade-scheme](https://www.gov.uk/apply-boiler-upgrade-scheme). Accessed 24 December 2026.
-2.<a id="endnote-2"></a> **Boiler Upgrade Scheme: what you can get — GOV.UK.** [https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get](https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get). Accessed 24 December 2026.
-3.<a id="endnote-3"></a> **Boiler Upgrade Scheme: property owners — Ofgem.** [https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners](https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners). Accessed 24 December 2026.
-4.<a id="endnote-4"></a> **Apply for the Warm Homes: Local Grant — GOV.UK.** [https://www.gov.uk/apply-warm-homes-local-grant](https://www.gov.uk/apply-warm-homes-local-grant). Accessed 24 December 2026.
-5.<a id="endnote-5"></a> **Home Energy Scotland Grant and Loan — Home Energy Scotland.** [https://www.homeenergyscotland.org/home-energy-scotland-grant-loan](https://www.homeenergyscotland.org/home-energy-scotland-grant-loan). Accessed 24 December 2026.
-6.<a id="endnote-6"></a> **Home Energy Scotland Grant and Loan — mygov.scot.** [https://www.mygov.scot/funding-energy-saving-improvements/home-energy-scotland-grant-loan](https://www.mygov.scot/funding-energy-saving-improvements/home-energy-scotland-grant-loan). Accessed 24 December 2026.
-7.<a id="endnote-7"></a> **Get free home energy efficiency improvements with Nest — GOV.WALES.** [https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest](https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest). Accessed 24 December 2026.
-8.<a id="endnote-8"></a> **Boiler Upgrade Scheme guidance for property owners V5.2 — Ofgem.** [https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf](https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf). Accessed 24 December 2026.
-9.<a id="endnote-9"></a> **Find an MCS certified installer — MCS.** [https://mcscertified.com/find-an-installer/](https://mcscertified.com/find-an-installer/). Accessed 24 December 2026.
-10.<a id="endnote-10"></a> **Boiler Upgrade Scheme monthly scheme update — Ofgem.** [https://www.ofgem.gov.uk/data/bus-monthly-scheme-update](https://www.ofgem.gov.uk/data/bus-monthly-scheme-update). Accessed 24 December 2026.
-11.<a id="endnote-11"></a> **Nest eligibility — GOV.WALES.** [https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest/eligibility](https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest/eligibility). Accessed 24 December 2026.
-12.<a id="endnote-12"></a> **Warm Homes Plan (HTML) — GOV.UK.** [https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html](https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html). Accessed 24 December 2026.
-13.<a id="endnote-13"></a> **Boiler Upgrade Scheme statistics: November 2026 — GOV.UK.** [https://www.gov.uk/government/statistics/boiler-upgrade-scheme-statistics-november-2026](https://www.gov.uk/government/statistics/boiler-upgrade-scheme-statistics-november-2026). Accessed 24 December 2026.
-14.<a id="endnote-14"></a> **Boiler Upgrade Scheme statistics: collection — GOV.UK.** [https://www.gov.uk/government/collections/boiler-upgrade-scheme-statistics](https://www.gov.uk/government/collections/boiler-upgrade-scheme-statistics). Accessed 24 December 2026.
-15.<a id="endnote-15"></a> **Domestic heat pumps: A rapid assessment of an emerging UK market — Oxford University Research Archive.** [https://ora.ox.ac.uk/objects/uuid:aea767ac-3ce5-43f9-ae01-88e104ef71d2/files/s9019s412q](https://ora.ox.ac.uk/objects/uuid:aea767ac-3ce5-43f9-ae01-88e104ef71d2/files/s9019s412q). Accessed 24 December 2026.
-16.<a id="endnote-16"></a> **Heat pumps – five Government actions to accelerate deployment — Oxford University Research Archive.** [https://ora.ox.ac.uk/objects/uuid:c01aa24f-d151-4cb8-a05f-78604fc1dfc3/files/sr207tq991](https://ora.ox.ac.uk/objects/uuid:c01aa24f-d151-4cb8-a05f-78604fc1dfc3/files/sr207tq991). Accessed 24 December 2026.
-17.<a id="endnote-17"></a> **Exploring Barriers to Residential Heat Pump Adoption: A UK Case Study of User Behaviour — Energies.** [https://www.mdpi.com/1996-1073/19/10/2312](https://www.mdpi.com/1996-1073/19/10/2312). Accessed 24 December 2026.
-18.<a id="endnote-18"></a> **Reframing heat pump transitions: a care perspective — Buildings and Cities.** [https://journal-buildingscities.org/articles/10.5334/bc.816](https://journal-buildingscities.org/articles/10.5334/bc.816). Accessed 24 December 2026.
-19.<a id="endnote-19"></a> **Factcheck: What it really costs to heat a home in the UK with a heat pump — Carbon Brief.** [https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump](https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump). Accessed 24 December 2026.
-20.<a id="endnote-20"></a> **Energy price cap unit rates and standing charges — Ofgem.** [https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges). Accessed 24 December 2026.
+1. <a id="endnote-1"></a> **Apply for the Boiler Upgrade Scheme — GOV.UK.** [https://www.gov.uk/apply-boiler-upgrade-scheme](https://www.gov.uk/apply-boiler-upgrade-scheme). Accessed 24 December 2026.
+2. <a id="endnote-2"></a> **Boiler Upgrade Scheme: what you can get — GOV.UK.** [https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get](https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get). Accessed 24 December 2026.
+3. <a id="endnote-3"></a> **Boiler Upgrade Scheme: property owners — Ofgem.** [https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners](https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners). Accessed 24 December 2026.
+4. <a id="endnote-4"></a> **Apply for the Warm Homes: Local Grant — GOV.UK.** [https://www.gov.uk/apply-warm-homes-local-grant](https://www.gov.uk/apply-warm-homes-local-grant). Accessed 24 December 2026.
+5. <a id="endnote-5"></a> **Home Energy Scotland Grant and Loan — Home Energy Scotland.** [https://www.homeenergyscotland.org/home-energy-scotland-grant-loan](https://www.homeenergyscotland.org/home-energy-scotland-grant-loan). Accessed 24 December 2026.
+6. <a id="endnote-6"></a> **Home Energy Scotland Grant and Loan — mygov.scot.** [https://www.mygov.scot/funding-energy-saving-improvements/home-energy-scotland-grant-loan](https://www.mygov.scot/funding-energy-saving-improvements/home-energy-scotland-grant-loan). Accessed 24 December 2026.
+7. <a id="endnote-7"></a> **Get free home energy efficiency improvements with Nest — GOV.WALES.** [https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest](https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest). Accessed 24 December 2026.
+8. <a id="endnote-8"></a> **Boiler Upgrade Scheme guidance for property owners V5.2 — Ofgem.** [https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf](https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf). Accessed 24 December 2026.
+9. <a id="endnote-9"></a> **Find an MCS certified installer — MCS.** [https://mcscertified.com/find-an-installer/](https://mcscertified.com/find-an-installer/). Accessed 24 December 2026.
+10. <a id="endnote-10"></a> **Boiler Upgrade Scheme monthly scheme update — Ofgem.** [https://www.ofgem.gov.uk/data/bus-monthly-scheme-update](https://www.ofgem.gov.uk/data/bus-monthly-scheme-update). Accessed 24 December 2026.
+11. <a id="endnote-11"></a> **Nest eligibility — GOV.WALES.** [https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest/eligibility](https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest/eligibility). Accessed 24 December 2026.
+12. <a id="endnote-12"></a> **Warm Homes Plan (HTML) — GOV.UK.** [https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html](https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html). Accessed 24 December 2026.
+13. <a id="endnote-13"></a> **Boiler Upgrade Scheme statistics: November 2026 — GOV.UK.** [https://www.gov.uk/government/statistics/boiler-upgrade-scheme-statistics-november-2026](https://www.gov.uk/government/statistics/boiler-upgrade-scheme-statistics-november-2026). Accessed 24 December 2026.
+14. <a id="endnote-14"></a> **Boiler Upgrade Scheme statistics: collection — GOV.UK.** [https://www.gov.uk/government/collections/boiler-upgrade-scheme-statistics](https://www.gov.uk/government/collections/boiler-upgrade-scheme-statistics). Accessed 24 December 2026.
+15. <a id="endnote-15"></a> **Domestic heat pumps: A rapid assessment of an emerging UK market — Oxford University Research Archive.** [https://ora.ox.ac.uk/objects/uuid:aea767ac-3ce5-43f9-ae01-88e104ef71d2/files/s9019s412q](https://ora.ox.ac.uk/objects/uuid:aea767ac-3ce5-43f9-ae01-88e104ef71d2/files/s9019s412q). Accessed 24 December 2026.
+16. <a id="endnote-16"></a> **Heat pumps – five Government actions to accelerate deployment — Oxford University Research Archive.** [https://ora.ox.ac.uk/objects/uuid:c01aa24f-d151-4cb8-a05f-78604fc1dfc3/files/sr207tq991](https://ora.ox.ac.uk/objects/uuid:c01aa24f-d151-4cb8-a05f-78604fc1dfc3/files/sr207tq991). Accessed 24 December 2026.
+17. <a id="endnote-17"></a> **Exploring Barriers to Residential Heat Pump Adoption: A UK Case Study of User Behaviour — Energies.** [https://www.mdpi.com/1996-1073/19/10/2312](https://www.mdpi.com/1996-1073/19/10/2312). Accessed 24 December 2026.
+18. <a id="endnote-18"></a> **Reframing heat pump transitions: a care perspective — Buildings and Cities.** [https://journal-buildingscities.org/articles/10.5334/bc.816](https://journal-buildingscities.org/articles/10.5334/bc.816). Accessed 24 December 2026.
+19. <a id="endnote-19"></a> **Factcheck: What it really costs to heat a home in the UK with a heat pump — Carbon Brief.** [https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump](https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump). Accessed 24 December 2026.
+20. <a id="endnote-20"></a> **Energy price cap unit rates and standing charges — Ofgem.** [https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges). Accessed 24 December 2026.

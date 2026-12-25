@@ -537,8 +537,8 @@ next_link:
   permalink: /how-reliable-are-heat-pumps-in-cold/
   short_title: How reliable are heat pumps in cold weather, and what do...
   heading_title: How reliable are heat pumps in cold weather, and what do independent field trials show?
-date: '2026-12-25 05:25:35'
-last_modified_at: '2026-12-25 05:25:35'
+date: '2026-12-25 12:26:11'
+last_modified_at: '2026-12-25 12:26:11'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54-overview-social-48c0eb710d.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54-overview.webp
@@ -560,6 +560,7 @@ role_data:
   - Hot water and controls. Consumer guides describe heat pumps supplying heating and hot water; the cylinder and controls are part of the system design, not accessories.
   - Installation quality. The Electrification of Heat project found that performance varied with system design and commissioning, not just the unit. The cycle is simple; the system design and commissioning are not.
   summary: 'A heat pump heats a UK home by moving heat from outside into the building, rather than generating it by burning gas. It uses electricity to run a compressor and a sealed refrigerant cycle: the refrigerant absorbs low-temperature heat from outdoor air or the ground, is compressed to a higher temperature, and releases that heat to radiators, underfloor heating or a hot-water cylinder. The key number is the coefficient…'
+  intro: 'A heat pump heats a UK home by moving heat from outside into the building, rather than generating it by burning gas. It uses electricity to run a compressor and a sealed refrigerant cycle: the refrigerant absorbs low-temperature heat from outdoor air or the ground, is compressed to a higher temperature, and releases that heat to radiators, underfloor heating or a hot-water cylinder. The key number is the coefficient…'
   heading: How does a heat pump work?
 source_count: 15
 decision_summary:
@@ -574,7 +575,7 @@ decision_summary:
   - Lower flow temperatures mean a smaller temperature lift and better efficiency.
   - Air-to-water is the usual boiler replacement; air-to-air heats rooms directly and can also cool.
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 Related pages in this guide: [Costs and payback]({{ 'costs-and-payback/' | relative_url }}), [Grants and support]({{ 'what-grants-and-financial-support/' | relative_url }}) and [Glossary]({{ 'what-are-the-key-terms-units/' | relative_url }}).
 
@@ -665,6 +666,7 @@ Measured field-trial evidence on UK homes is a separate question. The Electrific
 
 
 
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/JojCZhqd9So" title="I Tried Getting a Heat Pump - Here’s What Happened…" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=JojCZhqd9So" target="_blank" rel="noopener noreferrer">I Tried Getting a Heat Pump - Here’s What Happened…</a></p><p class="youtube-embed-meta">Channel: Gary Does Solar ☀️</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=JojCZhqd9So" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=JojCZhqd9So">Open on YouTube</a></p></div></div></div>
 
 ## What varies by household and why {#what-varies-by-household-and-why}
 
@@ -750,18 +752,18 @@ The main caveats are straightforward. A typical COP of around four is not a prom
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> **How a heat pump works — International Energy Agency.** [https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works](https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works). Accessed 24 December 2026.
-2.<a id="endnote-2"></a> **Heat pumps: how they work, costs and savings — Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/](https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/). Accessed 24 December 2026.
-3.<a id="endnote-3"></a> **Heat pump and refrigeration cycle — Wikipedia.** [https://en.wikipedia.org/wiki/Heat\_pump\_and\_refrigeration\_cycle](https://en.wikipedia.org/wiki/Heat_pump_and_refrigeration_cycle). Accessed 24 December 2026.
-4.<a id="endnote-4"></a> **What Is A Heat Pump And How Does It Work? — Carrier.** [https://www.carrier.com/us/en/residential/hvac-resources/heat-pumps/what-is-a-heat-pump-how-does-it-work/](https://www.carrier.com/us/en/residential/hvac-resources/heat-pumps/what-is-a-heat-pump-how-does-it-work/). Accessed 24 December 2026.
-5.<a id="endnote-5"></a> **An in-depth guide to how a heat pump works — Daikin UK.** [https://www.daikin.co.uk/en\_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html](https://www.daikin.co.uk/en_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html). Accessed 24 December 2026.
-6.<a id="endnote-6"></a> **Using air-to-air heat pumps for air conditioning — Which?.** [https://www.which.co.uk/news/article/how-a-heat-pump-can-cool-your-home-a7Ww66u1hLZW](https://www.which.co.uk/news/article/how-a-heat-pump-can-cool-your-home-a7Ww66u1hLZW). Accessed 24 December 2026.
-7.<a id="endnote-7"></a> **What are air source heat pumps and how do they work? — British Gas.** [https://www.britishgas.co.uk/heating/guides/air-source-heat-pumps-explained.html](https://www.britishgas.co.uk/heating/guides/air-source-heat-pumps-explained.html). Accessed 24 December 2026.
-8.<a id="endnote-8"></a> **Electrification of Heat: summary reports and datasets — Energy Systems Catapult.** [https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/](https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/). Accessed 24 December 2026.
-9.<a id="endnote-9"></a> **Ground Source Heat Pumps in Buildings Revisited and Prospects — Energies.** [https://www.mdpi.com/1996-1073/17/13/3329](https://www.mdpi.com/1996-1073/17/13/3329). Accessed 24 December 2026.
-10.<a id="endnote-10"></a> **Energy Efficiency Technologies – Air Source Heat Pump vs. Ground Source Heat Pump — Canadian Center of Science and Education.** [https://www.ccsenet.org/journal/index.php/jsd/article/view/2986](https://www.ccsenet.org/journal/index.php/jsd/article/view/2986). Accessed 24 December 2026.
-11.<a id="endnote-11"></a> **What is a heat pump and how does it work? — OpenAlex.** [https://openalex.org/works/W4239911097](https://openalex.org/works/W4239911097). Accessed 24 December 2026.
-12.<a id="endnote-12"></a> **Does a heat pump work in a house with poor insulation? — International Energy Agency.** [https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation](https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation). Accessed 24 December 2026.
-13.<a id="endnote-13"></a> **Boiler Upgrade Scheme: what you can get — GOV.UK.** [https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get](https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get). Accessed 24 December 2026.
-14.<a id="endnote-14"></a> **Energy price cap unit rates and standing charges — Ofgem.** [https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges). Accessed 24 December 2026.
-15.<a id="endnote-15"></a> **Find an MCS certified installer — MCS.** [https://mcscertified.com/find-an-installer/](https://mcscertified.com/find-an-installer/). Accessed 24 December 2026.
+1. <a id="endnote-1"></a> **How a heat pump works — International Energy Agency.** [https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works](https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works). Accessed 24 December 2026.
+2. <a id="endnote-2"></a> **Heat pumps: how they work, costs and savings — Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/](https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/). Accessed 24 December 2026.
+3. <a id="endnote-3"></a> **Heat pump and refrigeration cycle — Wikipedia.** [https://en.wikipedia.org/wiki/Heat\_pump\_and\_refrigeration\_cycle](https://en.wikipedia.org/wiki/Heat_pump_and_refrigeration_cycle). Accessed 24 December 2026.
+4. <a id="endnote-4"></a> **What Is A Heat Pump And How Does It Work? — Carrier.** [https://www.carrier.com/us/en/residential/hvac-resources/heat-pumps/what-is-a-heat-pump-how-does-it-work/](https://www.carrier.com/us/en/residential/hvac-resources/heat-pumps/what-is-a-heat-pump-how-does-it-work/). Accessed 24 December 2026.
+5. <a id="endnote-5"></a> **An in-depth guide to how a heat pump works — Daikin UK.** [https://www.daikin.co.uk/en\_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html](https://www.daikin.co.uk/en_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html). Accessed 24 December 2026.
+6. <a id="endnote-6"></a> **Using air-to-air heat pumps for air conditioning — Which?.** [https://www.which.co.uk/news/article/how-a-heat-pump-can-cool-your-home-a7Ww66u1hLZW](https://www.which.co.uk/news/article/how-a-heat-pump-can-cool-your-home-a7Ww66u1hLZW). Accessed 24 December 2026.
+7. <a id="endnote-7"></a> **What are air source heat pumps and how do they work? — British Gas.** [https://www.britishgas.co.uk/heating/guides/air-source-heat-pumps-explained.html](https://www.britishgas.co.uk/heating/guides/air-source-heat-pumps-explained.html). Accessed 24 December 2026.
+8. <a id="endnote-8"></a> **Electrification of Heat: summary reports and datasets — Energy Systems Catapult.** [https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/](https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/). Accessed 24 December 2026.
+9. <a id="endnote-9"></a> **Ground Source Heat Pumps in Buildings Revisited and Prospects — Energies.** [https://www.mdpi.com/1996-1073/17/13/3329](https://www.mdpi.com/1996-1073/17/13/3329). Accessed 24 December 2026.
+10. <a id="endnote-10"></a> **Energy Efficiency Technologies – Air Source Heat Pump vs. Ground Source Heat Pump — Canadian Center of Science and Education.** [https://www.ccsenet.org/journal/index.php/jsd/article/view/2986](https://www.ccsenet.org/journal/index.php/jsd/article/view/2986). Accessed 24 December 2026.
+11. <a id="endnote-11"></a> **What is a heat pump and how does it work? — OpenAlex.** [https://openalex.org/works/W4239911097](https://openalex.org/works/W4239911097). Accessed 24 December 2026.
+12. <a id="endnote-12"></a> **Does a heat pump work in a house with poor insulation? — International Energy Agency.** [https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation](https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation). Accessed 24 December 2026.
+13. <a id="endnote-13"></a> **Boiler Upgrade Scheme: what you can get — GOV.UK.** [https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get](https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get). Accessed 24 December 2026.
+14. <a id="endnote-14"></a> **Energy price cap unit rates and standing charges — Ofgem.** [https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges). Accessed 24 December 2026.
+15. <a id="endnote-15"></a> **Find an MCS certified installer — MCS.** [https://mcscertified.com/find-an-installer/](https://mcscertified.com/find-an-installer/). Accessed 24 December 2026.

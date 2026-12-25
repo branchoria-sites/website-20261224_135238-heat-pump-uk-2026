@@ -536,8 +536,8 @@ next_link:
   permalink: /suitability-for-older-homes/
   short_title: Suitability for older homes
   heading_title: Is a heat pump suitable for an older or poorly insulated UK home?
-date: '2026-12-25 05:26:31'
-last_modified_at: '2026-12-25 05:26:31'
+date: '2026-12-25 12:26:51'
+last_modified_at: '2026-12-25 12:26:51'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6-overview-social-8aee178ebf.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6-overview.webp
@@ -559,6 +559,7 @@ role_data:
   - Review the tariff after a full heating season. Compare actual bills with the estimate and switch if needed.
   - Check the grant position before committing. The Boiler Upgrade Scheme pays £7,500 for air source or ground source heat pumps, with £9,000 for eligible oil and LPG households until 31 March 2027.
   summary: A heat pump runs on electricity, and how that electricity is priced matters as much as how efficient the unit is. On a flat-rate tariff, a heat pump pays the same price per kWh at 6pm on a January evening as at 3am on a mild Sunday. On a time-of-use tariff, electricity is cheaper in off-peak windows, and a heat pump with a hot-water cylinder and good controls can shift much of its demand into those windows. The…
+  intro: A heat pump runs on electricity, and how that electricity is priced matters as much as how efficient the unit is. On a flat-rate tariff, a heat pump pays the same price per kWh at 6pm on a January evening as at 3am on a mild Sunday. On a time-of-use tariff, electricity is cheaper in off-peak windows, and a heat pump with a hot-water cylinder and good controls can shift much of its demand into those windows. The…
   heading: Smart tariffs, time of use electricity and heat pump running costs
 source_count: 13
 decision_summary:
@@ -573,7 +574,7 @@ decision_summary:
   - Nesta’s work suggests smart tariffs can cut heat pump running costs by up to £600 a year in some cases.
   - A hot-water cylinder and weather-compensated controls make it easier to shift demand.
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 Related pages in this guide: [Costs and payback]({{ 'costs-and-payback/' | relative_url }}), [How heat pumps work]({{ 'how-heat-pumps-work/' | relative_url }}), [Maintenance and lifespan]({{ 'maintenance-and-lifespan/' | relative_url }}) and [Grants and support]({{ 'what-grants-and-financial-support/' | relative_url }}).
 
@@ -620,10 +621,10 @@ Nesta’s work on time-of-use tariffs suggests smart tariffs can cut heat pump r
 <h3>More in this section</h3>
 <ul>
 <li><a href="{{ '/how-heat-pumps-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How heat pumps work</span><span class="article-branch-link-heading">How does a heat pump work?</span></a></li>
-<li><a href="{{ '/costs-and-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Costs and payback</span><span class="article-branch-link-heading">How much does it cost to buy, install and run a heat pump in the UK in 2026?</span></a></li>
 <li><a href="{{ '/which-official-data-reports-and-consumer/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which official data, reports and consumer sources underpin this guide?</span></a></li>
 <li><a href="{{ '/maintenance-and-lifespan/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Maintenance and lifespan</span><span class="article-branch-link-heading">What are the common problems, maintenance needs and lifespan of a heat pump?</span></a></li>
 <li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Is a heat pump suitable for an older or poorly insulated UK home?</span></a></li>
+<li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which suits a typical UK home?</span></a></li>
 </ul>
 </section>
 </div>
@@ -777,16 +778,16 @@ The main caveats are these: time-of-use savings are modelled and household-speci
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> **Can time-of-use tariffs make heat pumps cheaper to run? — Nesta.** [https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/](https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/). Accessed 24 December 2026.
-2.<a id="endnote-2"></a> **Heat pumps: how they work, costs and savings — Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/](https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/). Accessed 24 December 2026.
-3.<a id="endnote-3"></a> **Factcheck: What it really costs to heat a home in the UK with a heat pump — Carbon Brief.** [https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump](https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump). Accessed 24 December 2026.
-4.<a id="endnote-4"></a> **Energy price cap unit rates and standing charges — Ofgem.** [https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges). Accessed 24 December 2026.
-5.<a id="endnote-5"></a> **Changes to the energy price cap between 1 October and 31 December 2026 — Ofgem.** [https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-october-and-31-december-2026](https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-october-and-31-december-2026). Accessed 24 December 2026.
-6.<a id="endnote-6"></a> **Factcheck: heat pumps — Carbon Brief.** [https://interactive.carbonbrief.org/factcheck/heatpumps/index.html](https://interactive.carbonbrief.org/factcheck/heatpumps/index.html). Accessed 24 December 2026.
-7.<a id="endnote-7"></a> **Smart meters — Ofgem.** [https://www.ofgem.gov.uk/energy-regulation/domestic-and-non-domestic/metering/smart-meters](https://www.ofgem.gov.uk/energy-regulation/domestic-and-non-domestic/metering/smart-meters). Accessed 24 December 2026.
-8.<a id="endnote-8"></a> **Electrification of Heat: summary reports and datasets — Energy Systems Catapult.** [https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/](https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/). Accessed 24 December 2026.
-9.<a id="endnote-9"></a> **Electrification of Heat: interim heat pump performance data analysis report — Energy Systems Catapult.** [https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf](https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf). Accessed 24 December 2026.
-10.<a id="endnote-10"></a> **How a heat pump works — International Energy Agency.** [https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works](https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works). Accessed 24 December 2026.
-11.<a id="endnote-11"></a> **Does a heat pump work in a house with poor insulation? — International Energy Agency.** [https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation](https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation). Accessed 24 December 2026.
-12.<a id="endnote-12"></a> **Boiler Upgrade Scheme: what you can get — GOV.UK.** [https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get](https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get). Accessed 24 December 2026.
-13.<a id="endnote-13"></a> **Boiler Upgrade Scheme: property owners — Ofgem.** [https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners](https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners). Accessed 24 December 2026.
+1. <a id="endnote-1"></a> **Can time-of-use tariffs make heat pumps cheaper to run? — Nesta.** [https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/](https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/). Accessed 24 December 2026.
+2. <a id="endnote-2"></a> **Heat pumps: how they work, costs and savings — Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/](https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/). Accessed 24 December 2026.
+3. <a id="endnote-3"></a> **Factcheck: What it really costs to heat a home in the UK with a heat pump — Carbon Brief.** [https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump](https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump). Accessed 24 December 2026.
+4. <a id="endnote-4"></a> **Energy price cap unit rates and standing charges — Ofgem.** [https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges). Accessed 24 December 2026.
+5. <a id="endnote-5"></a> **Changes to the energy price cap between 1 October and 31 December 2026 — Ofgem.** [https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-october-and-31-december-2026](https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-october-and-31-december-2026). Accessed 24 December 2026.
+6. <a id="endnote-6"></a> **Factcheck: heat pumps — Carbon Brief.** [https://interactive.carbonbrief.org/factcheck/heatpumps/index.html](https://interactive.carbonbrief.org/factcheck/heatpumps/index.html). Accessed 24 December 2026.
+7. <a id="endnote-7"></a> **Smart meters — Ofgem.** [https://www.ofgem.gov.uk/energy-regulation/domestic-and-non-domestic/metering/smart-meters](https://www.ofgem.gov.uk/energy-regulation/domestic-and-non-domestic/metering/smart-meters). Accessed 24 December 2026.
+8. <a id="endnote-8"></a> **Electrification of Heat: summary reports and datasets — Energy Systems Catapult.** [https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/](https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/). Accessed 24 December 2026.
+9. <a id="endnote-9"></a> **Electrification of Heat: interim heat pump performance data analysis report — Energy Systems Catapult.** [https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf](https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf). Accessed 24 December 2026.
+10. <a id="endnote-10"></a> **How a heat pump works — International Energy Agency.** [https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works](https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works). Accessed 24 December 2026.
+11. <a id="endnote-11"></a> **Does a heat pump work in a house with poor insulation? — International Energy Agency.** [https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation](https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation). Accessed 24 December 2026.
+12. <a id="endnote-12"></a> **Boiler Upgrade Scheme: what you can get — GOV.UK.** [https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get](https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get). Accessed 24 December 2026.
+13. <a id="endnote-13"></a> **Boiler Upgrade Scheme: property owners — Ofgem.** [https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners](https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners). Accessed 24 December 2026.

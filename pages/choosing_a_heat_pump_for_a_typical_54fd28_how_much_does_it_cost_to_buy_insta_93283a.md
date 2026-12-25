@@ -540,8 +540,8 @@ next_link:
   permalink: /what-grants-and-financial-support/
   short_title: Grants and support
   heading_title: What grants and financial support are available for heat pumps in the UK in 2026?
-date: '2026-12-25 05:25:48'
-last_modified_at: '2026-12-25 05:25:48'
+date: '2026-12-25 12:26:06'
+last_modified_at: '2026-12-25 12:26:06'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a-overview-social-cf1dd6c4f4.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a-overview.webp
@@ -556,6 +556,7 @@ archetype: consumer_research
 page_role: overview
 role_data:
   summary: 'For a typical gas-heated UK home in 2026, the practical headline is this: an air source heat pump typically costs around £8,000–£15,000 installed before a grant, and the Boiler Upgrade Scheme reduces that by £7,500 — leaving many homeowners with a net cost somewhere between roughly £500 and £7,500 depending on the property and the work needed. Which? reports a median installed cost of £12,826 for air source heat…'
+  intro: 'For a typical gas-heated UK home in 2026, the practical headline is this: an air source heat pump typically costs around £8,000–£15,000 installed before a grant, and the Boiler Upgrade Scheme reduces that by £7,500 — leaving many homeowners with a net cost somewhere between roughly £500 and £7,500 depending on the property and the work needed. Which? reports a median installed cost of £12,826 for air source heat…'
   heading: How much does it cost to buy, install and run a heat pump in the UK in 2026?
 source_count: 20
 decision_summary:
@@ -570,7 +571,7 @@ decision_summary:
   - Ofgem’s price cap sets electricity at 26.32p/kWh and gas at 7.97p/kWh for October to December 2026.
   - Payback should be measured against the cost of a new boiler, not against doing nothing.
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 Related pages in this guide: [How heat pumps work]({{ 'how-heat-pumps-work/' | relative_url }}), [Grants and support]({{ 'what-grants-and-financial-support/' | relative_url }}) and [Glossary]({{ 'what-are-the-key-terms-units/' | relative_url }}).
 
@@ -614,7 +615,7 @@ The most commonly underestimated item is the heating circuit. A heat pump moves 
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/how-heat-pumps-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How heat pumps work</span><span class="article-branch-link-heading">How does a heat pump work?</span></a></li>
+<li><a href="{{ '/what-grants-and-financial-support/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants and support</span><span class="article-branch-link-heading">What grants and financial support are available for heat pumps in the UK in 2026?</span></a></li>
 <li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Is a heat pump suitable for an older or poorly insulated UK home?</span></a></li>
 <li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which suits a typical UK home?</span></a></li>
 <li><a href="{{ '/smart-tariffs-time-of-use-electricity/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Smart tariffs, time of use electricity and heat pump running costs</span></a></li>
@@ -791,23 +792,23 @@ The main caveats are these: published prices are guide ranges, not binding quote
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> **Boiler Upgrade Scheme: what you can get — GOV.UK.** [https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get](https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get). Accessed 24 December 2026.
-2.<a id="endnote-2"></a> **Heat pumps — Energy Saving Trust.** [https://energysavingtrust.org.uk/energy-at-home/heat-pumps/](https://energysavingtrust.org.uk/energy-at-home/heat-pumps/). Accessed 24 December 2026.
-3.<a id="endnote-3"></a> **Air source heat pump costs and savings — Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd). Accessed 24 December 2026.
-4.<a id="endnote-4"></a> **Ground Source Heat Pumps in Buildings Revisited and Prospects — Energies.** [https://www.mdpi.com/1996-1073/17/13/3329](https://www.mdpi.com/1996-1073/17/13/3329). Accessed 24 December 2026.
-5.<a id="endnote-5"></a> **Energy Performance Evaluation of Shallow Ground Source Heat Pumps for Residential Buildings — Energies.** [https://www.mdpi.com/1996-1073/15/3/1025](https://www.mdpi.com/1996-1073/15/3/1025). Accessed 24 December 2026.
-6.<a id="endnote-6"></a> **Factcheck: What it really costs to heat a home in the UK with a heat pump — Carbon Brief.** [https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump](https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump). Accessed 24 December 2026.
-7.<a id="endnote-7"></a> **Factcheck: heat pumps — Carbon Brief.** [https://interactive.carbonbrief.org/factcheck/heatpumps/index.html](https://interactive.carbonbrief.org/factcheck/heatpumps/index.html). Accessed 24 December 2026.
-8.<a id="endnote-8"></a> **Boiler Upgrade Scheme: property owners — Ofgem.** [https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners](https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners). Accessed 24 December 2026.
-9.<a id="endnote-9"></a> **How a heat pump works — International Energy Agency.** [https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works](https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works). Accessed 24 December 2026.
-10.<a id="endnote-10"></a> **Heat pumps: how they work, costs and savings — Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/](https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/). Accessed 24 December 2026.
-11.<a id="endnote-11"></a> **Electrification of Heat: summary reports and datasets — Energy Systems Catapult.** [https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/](https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/). Accessed 24 December 2026.
-12.<a id="endnote-12"></a> **Find an MCS certified installer — MCS.** [https://mcscertified.com/find-an-installer/](https://mcscertified.com/find-an-installer/). Accessed 24 December 2026.
-13.<a id="endnote-13"></a> **TrustMark: find a trusted tradesperson — TrustMark.** [https://www.trustmark.org.uk/](https://www.trustmark.org.uk/). Accessed 24 December 2026.
-14.<a id="endnote-14"></a> **Energy price cap unit rates and standing charges — Ofgem.** [https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges). Accessed 24 December 2026.
-15.<a id="endnote-15"></a> **Can time-of-use tariffs make heat pumps cheaper to run? — Nesta.** [https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/](https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/). Accessed 24 December 2026.
-16.<a id="endnote-16"></a> **Boiler Upgrade Scheme monthly scheme update — Ofgem.** [https://www.ofgem.gov.uk/data/bus-monthly-scheme-update](https://www.ofgem.gov.uk/data/bus-monthly-scheme-update). Accessed 24 December 2026.
-17.<a id="endnote-17"></a> **Boiler Upgrade Scheme statistics: November 2026 — GOV.UK.** [https://www.gov.uk/government/statistics/boiler-upgrade-scheme-statistics-november-2026](https://www.gov.uk/government/statistics/boiler-upgrade-scheme-statistics-november-2026). Accessed 24 December 2026.
-18.<a id="endnote-18"></a> **Home Energy Scotland Grant and Loan — Home Energy Scotland.** [https://www.homeenergyscotland.org/home-energy-scotland-grant-loan](https://www.homeenergyscotland.org/home-energy-scotland-grant-loan). Accessed 24 December 2026.
-19.<a id="endnote-19"></a> **Get free home energy efficiency improvements with Nest — GOV.WALES.** [https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest](https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest). Accessed 24 December 2026.
-20.<a id="endnote-20"></a> **Heat pump deployment statistics June 2026: summary — GOV.UK.** [https://www.gov.uk/government/statistics/heat-pump-deployment-statistics-june-2026/heat-pump-deployment-statistics-june-2026-summary](https://www.gov.uk/government/statistics/heat-pump-deployment-statistics-june-2026/heat-pump-deployment-statistics-june-2026-summary). Accessed 24 December 2026.
+1. <a id="endnote-1"></a> **Boiler Upgrade Scheme: what you can get — GOV.UK.** [https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get](https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get). Accessed 24 December 2026.
+2. <a id="endnote-2"></a> **Heat pumps — Energy Saving Trust.** [https://energysavingtrust.org.uk/energy-at-home/heat-pumps/](https://energysavingtrust.org.uk/energy-at-home/heat-pumps/). Accessed 24 December 2026.
+3. <a id="endnote-3"></a> **Air source heat pump costs and savings — Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd). Accessed 24 December 2026.
+4. <a id="endnote-4"></a> **Ground Source Heat Pumps in Buildings Revisited and Prospects — Energies.** [https://www.mdpi.com/1996-1073/17/13/3329](https://www.mdpi.com/1996-1073/17/13/3329). Accessed 24 December 2026.
+5. <a id="endnote-5"></a> **Energy Performance Evaluation of Shallow Ground Source Heat Pumps for Residential Buildings — Energies.** [https://www.mdpi.com/1996-1073/15/3/1025](https://www.mdpi.com/1996-1073/15/3/1025). Accessed 24 December 2026.
+6. <a id="endnote-6"></a> **Factcheck: What it really costs to heat a home in the UK with a heat pump — Carbon Brief.** [https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump](https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump). Accessed 24 December 2026.
+7. <a id="endnote-7"></a> **Factcheck: heat pumps — Carbon Brief.** [https://interactive.carbonbrief.org/factcheck/heatpumps/index.html](https://interactive.carbonbrief.org/factcheck/heatpumps/index.html). Accessed 24 December 2026.
+8. <a id="endnote-8"></a> **Boiler Upgrade Scheme: property owners — Ofgem.** [https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners](https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners). Accessed 24 December 2026.
+9. <a id="endnote-9"></a> **How a heat pump works — International Energy Agency.** [https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works](https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works). Accessed 24 December 2026.
+10. <a id="endnote-10"></a> **Heat pumps: how they work, costs and savings — Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/](https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/). Accessed 24 December 2026.
+11. <a id="endnote-11"></a> **Electrification of Heat: summary reports and datasets — Energy Systems Catapult.** [https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/](https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/). Accessed 24 December 2026.
+12. <a id="endnote-12"></a> **Find an MCS certified installer — MCS.** [https://mcscertified.com/find-an-installer/](https://mcscertified.com/find-an-installer/). Accessed 24 December 2026.
+13. <a id="endnote-13"></a> **TrustMark: find a trusted tradesperson — TrustMark.** [https://www.trustmark.org.uk/](https://www.trustmark.org.uk/). Accessed 24 December 2026.
+14. <a id="endnote-14"></a> **Energy price cap unit rates and standing charges — Ofgem.** [https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges). Accessed 24 December 2026.
+15. <a id="endnote-15"></a> **Can time-of-use tariffs make heat pumps cheaper to run? — Nesta.** [https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/](https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/). Accessed 24 December 2026.
+16. <a id="endnote-16"></a> **Boiler Upgrade Scheme monthly scheme update — Ofgem.** [https://www.ofgem.gov.uk/data/bus-monthly-scheme-update](https://www.ofgem.gov.uk/data/bus-monthly-scheme-update). Accessed 24 December 2026.
+17. <a id="endnote-17"></a> **Boiler Upgrade Scheme statistics: November 2026 — GOV.UK.** [https://www.gov.uk/government/statistics/boiler-upgrade-scheme-statistics-november-2026](https://www.gov.uk/government/statistics/boiler-upgrade-scheme-statistics-november-2026). Accessed 24 December 2026.
+18. <a id="endnote-18"></a> **Home Energy Scotland Grant and Loan — Home Energy Scotland.** [https://www.homeenergyscotland.org/home-energy-scotland-grant-loan](https://www.homeenergyscotland.org/home-energy-scotland-grant-loan). Accessed 24 December 2026.
+19. <a id="endnote-19"></a> **Get free home energy efficiency improvements with Nest — GOV.WALES.** [https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest](https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest). Accessed 24 December 2026.
+20. <a id="endnote-20"></a> **Heat pump deployment statistics June 2026: summary — GOV.UK.** [https://www.gov.uk/government/statistics/heat-pump-deployment-statistics-june-2026/heat-pump-deployment-statistics-june-2026-summary](https://www.gov.uk/government/statistics/heat-pump-deployment-statistics-june-2026/heat-pump-deployment-statistics-june-2026-summary). Accessed 24 December 2026.

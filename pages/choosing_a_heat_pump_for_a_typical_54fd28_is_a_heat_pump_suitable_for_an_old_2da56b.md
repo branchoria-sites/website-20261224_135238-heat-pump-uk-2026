@@ -497,9 +497,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /choosing-a-heat-pump-for-a-typical-uk-home-in-2026/contents/
 up_link:
   basename: choosing_a_heat_pump_for_a_typical_54fd28
-  title: choosing a heat pump for a typical UK home in 2026
+  title: Choosing a Heat Pump for a Typical UK Home in 2026
   permalink: /choosing-a-heat-pump-for-a-typical-uk/
-  short_title: choosing a heat pump for a typical UK home in 2026
+  short_title: Choosing a Heat Pump for a Typical UK Home in 2026
   heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -546,8 +546,8 @@ next_link:
   permalink: /the-big-picture/
   short_title: The big picture
   heading_title: 'The big picture: how choosing a heat pump for a typical UK home in 2026 fits together'
-date: '2026-12-25 05:25:53'
-last_modified_at: '2026-12-25 05:25:53'
+date: '2026-12-25 12:26:13'
+last_modified_at: '2026-12-25 12:26:13'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b-overview-social-0c7a0bc87e.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b-overview.webp
@@ -565,6 +565,7 @@ role_data:
   - Install a heat pump now, with a design that accounts for the current fabric. Possible, but likely to mean a larger unit, higher flow temperatures, radiator changes and higher running costs than a well-insulated home.
   - Wait and fix the fabric now, revisiting the heat pump when the boiler fails. This can be sensible where the boiler is working, the budget is tight and the property needs major work before a low-temperature system will perform well.
   summary: A heat pump can be suitable for an older or poorly insulated UK home, but the honest verdict is conditional rather than a blanket yes. The weight of independent and consumer evidence says a heat pump can work in almost any property if it is correctly sized and the heating system is designed for it, but the work required to make it work well can be substantial in a hard-to-treat older home. The International Energy…
+  intro: A heat pump can be suitable for an older or poorly insulated UK home, but the honest verdict is conditional rather than a blanket yes. The weight of independent and consumer evidence says a heat pump can work in almost any property if it is correctly sized and the heating system is designed for it, but the work required to make it work well can be substantial in a hard-to-treat older home. The International Energy…
   heading: Is a heat pump suitable for an older or poorly insulated UK home?
 source_count: 19
 decision_summary:
@@ -579,7 +580,7 @@ decision_summary:
   - Radiator output at the design flow temperature is the most common hidden cost.
   - The Boiler Upgrade Scheme grant is fixed, so extra fabric and emitter work is paid by the homeowner.
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 Related pages in this guide: [Grants and support]({{ 'what-grants-and-financial-support/' | relative_url }}), [How heat pumps work]({{ 'how-heat-pumps-work/' | relative_url }}), [Glossary]({{ 'what-are-the-key-terms-units/' | relative_url }}) and [FAQ]({{ 'what-are-the-most-common-myths/' | relative_url }}).
 
@@ -622,11 +623,11 @@ The most important distinction is between **whether the system can be installed*
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/what-grants-and-financial-support/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants and support</span><span class="article-branch-link-heading">What grants and financial support are available for heat pumps in the UK in 2026?</span></a></li>
+<li><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Choosing a Heat Pump for a Typical UK Home in 2026</span></a></li>
+<li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which suits a typical UK home?</span></a></li>
 <li><a href="{{ '/how-reliable-are-heat-pumps-in-cold/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How reliable are heat pumps in cold weather, and what do independent...</span><span class="article-branch-link-heading">How reliable are heat pumps in cold weather, and what do independent field trials show?</span></a></li>
 <li><a href="{{ '/which-official-data-reports-and-consumer/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which official data, reports and consumer sources underpin this guide?</span></a></li>
 <li><a href="{{ '/what-are-the-most-common-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">What are the most common myths and questions about heat pumps? | UK</span><span class="article-branch-link-heading">What are the most common myths and questions about heat pumps?</span></a></li>
-<li><a href="{{ '/smart-tariffs-time-of-use-electricity/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Smart tariffs, time of use electricity and heat pump running costs</span></a></li>
 </ul>
 </section>
 </div>
@@ -820,22 +821,22 @@ For many older UK homes, a heat pump is a sensible medium-term replacement for a
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> **Does a heat pump work in a house with poor insulation? — International Energy Agency.** [https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation](https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation). Accessed 24 December 2026.
-2.<a id="endnote-2"></a> **Heat pumps — Energy Saving Trust.** [https://energysavingtrust.org.uk/energy-at-home/heat-pumps/](https://energysavingtrust.org.uk/energy-at-home/heat-pumps/). Accessed 24 December 2026.
-3.<a id="endnote-3"></a> **Air source heat pumps — Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/air-source-heat-pumps/](https://energysavingtrust.org.uk/advice/air-source-heat-pumps/). Accessed 24 December 2026.
-4.<a id="endnote-4"></a> **Are Heat Pumps Worth It for an Old House? — Home Heat Pump Guide.** [https://homeheatpumpguide.co.uk/blog/are-heat-pumps-worth-it-for-an-old-house](https://homeheatpumpguide.co.uk/blog/are-heat-pumps-worth-it-for-an-old-house). Accessed 24 December 2026.
-5.<a id="endnote-5"></a> **Ground Source Heat Pumps in Buildings Revisited and Prospects — Energies.** [https://www.mdpi.com/1996-1073/17/13/3329](https://www.mdpi.com/1996-1073/17/13/3329). Accessed 24 December 2026.
-6.<a id="endnote-6"></a> **Do heat pumps work in old houses? — Viessmann UK.** [https://www.viessmann.co.uk/en/heating-advice/heat-pumps/do-heat-pumps-work-old-houses.html](https://www.viessmann.co.uk/en/heating-advice/heat-pumps/do-heat-pumps-work-old-houses.html). Accessed 24 December 2026.
-7.<a id="endnote-7"></a> **Heat pumps: how they work, costs and savings — Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/](https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/). Accessed 24 December 2026.
-8.<a id="endnote-8"></a> **Get a new energy certificate — GOV.UK.** [https://www.gov.uk/get-new-energy-certificate](https://www.gov.uk/get-new-energy-certificate). Accessed 24 December 2026.
-9.<a id="endnote-9"></a> **How a heat pump works — International Energy Agency.** [https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works](https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works). Accessed 24 December 2026.
-10.<a id="endnote-10"></a> **National Deployment of Domestic Geothermal Heat Pump Technology: Observations on the UK Experience 1995–2013 — Energies.** [https://www.mdpi.com/1996-1073/7/8/5460](https://www.mdpi.com/1996-1073/7/8/5460). Accessed 24 December 2026.
-11.<a id="endnote-11"></a> **Review of the Role of Heat Pumps in Decarbonization of the Building Sector — Energies.** [https://www.mdpi.com/1996-1073/18/13/3255](https://www.mdpi.com/1996-1073/18/13/3255). Accessed 24 December 2026.
-12.<a id="endnote-12"></a> **Electrification of Heat: summary reports and datasets — Energy Systems Catapult.** [https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/](https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/). Accessed 24 December 2026.
-13.<a id="endnote-13"></a> **Boiler Upgrade Scheme: what you can get — GOV.UK.** [https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get](https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get). Accessed 24 December 2026.
-14.<a id="endnote-14"></a> **Boiler Upgrade Scheme: property owners — Ofgem.** [https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners](https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners). Accessed 24 December 2026.
-15.<a id="endnote-15"></a> **Factcheck: What it really costs to heat a home in the UK with a heat pump — Carbon Brief.** [https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump](https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump). Accessed 24 December 2026.
-16.<a id="endnote-16"></a> **Energy price cap unit rates and standing charges — Ofgem.** [https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges). Accessed 24 December 2026.
-17.<a id="endnote-17"></a> **Can time-of-use tariffs make heat pumps cheaper to run? — Nesta.** [https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/](https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/). Accessed 24 December 2026.
-18.<a id="endnote-18"></a> **Examining the Risk of Summertime Overheating in UK Social Housing Dwellings Retrofitted with Heat Pumps — Atmosphere.** [https://www.mdpi.com/2073-4433/14/11/1617](https://www.mdpi.com/2073-4433/14/11/1617). Accessed 24 December 2026.
-19.<a id="endnote-19"></a> **Find an MCS certified installer — MCS.** [https://mcscertified.com/find-an-installer/](https://mcscertified.com/find-an-installer/). Accessed 24 December 2026.
+1. <a id="endnote-1"></a> **Does a heat pump work in a house with poor insulation? — International Energy Agency.** [https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation](https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation). Accessed 24 December 2026.
+2. <a id="endnote-2"></a> **Heat pumps — Energy Saving Trust.** [https://energysavingtrust.org.uk/energy-at-home/heat-pumps/](https://energysavingtrust.org.uk/energy-at-home/heat-pumps/). Accessed 24 December 2026.
+3. <a id="endnote-3"></a> **Air source heat pumps — Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/air-source-heat-pumps/](https://energysavingtrust.org.uk/advice/air-source-heat-pumps/). Accessed 24 December 2026.
+4. <a id="endnote-4"></a> **Are Heat Pumps Worth It for an Old House? — Home Heat Pump Guide.** [https://homeheatpumpguide.co.uk/blog/are-heat-pumps-worth-it-for-an-old-house](https://homeheatpumpguide.co.uk/blog/are-heat-pumps-worth-it-for-an-old-house). Accessed 24 December 2026.
+5. <a id="endnote-5"></a> **Ground Source Heat Pumps in Buildings Revisited and Prospects — Energies.** [https://www.mdpi.com/1996-1073/17/13/3329](https://www.mdpi.com/1996-1073/17/13/3329). Accessed 24 December 2026.
+6. <a id="endnote-6"></a> **Do heat pumps work in old houses? — Viessmann UK.** [https://www.viessmann.co.uk/en/heating-advice/heat-pumps/do-heat-pumps-work-old-houses.html](https://www.viessmann.co.uk/en/heating-advice/heat-pumps/do-heat-pumps-work-old-houses.html). Accessed 24 December 2026.
+7. <a id="endnote-7"></a> **Heat pumps: how they work, costs and savings — Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/](https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/). Accessed 24 December 2026.
+8. <a id="endnote-8"></a> **Get a new energy certificate — GOV.UK.** [https://www.gov.uk/get-new-energy-certificate](https://www.gov.uk/get-new-energy-certificate). Accessed 24 December 2026.
+9. <a id="endnote-9"></a> **How a heat pump works — International Energy Agency.** [https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works](https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works). Accessed 24 December 2026.
+10. <a id="endnote-10"></a> **National Deployment of Domestic Geothermal Heat Pump Technology: Observations on the UK Experience 1995–2013 — Energies.** [https://www.mdpi.com/1996-1073/7/8/5460](https://www.mdpi.com/1996-1073/7/8/5460). Accessed 24 December 2026.
+11. <a id="endnote-11"></a> **Review of the Role of Heat Pumps in Decarbonization of the Building Sector — Energies.** [https://www.mdpi.com/1996-1073/18/13/3255](https://www.mdpi.com/1996-1073/18/13/3255). Accessed 24 December 2026.
+12. <a id="endnote-12"></a> **Electrification of Heat: summary reports and datasets — Energy Systems Catapult.** [https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/](https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/). Accessed 24 December 2026.
+13. <a id="endnote-13"></a> **Boiler Upgrade Scheme: what you can get — GOV.UK.** [https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get](https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get). Accessed 24 December 2026.
+14. <a id="endnote-14"></a> **Boiler Upgrade Scheme: property owners — Ofgem.** [https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners](https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners). Accessed 24 December 2026.
+15. <a id="endnote-15"></a> **Factcheck: What it really costs to heat a home in the UK with a heat pump — Carbon Brief.** [https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump](https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump). Accessed 24 December 2026.
+16. <a id="endnote-16"></a> **Energy price cap unit rates and standing charges — Ofgem.** [https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges). Accessed 24 December 2026.
+17. <a id="endnote-17"></a> **Can time-of-use tariffs make heat pumps cheaper to run? — Nesta.** [https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/](https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/). Accessed 24 December 2026.
+18. <a id="endnote-18"></a> **Examining the Risk of Summertime Overheating in UK Social Housing Dwellings Retrofitted with Heat Pumps — Atmosphere.** [https://www.mdpi.com/2073-4433/14/11/1617](https://www.mdpi.com/2073-4433/14/11/1617). Accessed 24 December 2026.
+19. <a id="endnote-19"></a> **Find an MCS certified installer — MCS.** [https://mcscertified.com/find-an-installer/](https://mcscertified.com/find-an-installer/). Accessed 24 December 2026.

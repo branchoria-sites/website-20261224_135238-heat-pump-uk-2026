@@ -517,8 +517,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
-date: '2026-12-25 05:25:30'
-last_modified_at: '2026-12-25 05:25:30'
+date: '2026-12-25 12:25:39'
+last_modified_at: '2026-12-25 12:25:39'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28-overview-social-2b88bf82cd.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28-overview.webp
@@ -533,6 +533,7 @@ archetype: consumer_research
 page_role: overview
 role_data:
   summary: For most typical gas-heated UK homes in 2026, a heat pump is a credible replacement for a boiler — but only when the home is surveyed properly, insulated where needed, sized for its actual heat loss and installed by someone who understands low-temperature heating. Air source is the practical default for most households, while ground source is a specialist option rather than the norm. The financial case is real but…
+  intro: For most typical gas-heated UK homes in 2026, a heat pump is a credible replacement for a boiler — but only when the home is surveyed properly, insulated where needed, sized for its actual heat loss and installed by someone who understands low-temperature heating. Air source is the practical default for most households, while ground source is a specialist option rather than the norm. The financial case is real but…
   heading: Choosing a Heat Pump for a Typical UK Home in 2026
 source_count: 14
 decision_summary:
@@ -547,7 +548,7 @@ decision_summary:
   - Running costs depend on insulation, emitter design, controls and tariff as much as on the unit.
   - Independent field trials show well-installed heat pumps can perform well, but installation quality varies.
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 ## Introduction {#introduction}
 
@@ -629,7 +630,7 @@ On running costs, Carbon Brief’s factcheck reported that Nesta estimates typic
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/DhWICVRK4so" title="How To Choose The Best Heat Pump Brand For Your Home?" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=DhWICVRK4so" target="_blank" rel="noopener noreferrer">How To Choose The Best Heat Pump Brand For Your Home?</a></p><p class="youtube-embed-meta">Channel: Renewable Heating Hub</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=DhWICVRK4so" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=DhWICVRK4so">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/DjO5NVkP1Ys" title="The REALITY Of Living With A HEAT PUMP! What NOBODY Tells You..." loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=DjO5NVkP1Ys" target="_blank" rel="noopener noreferrer">The REALITY Of Living With A HEAT PUMP! What NOBODY Tells You...</a></p><p class="youtube-embed-meta">Channel: Everything Home</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=DjO5NVkP1Ys" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=DjO5NVkP1Ys">Open on YouTube</a></p></div></div></div>
 
 ## Older and poorly insulated homes: not a blanket no {#older-and-poorly-insulated-homes-not-a-blanket-no}
 
@@ -731,21 +732,21 @@ It deliberately leaves out commercial and industrial heat-pump systems, detailed
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/DjO5NVkP1Ys" title="The REALITY Of Living With A HEAT PUMP! What NOBODY Tells You..." loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=DjO5NVkP1Ys" target="_blank" rel="noopener noreferrer">The REALITY Of Living With A HEAT PUMP! What NOBODY Tells You...</a></p><p class="youtube-embed-meta">Channel: Everything Home</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=DjO5NVkP1Ys" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=DjO5NVkP1Ys">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/csQIl-X4Y8s" title="Which Tumble Dryer Should You Buy? Heat Pump vs Condenser vs Vented Explained (UK Buyer’s Guide)" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=csQIl-X4Y8s" target="_blank" rel="noopener noreferrer">Which Tumble Dryer Should You Buy? Heat Pump vs Condenser vs Vented Explained (UK Buyer’s Guide)</a></p><p class="youtube-embed-meta">Channel: Family Vision</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=csQIl-X4Y8s" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=csQIl-X4Y8s">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> **Apply for the Boiler Upgrade Scheme — GOV.UK.** [https://www.gov.uk/apply-boiler-upgrade-scheme](https://www.gov.uk/apply-boiler-upgrade-scheme). Accessed 24 December 2026.
-2.<a id="endnote-2"></a> **Boiler Upgrade Scheme: what you can get — GOV.UK.** [https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get](https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get). Accessed 24 December 2026.
-3.<a id="endnote-3"></a> **Boiler Upgrade Scheme: property owners — Ofgem.** [https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners](https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners). Accessed 24 December 2026.
-4.<a id="endnote-4"></a> **Warm Homes Plan (HTML) — GOV.UK.** [https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html](https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html). Accessed 24 December 2026.
-5.<a id="endnote-5"></a> **Heat pump deployment statistics June 2026: summary — GOV.UK.** [https://www.gov.uk/government/statistics/heat-pump-deployment-statistics-june-2026/heat-pump-deployment-statistics-june-2026-summary](https://www.gov.uk/government/statistics/heat-pump-deployment-statistics-june-2026/heat-pump-deployment-statistics-june-2026-summary). Accessed 24 December 2026.
-6.<a id="endnote-6"></a> **Electrification of Heat: summary reports and datasets — Energy Systems Catapult.** [https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/](https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/). Accessed 24 December 2026.
-7.<a id="endnote-7"></a> **How a heat pump works — International Energy Agency.** [https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works](https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works). Accessed 24 December 2026.
-8.<a id="endnote-8"></a> **Heat pumps — Energy Saving Trust.** [https://energysavingtrust.org.uk/energy-at-home/heat-pumps/](https://energysavingtrust.org.uk/energy-at-home/heat-pumps/). Accessed 24 December 2026.
-9.<a id="endnote-9"></a> **Factcheck: What it really costs to heat a home in the UK with a heat pump — Carbon Brief.** [https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump](https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump). Accessed 24 December 2026.
-10.<a id="endnote-10"></a> **Air source heat pump costs and savings — Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd). Accessed 24 December 2026.
-11.<a id="endnote-11"></a> **What it’s really like to have a heat pump — Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI). Accessed 24 December 2026.
-12.<a id="endnote-12"></a> **Does a heat pump work in a house with poor insulation? — International Energy Agency.** [https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation](https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation). Accessed 24 December 2026.
-13.<a id="endnote-13"></a> **Find an MCS certified installer — MCS.** [https://mcscertified.com/find-an-installer/](https://mcscertified.com/find-an-installer/). Accessed 24 December 2026.
-14.<a id="endnote-14"></a> **Energy price cap unit rates and standing charges — Ofgem.** [https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges). Accessed 24 December 2026.
+1. <a id="endnote-1"></a> **Apply for the Boiler Upgrade Scheme — GOV.UK.** [https://www.gov.uk/apply-boiler-upgrade-scheme](https://www.gov.uk/apply-boiler-upgrade-scheme). Accessed 24 December 2026.
+2. <a id="endnote-2"></a> **Boiler Upgrade Scheme: what you can get — GOV.UK.** [https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get](https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get). Accessed 24 December 2026.
+3. <a id="endnote-3"></a> **Boiler Upgrade Scheme: property owners — Ofgem.** [https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners](https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners). Accessed 24 December 2026.
+4. <a id="endnote-4"></a> **Warm Homes Plan (HTML) — GOV.UK.** [https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html](https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html). Accessed 24 December 2026.
+5. <a id="endnote-5"></a> **Heat pump deployment statistics June 2026: summary — GOV.UK.** [https://www.gov.uk/government/statistics/heat-pump-deployment-statistics-june-2026/heat-pump-deployment-statistics-june-2026-summary](https://www.gov.uk/government/statistics/heat-pump-deployment-statistics-june-2026/heat-pump-deployment-statistics-june-2026-summary). Accessed 24 December 2026.
+6. <a id="endnote-6"></a> **Electrification of Heat: summary reports and datasets — Energy Systems Catapult.** [https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/](https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/). Accessed 24 December 2026.
+7. <a id="endnote-7"></a> **How a heat pump works — International Energy Agency.** [https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works](https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works). Accessed 24 December 2026.
+8. <a id="endnote-8"></a> **Heat pumps — Energy Saving Trust.** [https://energysavingtrust.org.uk/energy-at-home/heat-pumps/](https://energysavingtrust.org.uk/energy-at-home/heat-pumps/). Accessed 24 December 2026.
+9. <a id="endnote-9"></a> **Factcheck: What it really costs to heat a home in the UK with a heat pump — Carbon Brief.** [https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump](https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump). Accessed 24 December 2026.
+10. <a id="endnote-10"></a> **Air source heat pump costs and savings — Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd). Accessed 24 December 2026.
+11. <a id="endnote-11"></a> **What it’s really like to have a heat pump — Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI). Accessed 24 December 2026.
+12. <a id="endnote-12"></a> **Does a heat pump work in a house with poor insulation? — International Energy Agency.** [https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation](https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation). Accessed 24 December 2026.
+13. <a id="endnote-13"></a> **Find an MCS certified installer — MCS.** [https://mcscertified.com/find-an-installer/](https://mcscertified.com/find-an-installer/). Accessed 24 December 2026.
+14. <a id="endnote-14"></a> **Energy price cap unit rates and standing charges — Ofgem.** [https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges). Accessed 24 December 2026.

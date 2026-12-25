@@ -496,9 +496,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /choosing-a-heat-pump-for-a-typical-uk-home-in-2026/contents/
 up_link:
   basename: choosing_a_heat_pump_for_a_typical_54fd28
-  title: Choosing a Heat Pump for a Typical UK Home in 2026
+  title: choosing a heat pump for a typical UK home in 2026
   permalink: /choosing-a-heat-pump-for-a-typical-uk/
-  short_title: Choosing a Heat Pump for a Typical UK Home in 2026
+  short_title: choosing a heat pump for a typical UK home in 2026
   heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -533,8 +533,8 @@ next_link:
   permalink: /what-are-the-most-common-myths/
   short_title: What are the most common myths and questions about heat pumps? | UK
   heading_title: What are the most common myths and questions about heat pumps?
-date: '2026-12-25 05:26:10'
-last_modified_at: '2026-12-25 05:26:10'
+date: '2026-12-25 12:26:30'
+last_modified_at: '2026-12-25 12:26:30'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2-overview-social-c6e655fd2b.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2-overview.webp
@@ -556,10 +556,11 @@ role_data:
   - Ask for the heat-loss calculation and the design flow temperature in writing. These are the two numbers that determine whether a quote is complete.
   - Compare units on SCOP, but plan running costs on SPF. SCOP is a standard-condition comparison; SPF is a real-home measurement.
   summary: 'Heat pump quotes, scheme rules and field-trial reports are full of terms that mean something specific: COP, SCOP, SPF, flow temperature, heat loss, weather compensation, MCS 020a, BUS. Getting these terms right matters because they determine whether a quote is complete and whether the performance claims you are shown are realistic. This glossary explains the key terms, units and standards a UK homeowner is likely to…'
+  intro: 'Heat pump quotes, scheme rules and field-trial reports are full of terms that mean something specific: COP, SCOP, SPF, flow temperature, heat loss, weather compensation, MCS 020a, BUS. Getting these terms right matters because they determine whether a quote is complete and whether the performance claims you are shown are realistic. This glossary explains the key terms, units and standards a UK homeowner is likely to…'
   heading: What are the key terms, units and standards homeowners should understand?
 source_count: 18
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 Related pages in this guide: [How heat pumps work]({{ 'how-heat-pumps-work/' | relative_url }}), [Costs and payback]({{ 'costs-and-payback/' | relative_url }}), [Grants and support]({{ 'what-grants-and-financial-support/' | relative_url }}) and [Sources]({{ 'which-official-data-reports-and-consumer/' | relative_url }}).
 
@@ -605,11 +606,11 @@ This page is part of our wider guide to [choosing a heat pump for a typical UK h
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which suits a typical UK home?</span></a></li>
 <li><a href="{{ '/installation-process/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Installation process</span><span class="article-branch-link-heading">What does installation involve, how long does it take and what disruption should homeowners expect?</span></a></li>
-<li><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Choosing a Heat Pump for a Typical UK Home in 2026</span></a></li>
+<li><a href="{{ '/what-grants-and-financial-support/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants and support</span><span class="article-branch-link-heading">What grants and financial support are available for heat pumps in the UK in 2026?</span></a></li>
+<li><a href="{{ '/costs-and-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Costs and payback</span><span class="article-branch-link-heading">How much does it cost to buy, install and run a heat pump in the UK in 2026?</span></a></li>
 <li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Is a heat pump suitable for an older or poorly insulated UK home?</span></a></li>
-<li><a href="{{ '/how-reliable-are-heat-pumps-in-cold/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How reliable are heat pumps in cold weather, and what do independent...</span><span class="article-branch-link-heading">How reliable are heat pumps in cold weather, and what do independent field trials show?</span></a></li>
+<li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which suits a typical UK home?</span></a></li>
 </ul>
 </section>
 </div>
@@ -754,21 +755,21 @@ The main caveat is that terms are often used loosely in marketing. A supplier’
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> **How a heat pump works — International Energy Agency.** [https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works](https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works). Accessed 24 December 2026.
-2.<a id="endnote-2"></a> **Heat pumps: how they work, costs and savings — Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/](https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/). Accessed 24 December 2026.
-3.<a id="endnote-3"></a> **Electrification of Heat: summary reports and datasets — Energy Systems Catapult.** [https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/](https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/). Accessed 24 December 2026.
-4.<a id="endnote-4"></a> **Electrification of Heat: interim heat pump performance data analysis report — Energy Systems Catapult.** [https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf](https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf). Accessed 24 December 2026.
-5.<a id="endnote-5"></a> **Heat pumps — Energy Saving Trust.** [https://energysavingtrust.org.uk/energy-at-home/heat-pumps/](https://energysavingtrust.org.uk/energy-at-home/heat-pumps/). Accessed 24 December 2026.
-6.<a id="endnote-6"></a> **Does a heat pump work in a house with poor insulation? — International Energy Agency.** [https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation](https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation). Accessed 24 December 2026.
-7.<a id="endnote-7"></a> **MCS certified — MCS.** [https://mcscertified.com/](https://mcscertified.com/). Accessed 24 December 2026.
-8.<a id="endnote-8"></a> **Find an MCS certified installer — MCS.** [https://mcscertified.com/find-an-installer/](https://mcscertified.com/find-an-installer/). Accessed 24 December 2026.
-9.<a id="endnote-9"></a> **New permitted development rules in England: air source heat pump installations must now comply with MCS 020a — MCS.** [https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/](https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/). Accessed 24 December 2026.
-10.<a id="endnote-10"></a> **Air source [heat pump noise]({{ '/noise-and-planning/' | relative_url }}) emissions: planning guidance and regulations — GOV.UK.** [https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations](https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations). Accessed 24 December 2026.
-11.<a id="endnote-11"></a> **MCS 020a: noise assessment method for air source heat pumps — MCS.** [https://mcscertified.com/wp-content/uploads/2025/05/MCS-020-a-Issue-1.1-Final.pdf](https://mcscertified.com/wp-content/uploads/2025/05/MCS-020-a-Issue-1.1-Final.pdf). Accessed 24 December 2026.
-12.<a id="endnote-12"></a> **Apply for the Boiler Upgrade Scheme — GOV.UK.** [https://www.gov.uk/apply-boiler-upgrade-scheme](https://www.gov.uk/apply-boiler-upgrade-scheme). Accessed 24 December 2026.
-13.<a id="endnote-13"></a> **Boiler Upgrade Scheme: what you can get — GOV.UK.** [https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get](https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get). Accessed 24 December 2026.
-14.<a id="endnote-14"></a> **Boiler Upgrade Scheme guidance for property owners V5.2 — Ofgem.** [https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf](https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf). Accessed 24 December 2026.
-15.<a id="endnote-15"></a> **TrustMark: find a trusted tradesperson — TrustMark.** [https://www.trustmark.org.uk/](https://www.trustmark.org.uk/). Accessed 24 December 2026.
-16.<a id="endnote-16"></a> **Get a new energy certificate — GOV.UK.** [https://www.gov.uk/get-new-energy-certificate](https://www.gov.uk/get-new-energy-certificate). Accessed 24 December 2026.
-17.<a id="endnote-17"></a> **Planning permission: air source heat pump — Planning Portal.** [https://www.planningportal.co.uk/permission/common-projects/heat-pumps/planning-permission-air-source-heat-pump](https://www.planningportal.co.uk/permission/common-projects/heat-pumps/planning-permission-air-source-heat-pump). Accessed 24 December 2026.
-18.<a id="endnote-18"></a> **Energy price cap unit rates and standing charges — Ofgem.** [https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges). Accessed 24 December 2026.
+1. <a id="endnote-1"></a> **How a heat pump works — International Energy Agency.** [https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works](https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works). Accessed 24 December 2026.
+2. <a id="endnote-2"></a> **Heat pumps: how they work, costs and savings — Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/](https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/). Accessed 24 December 2026.
+3. <a id="endnote-3"></a> **Electrification of Heat: summary reports and datasets — Energy Systems Catapult.** [https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/](https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/). Accessed 24 December 2026.
+4. <a id="endnote-4"></a> **Electrification of Heat: interim heat pump performance data analysis report — Energy Systems Catapult.** [https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf](https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf). Accessed 24 December 2026.
+5. <a id="endnote-5"></a> **Heat pumps — Energy Saving Trust.** [https://energysavingtrust.org.uk/energy-at-home/heat-pumps/](https://energysavingtrust.org.uk/energy-at-home/heat-pumps/). Accessed 24 December 2026.
+6. <a id="endnote-6"></a> **Does a heat pump work in a house with poor insulation? — International Energy Agency.** [https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation](https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation). Accessed 24 December 2026.
+7. <a id="endnote-7"></a> **MCS certified — MCS.** [https://mcscertified.com/](https://mcscertified.com/). Accessed 24 December 2026.
+8. <a id="endnote-8"></a> **Find an MCS certified installer — MCS.** [https://mcscertified.com/find-an-installer/](https://mcscertified.com/find-an-installer/). Accessed 24 December 2026.
+9. <a id="endnote-9"></a> **New permitted development rules in England: air source heat pump installations must now comply with MCS 020a — MCS.** [https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/](https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/). Accessed 24 December 2026.
+10. <a id="endnote-10"></a> **Air source [heat pump noise]({{ '/noise-and-planning/' | relative_url }}) emissions: planning guidance and regulations — GOV.UK.** [https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations](https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations). Accessed 24 December 2026.
+11. <a id="endnote-11"></a> **MCS 020a: noise assessment method for air source heat pumps — MCS.** [https://mcscertified.com/wp-content/uploads/2025/05/MCS-020-a-Issue-1.1-Final.pdf](https://mcscertified.com/wp-content/uploads/2025/05/MCS-020-a-Issue-1.1-Final.pdf). Accessed 24 December 2026.
+12. <a id="endnote-12"></a> **Apply for the Boiler Upgrade Scheme — GOV.UK.** [https://www.gov.uk/apply-boiler-upgrade-scheme](https://www.gov.uk/apply-boiler-upgrade-scheme). Accessed 24 December 2026.
+13. <a id="endnote-13"></a> **Boiler Upgrade Scheme: what you can get — GOV.UK.** [https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get](https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get). Accessed 24 December 2026.
+14. <a id="endnote-14"></a> **Boiler Upgrade Scheme guidance for property owners V5.2 — Ofgem.** [https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf](https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf). Accessed 24 December 2026.
+15. <a id="endnote-15"></a> **TrustMark: find a trusted tradesperson — TrustMark.** [https://www.trustmark.org.uk/](https://www.trustmark.org.uk/). Accessed 24 December 2026.
+16. <a id="endnote-16"></a> **Get a new energy certificate — GOV.UK.** [https://www.gov.uk/get-new-energy-certificate](https://www.gov.uk/get-new-energy-certificate). Accessed 24 December 2026.
+17. <a id="endnote-17"></a> **Planning permission: air source heat pump — Planning Portal.** [https://www.planningportal.co.uk/permission/common-projects/heat-pumps/planning-permission-air-source-heat-pump](https://www.planningportal.co.uk/permission/common-projects/heat-pumps/planning-permission-air-source-heat-pump). Accessed 24 December 2026.
+18. <a id="endnote-18"></a> **Energy price cap unit rates and standing charges — Ofgem.** [https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges). Accessed 24 December 2026.

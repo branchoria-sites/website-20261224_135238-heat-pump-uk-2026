@@ -13,8 +13,8 @@ description: Guide to sub-topic pages of choosing a heat pump for a typical UK h
   in 2026, covering Air vs ground source, The big picture and How reliable are heat
   pumps in cold weather, and what do... and more.
 breadcrumb_title: 'choosing a heat pump for a typical UK home in 2026: All Topics'
-date: '2026-12-25 05:25:12'
-last_modified_at: '2026-12-25 05:25:12'
+date: '2026-12-25 12:24:37'
+last_modified_at: '2026-12-25 12:24:37'
 media_optional: true
 layout: default
 is_topic_index: true

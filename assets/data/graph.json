@@ -1299,11 +1299,6 @@
   },
   {
    "source": "/how-reliable-are-heat-pumps-in-cold/",
-   "target": "/what-grants-and-financial-support/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/how-reliable-are-heat-pumps-in-cold/",
    "target": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
    "kind": "cites"
   },
@@ -1630,11 +1625,6 @@
   {
    "source": "/what-are-the-most-common-myths/",
    "target": "/what-are-the-key-terms-units/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/what-are-the-most-common-myths/",
-   "target": "/what-grants-and-financial-support/",
    "kind": "links_to"
   },
   {
@@ -2115,11 +2105,6 @@
   {
    "source": "/what-are-the-key-terms-units/",
    "target": "/how-heat-pumps-work/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/what-are-the-key-terms-units/",
-   "target": "/how-reliable-are-heat-pumps-in-cold/",
    "kind": "links_to"
   },
   {
@@ -3704,6 +3689,11 @@
   },
   {
    "source": "/maintenance-and-lifespan/",
+   "target": "/which-official-data-reports-and-consumer/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/maintenance-and-lifespan/",
    "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI",
    "kind": "cites"
   },
@@ -3964,6 +3954,11 @@
   },
   {
    "source": "/noise-and-planning/",
+   "target": "/costs-and-payback/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/noise-and-planning/",
    "target": "/how-heat-pumps-work/",
    "kind": "links_to"
   },
@@ -3990,6 +3985,11 @@
   {
    "source": "/noise-and-planning/",
    "target": "/what-are-the-most-common-myths/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/noise-and-planning/",
+   "target": "/what-grants-and-financial-support/",
    "kind": "links_to"
   },
   {
@@ -4935,6 +4935,11 @@
   {
    "source": "/installation-process/",
    "target": "/what-are-the-most-common-myths/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/installation-process/",
+   "target": "/what-grants-and-financial-support/",
    "kind": "links_to"
   },
   {

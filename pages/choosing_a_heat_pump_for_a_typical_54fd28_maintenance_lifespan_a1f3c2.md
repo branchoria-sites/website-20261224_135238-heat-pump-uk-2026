@@ -536,8 +536,8 @@ next_link:
   permalink: /noise-and-planning/
   short_title: Noise and planning
   heading_title: Heat pump noise, planning permission and permitted development in the UK
-date: '2026-12-25 05:26:02'
-last_modified_at: '2026-12-25 05:26:02'
+date: '2026-12-25 12:26:24'
+last_modified_at: '2026-12-25 12:26:24'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2-overview-social-620ccd711c.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2-overview.webp
@@ -559,6 +559,7 @@ role_data:
   - Clean or check filters. Some systems have indoor filters that should be checked and cleaned periodically; the installer should show you where they are and how often to check them.
   - Check for leaks and unusual noises. Dripping water indoors, ice build-up that does not clear, or new noises are reasons to call a technician.
   summary: 'A heat pump is a mechanical system with a compressor, fans, pumps, valves, controls and a refrigerant circuit, so it needs sensible commissioning, routine cleaning and periodic checking by a competent technician. The good news is that the maintenance burden is modest compared with a gas boiler: there is no combustion, no flue and no annual gas safety check, and the main tasks are filter and outdoor-unit cleaning…'
+  intro: 'A heat pump is a mechanical system with a compressor, fans, pumps, valves, controls and a refrigerant circuit, so it needs sensible commissioning, routine cleaning and periodic checking by a competent technician. The good news is that the maintenance burden is modest compared with a gas boiler: there is no combustion, no flue and no annual gas safety check, and the main tasks are filter and outdoor-unit cleaning…'
   heading: What are the common problems, maintenance needs and lifespan of a heat pump?
 source_count: 14
 decision_summary:
@@ -573,7 +574,7 @@ decision_summary:
   - A competent technician should service the system every one to two years; refrigerant work requires certification.
   - Lifespan depends on installation quality, maintenance and the compressor; treat manufacturer figures as indicative.
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 Related pages in this guide: [Installation process]({{ 'installation-process/' | relative_url }}), [Costs and payback]({{ 'costs-and-payback/' | relative_url }}), [Cold-weather reliability]({{ 'how-reliable-are-heat-pumps-in-cold/' | relative_url }}) and [Smart tariffs]({{ 'smart-tariffs-time-of-use-electricity/' | relative_url }}).
 
@@ -617,10 +618,10 @@ A heat pump has fewer user-serviceable parts than a boiler, but it is not mainte
 <h3>More in this section</h3>
 <ul>
 <li><a href="{{ '/how-heat-pumps-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How heat pumps work</span><span class="article-branch-link-heading">How does a heat pump work?</span></a></li>
-<li><a href="{{ '/costs-and-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Costs and payback</span><span class="article-branch-link-heading">How much does it cost to buy, install and run a heat pump in the UK in 2026?</span></a></li>
 <li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Is a heat pump suitable for an older or poorly insulated UK home?</span></a></li>
 <li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which suits a typical UK home?</span></a></li>
 <li><a href="{{ '/how-reliable-are-heat-pumps-in-cold/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How reliable are heat pumps in cold weather, and what do independent...</span><span class="article-branch-link-heading">How reliable are heat pumps in cold weather, and what do independent field trials show?</span></a></li>
+<li><a href="{{ '/which-official-data-reports-and-consumer/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which official data, reports and consumer sources underpin this guide?</span></a></li>
 </ul>
 </section>
 </div>
@@ -744,17 +745,17 @@ The main caveats are these: lifespan figures are design expectations rather than
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> **What it’s really like to have a heat pump — Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI). Accessed 24 December 2026.
-2.<a id="endnote-2"></a> **How to buy a heat pump — Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/how-to-buy-a-heat-pump-aPlrd8J12MM4](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/how-to-buy-a-heat-pump-aPlrd8J12MM4). Accessed 24 December 2026.
-3.<a id="endnote-3"></a> **Heat pumps — Energy Saving Trust.** [https://energysavingtrust.org.uk/energy-at-home/heat-pumps/](https://energysavingtrust.org.uk/energy-at-home/heat-pumps/). Accessed 24 December 2026.
-4.<a id="endnote-4"></a> **Electrification of Heat: summary reports and datasets — Energy Systems Catapult.** [https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/](https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/). Accessed 24 December 2026.
-5.<a id="endnote-5"></a> **Does a heat pump work in a house with poor insulation? — International Energy Agency.** [https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation](https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation). Accessed 24 December 2026.
-6.<a id="endnote-6"></a> **New permitted development rules in England: air source heat pump installations must now comply with MCS 020a — MCS.** [https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/](https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/). Accessed 24 December 2026.
-7.<a id="endnote-7"></a> **Can time-of-use tariffs make heat pumps cheaper to run? — Nesta.** [https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/](https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/). Accessed 24 December 2026.
-8.<a id="endnote-8"></a> **Find an MCS certified installer — MCS.** [https://mcscertified.com/find-an-installer/](https://mcscertified.com/find-an-installer/). Accessed 24 December 2026.
-9.<a id="endnote-9"></a> **Heat pumps: how they work, costs and savings — Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/](https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/). Accessed 24 December 2026.
-10.<a id="endnote-10"></a> **Air source [heat pump noise]({{ '/noise-and-planning/' | relative_url }}) emissions: planning guidance and regulations — GOV.UK.** [https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations](https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations). Accessed 24 December 2026.
-11.<a id="endnote-11"></a> **Energy price cap unit rates and standing charges — Ofgem.** [https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges). Accessed 24 December 2026.
-12.<a id="endnote-12"></a> **Boiler Upgrade Scheme guidance for property owners V5.2 — Ofgem.** [https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf](https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf). Accessed 24 December 2026.
-13.<a id="endnote-13"></a> **TrustMark: find a trusted tradesperson — TrustMark.** [https://www.trustmark.org.uk/](https://www.trustmark.org.uk/). Accessed 24 December 2026.
-14.<a id="endnote-14"></a> **Factcheck: What it really costs to heat a home in the UK with a heat pump — Carbon Brief.** [https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump](https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump). Accessed 24 December 2026.
+1. <a id="endnote-1"></a> **What it’s really like to have a heat pump — Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI). Accessed 24 December 2026.
+2. <a id="endnote-2"></a> **How to buy a heat pump — Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/how-to-buy-a-heat-pump-aPlrd8J12MM4](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/how-to-buy-a-heat-pump-aPlrd8J12MM4). Accessed 24 December 2026.
+3. <a id="endnote-3"></a> **Heat pumps — Energy Saving Trust.** [https://energysavingtrust.org.uk/energy-at-home/heat-pumps/](https://energysavingtrust.org.uk/energy-at-home/heat-pumps/). Accessed 24 December 2026.
+4. <a id="endnote-4"></a> **Electrification of Heat: summary reports and datasets — Energy Systems Catapult.** [https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/](https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/). Accessed 24 December 2026.
+5. <a id="endnote-5"></a> **Does a heat pump work in a house with poor insulation? — International Energy Agency.** [https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation](https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation). Accessed 24 December 2026.
+6. <a id="endnote-6"></a> **New permitted development rules in England: air source heat pump installations must now comply with MCS 020a — MCS.** [https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/](https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/). Accessed 24 December 2026.
+7. <a id="endnote-7"></a> **Can time-of-use tariffs make heat pumps cheaper to run? — Nesta.** [https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/](https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/). Accessed 24 December 2026.
+8. <a id="endnote-8"></a> **Find an MCS certified installer — MCS.** [https://mcscertified.com/find-an-installer/](https://mcscertified.com/find-an-installer/). Accessed 24 December 2026.
+9. <a id="endnote-9"></a> **Heat pumps: how they work, costs and savings — Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/](https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/). Accessed 24 December 2026.
+10. <a id="endnote-10"></a> **Air source [heat pump noise]({{ '/noise-and-planning/' | relative_url }}) emissions: planning guidance and regulations — GOV.UK.** [https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations](https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations). Accessed 24 December 2026.
+11. <a id="endnote-11"></a> **Energy price cap unit rates and standing charges — Ofgem.** [https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges). Accessed 24 December 2026.
+12. <a id="endnote-12"></a> **Boiler Upgrade Scheme guidance for property owners V5.2 — Ofgem.** [https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf](https://www.ofgem.gov.uk/sites/default/files/2026-11/Boiler-Upgrade-Scheme-Guidance-for-Property-Owners-V5.2.pdf). Accessed 24 December 2026.
+13. <a id="endnote-13"></a> **TrustMark: find a trusted tradesperson — TrustMark.** [https://www.trustmark.org.uk/](https://www.trustmark.org.uk/). Accessed 24 December 2026.
+14. <a id="endnote-14"></a> **Factcheck: What it really costs to heat a home in the UK with a heat pump — Carbon Brief.** [https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump](https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump). Accessed 24 December 2026.

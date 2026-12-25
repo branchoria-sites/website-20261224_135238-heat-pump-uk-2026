@@ -496,9 +496,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /choosing-a-heat-pump-for-a-typical-uk-home-in-2026/contents/
 up_link:
   basename: choosing_a_heat_pump_for_a_typical_54fd28
-  title: choosing a heat pump for a typical UK home in 2026
+  title: Choosing a Heat Pump for a Typical UK Home in 2026
   permalink: /choosing-a-heat-pump-for-a-typical-uk/
-  short_title: choosing a heat pump for a typical UK home in 2026
+  short_title: Choosing a Heat Pump for a Typical UK Home in 2026
   heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -536,8 +536,8 @@ next_link:
   permalink: /installation-process/
   short_title: Installation process
   heading_title: What does installation involve, how long does it take and what disruption should homeowners expect?
-date: '2026-12-25 05:26:08'
-last_modified_at: '2026-12-25 05:26:08'
+date: '2026-12-25 12:26:25'
+last_modified_at: '2026-12-25 12:26:25'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1-overview-social-2ea785a6de.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1-overview.webp
@@ -559,6 +559,7 @@ role_data:
   - Ask for the design flow temperature and radiator schedule. Emitters must deliver the required heat at the design flow temperature.
   - Ask how defrost cycles are managed and what backup heating is included. A clear answer is a sign of a considered design.
   summary: Heat pumps work in cold weather, but “works” and “works as efficiently as in mild weather” are different claims. A heat pump extracts heat from outdoor air or the ground and raises it to a temperature useful for radiators or hot water; even cold air contains usable thermal energy, but the temperature lift is larger when the outside air is colder, so efficiency falls and the unit must work harder. The practical…
+  intro: Heat pumps work in cold weather, but “works” and “works as efficiently as in mild weather” are different claims. A heat pump extracts heat from outdoor air or the ground and raises it to a temperature useful for radiators or hot water; even cold air contains usable thermal energy, but the temperature lift is larger when the outside air is colder, so efficiency falls and the unit must work harder. The practical…
   heading: How reliable are heat pumps in cold weather, and what do independent field trials show?
 source_count: 16
 decision_summary:
@@ -573,7 +574,7 @@ decision_summary:
   - Coldest-day performance depends on unit sizing, emitter output and defrost management.
   - Independent field trials are a better guide than manufacturer claims or single-household anecdotes.
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 Related pages in this guide: [How heat pumps work]({{ 'how-heat-pumps-work/' | relative_url }}), [Maintenance and lifespan]({{ 'maintenance-and-lifespan/' | relative_url }}) and [FAQ]({{ 'what-are-the-most-common-myths/' | relative_url }}).
 
@@ -596,7 +597,6 @@ Manufacturers and suppliers describe [air source]({{ 'air-source-vs-ground-sourc
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/BRP5DRpLtjw" title="UK Solar Grants 2026: Free Solar, Batteries &amp; Heat Pump Funding Explained" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=BRP5DRpLtjw" target="_blank" rel="noopener noreferrer">UK Solar Grants 2026: Free Solar, Batteries &amp; Heat Pump Funding Explained</a></p><p class="youtube-embed-meta">Channel: CRG Direct Solar</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=BRP5DRpLtjw" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=BRP5DRpLtjw">Open on YouTube</a></p></div></div></div>
 
 ## What independent field trials show {#what-independent-field-trials-show}
 
@@ -613,9 +613,9 @@ The most substantial UK evidence comes from the Electrification of Heat demonstr
 <h3>More in this section</h3>
 <ul>
 <li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Is a heat pump suitable for an older or poorly insulated UK home?</span></a></li>
-<li><a href="{{ '/what-grants-and-financial-support/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants and support</span><span class="article-branch-link-heading">What grants and financial support are available for heat pumps in the UK in 2026?</span></a></li>
-<li><a href="{{ '/what-are-the-most-common-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">What are the most common myths and questions about heat pumps? | UK</span><span class="article-branch-link-heading">What are the most common myths and questions about heat pumps?</span></a></li>
 <li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which suits a typical UK home?</span></a></li>
+<li><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Choosing a Heat Pump for a Typical UK Home in 2026</span></a></li>
+<li><a href="{{ '/what-are-the-most-common-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">What are the most common myths and questions about heat pumps? | UK</span><span class="article-branch-link-heading">What are the most common myths and questions about heat pumps?</span></a></li>
 <li><a href="{{ '/how-heat-pumps-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How heat pumps work</span><span class="article-branch-link-heading">How does a heat pump work?</span></a></li>
 </ul>
 </section>
@@ -630,7 +630,6 @@ Academic reviews add context. A review of the role of heat pumps in decarbonisin
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/fGH7l8r3vKo" title="UK Warm Homes Plan Explained: Heat Pump Costs, Grants &amp; Real Savings in 2026" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=fGH7l8r3vKo" target="_blank" rel="noopener noreferrer">UK Warm Homes Plan Explained: Heat Pump Costs, Grants &amp; Real Savings in 2026</a></p><p class="youtube-embed-meta">Channel: Heat Geek</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=fGH7l8r3vKo" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=fGH7l8r3vKo">Open on YouTube</a></p></div></div></div>
 
 ## What drives cold-weather performance {#what-drives-cold-weather-performance}
 
@@ -745,23 +744,22 @@ The main caveats are these: field-trial averages are not predictions for your ho
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/12q_jUcgfoY" title="Warm Homes Loan Scheme Explained (up to £20k for a Heat Pump, from 2026)" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=12q_jUcgfoY" target="_blank" rel="noopener noreferrer">Warm Homes Loan Scheme Explained (up to £20k for a Heat Pump, from 2026)</a></p><p class="youtube-embed-meta">Channel: DiscreteHeat</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=12q_jUcgfoY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=12q_jUcgfoY">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> **How a heat pump works — International Energy Agency.** [https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works](https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works). Accessed 24 December 2026.
-2.<a id="endnote-2"></a> **Heat pumps: how they work, costs and savings — Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/](https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/). Accessed 24 December 2026.
-3.<a id="endnote-3"></a> **Electrification of Heat: summary reports and datasets — Energy Systems Catapult.** [https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/](https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/). Accessed 24 December 2026.
-4.<a id="endnote-4"></a> **Electrification of Heat: interim heat pump performance data analysis report — Energy Systems Catapult.** [https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf](https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf). Accessed 24 December 2026.
-5.<a id="endnote-5"></a> **What are air source heat pumps and how do they work? — British Gas.** [https://www.britishgas.co.uk/heating/guides/air-source-heat-pumps-explained.html](https://www.britishgas.co.uk/heating/guides/air-source-heat-pumps-explained.html). Accessed 24 December 2026.
-6.<a id="endnote-6"></a> **An in-depth guide to how a heat pump works — Daikin UK.** [https://www.daikin.co.uk/en\_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html](https://www.daikin.co.uk/en_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html). Accessed 24 December 2026.
-7.<a id="endnote-7"></a> **Review of the Role of Heat Pumps in Decarbonization of the Building Sector — Energies.** [https://www.mdpi.com/1996-1073/18/13/3255](https://www.mdpi.com/1996-1073/18/13/3255). Accessed 24 December 2026.
-8.<a id="endnote-8"></a> **Ground Source Heat Pumps in Buildings Revisited and Prospects — Energies.** [https://www.mdpi.com/1996-1073/17/13/3329](https://www.mdpi.com/1996-1073/17/13/3329). Accessed 24 December 2026.
-9.<a id="endnote-9"></a> **National Deployment of Domestic Geothermal Heat Pump Technology: Observations on the UK Experience 1995–2013 — Energies.** [https://www.mdpi.com/1996-1073/7/8/5460](https://www.mdpi.com/1996-1073/7/8/5460). Accessed 24 December 2026.
-10.<a id="endnote-10"></a> **Does a heat pump work in a house with poor insulation? — International Energy Agency.** [https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation](https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation). Accessed 24 December 2026.
-11.<a id="endnote-11"></a> **Heat pumps — Energy Saving Trust.** [https://energysavingtrust.org.uk/energy-at-home/heat-pumps/](https://energysavingtrust.org.uk/energy-at-home/heat-pumps/). Accessed 24 December 2026.
-12.<a id="endnote-12"></a> **What it’s really like to have a heat pump — Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI). Accessed 24 December 2026.
-13.<a id="endnote-13"></a> **New permitted development rules in England: air source heat pump installations must now comply with MCS 020a — MCS.** [https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/](https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/). Accessed 24 December 2026.
-14.<a id="endnote-14"></a> **Air source [heat pump noise]({{ '/noise-and-planning/' | relative_url }}) emissions: planning guidance and regulations — GOV.UK.** [https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations](https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations). Accessed 24 December 2026.
-15.<a id="endnote-15"></a> **Energy price cap unit rates and standing charges — Ofgem.** [https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges). Accessed 24 December 2026.
-16.<a id="endnote-16"></a> **Can time-of-use tariffs make heat pumps cheaper to run? — Nesta.** [https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/](https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/). Accessed 24 December 2026.
+1. <a id="endnote-1"></a> **How a heat pump works — International Energy Agency.** [https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works](https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works). Accessed 24 December 2026.
+2. <a id="endnote-2"></a> **Heat pumps: how they work, costs and savings — Energy Saving Trust.** [https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/](https://energysavingtrust.org.uk/advice/in-depth-guide-to-heat-pumps/). Accessed 24 December 2026.
+3. <a id="endnote-3"></a> **Electrification of Heat: summary reports and datasets — Energy Systems Catapult.** [https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/](https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/). Accessed 24 December 2026.
+4. <a id="endnote-4"></a> **Electrification of Heat: interim heat pump performance data analysis report — Energy Systems Catapult.** [https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf](https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report.pdf). Accessed 24 December 2026.
+5. <a id="endnote-5"></a> **What are air source heat pumps and how do they work? — British Gas.** [https://www.britishgas.co.uk/heating/guides/air-source-heat-pumps-explained.html](https://www.britishgas.co.uk/heating/guides/air-source-heat-pumps-explained.html). Accessed 24 December 2026.
+6. <a id="endnote-6"></a> **An in-depth guide to how a heat pump works — Daikin UK.** [https://www.daikin.co.uk/en\_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html](https://www.daikin.co.uk/en_gb/residential/inspiration/articles/how-does-a-heat-pump-work.html). Accessed 24 December 2026.
+7. <a id="endnote-7"></a> **Review of the Role of Heat Pumps in Decarbonization of the Building Sector — Energies.** [https://www.mdpi.com/1996-1073/18/13/3255](https://www.mdpi.com/1996-1073/18/13/3255). Accessed 24 December 2026.
+8. <a id="endnote-8"></a> **Ground Source Heat Pumps in Buildings Revisited and Prospects — Energies.** [https://www.mdpi.com/1996-1073/17/13/3329](https://www.mdpi.com/1996-1073/17/13/3329). Accessed 24 December 2026.
+9. <a id="endnote-9"></a> **National Deployment of Domestic Geothermal Heat Pump Technology: Observations on the UK Experience 1995–2013 — Energies.** [https://www.mdpi.com/1996-1073/7/8/5460](https://www.mdpi.com/1996-1073/7/8/5460). Accessed 24 December 2026.
+10. <a id="endnote-10"></a> **Does a heat pump work in a house with poor insulation? — International Energy Agency.** [https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation](https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation). Accessed 24 December 2026.
+11. <a id="endnote-11"></a> **Heat pumps — Energy Saving Trust.** [https://energysavingtrust.org.uk/energy-at-home/heat-pumps/](https://energysavingtrust.org.uk/energy-at-home/heat-pumps/). Accessed 24 December 2026.
+12. <a id="endnote-12"></a> **What it’s really like to have a heat pump — Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI). Accessed 24 December 2026.
+13. <a id="endnote-13"></a> **New permitted development rules in England: air source heat pump installations must now comply with MCS 020a — MCS.** [https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/](https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/). Accessed 24 December 2026.
+14. <a id="endnote-14"></a> **Air source [heat pump noise]({{ '/noise-and-planning/' | relative_url }}) emissions: planning guidance and regulations — GOV.UK.** [https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations](https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations). Accessed 24 December 2026.
+15. <a id="endnote-15"></a> **Energy price cap unit rates and standing charges — Ofgem.** [https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges). Accessed 24 December 2026.
+16. <a id="endnote-16"></a> **Can time-of-use tariffs make heat pumps cheaper to run? — Nesta.** [https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/](https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/). Accessed 24 December 2026.

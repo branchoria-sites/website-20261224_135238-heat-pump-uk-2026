@@ -496,9 +496,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /choosing-a-heat-pump-for-a-typical-uk-home-in-2026/contents/
 up_link:
   basename: choosing_a_heat_pump_for_a_typical_54fd28
-  title: Choosing a Heat Pump for a Typical UK Home in 2026
+  title: choosing a heat pump for a typical UK home in 2026
   permalink: /choosing-a-heat-pump-for-a-typical-uk/
-  short_title: Choosing a Heat Pump for a Typical UK Home in 2026
+  short_title: choosing a heat pump for a typical UK home in 2026
   heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -539,8 +539,8 @@ next_link:
   permalink: /smart-tariffs-time-of-use-electricity/
   short_title: Smart tariffs, time of use electricity and heat pump running costs
   heading_title: Smart tariffs, time of use electricity and heat pump running costs
-date: '2026-12-25 05:26:24'
-last_modified_at: '2026-12-25 05:26:24'
+date: '2026-12-25 12:26:44'
+last_modified_at: '2026-12-25 12:26:44'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5-overview-social-a4893cade3.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5-overview.webp
@@ -560,6 +560,7 @@ role_data:
   - Noise. The installation must comply with the MCS 020a noise limit of 37 dB LAeq over five minutes at the nearest noise-sensitive receptor.
   - Other constraints. Listed buildings, conservation areas and flats may not benefit from permitted development, and separate rules may apply to ground source systems.
   summary: Air source heat pumps need an outdoor unit, and that unit makes some noise. The good news for most homeowners is that air source heat pumps are usually permitted development in England, provided they meet the conditions — including a noise limit that has been tightened since May 2025. The practical questions are where the unit can go, how close it can be to neighbours’ windows and gardens, how the noise is assessed…
+  intro: Air source heat pumps need an outdoor unit, and that unit makes some noise. The good news for most homeowners is that air source heat pumps are usually permitted development in England, provided they meet the conditions — including a noise limit that has been tightened since May 2025. The practical questions are where the unit can go, how close it can be to neighbours’ windows and gardens, how the noise is assessed…
   heading: Heat pump noise, planning permission and permitted development in the UK
 source_count: 10
 decision_summary:
@@ -574,7 +575,7 @@ decision_summary:
   - Siting conditions cover placement, airflow space and the number of units.
   - Listed buildings, conservation areas and flats may need a planning application.
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 Related pages in this guide: [Installation process]({{ 'installation-process/' | relative_url }}), [Maintenance and lifespan]({{ 'maintenance-and-lifespan/' | relative_url }}), [FAQ]({{ 'what-are-the-most-common-myths/' | relative_url }}) and [Glossary]({{ 'what-are-the-key-terms-units/' | relative_url }}).
 
@@ -611,10 +612,10 @@ The Planning Portal guidance sets out the conditions for air source heat pumps i
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which suits a typical UK home?</span></a></li>
 <li><a href="{{ '/what-are-the-key-terms-units/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">What are the key terms, units and standards homeowners should...</span><span class="article-branch-link-heading">What are the key terms, units and standards homeowners should understand?</span></a></li>
 <li><a href="{{ '/installation-process/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Installation process</span><span class="article-branch-link-heading">What does installation involve, how long does it take and what disruption should homeowners expect?</span></a></li>
-<li><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Choosing a Heat Pump for a Typical UK Home in 2026</span></a></li>
+<li><a href="{{ '/what-grants-and-financial-support/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants and support</span><span class="article-branch-link-heading">What grants and financial support are available for heat pumps in the UK in 2026?</span></a></li>
+<li><a href="{{ '/costs-and-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Costs and payback</span><span class="article-branch-link-heading">How much does it cost to buy, install and run a heat pump in the UK in 2026?</span></a></li>
 <li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Is a heat pump suitable for an older or poorly insulated UK home?</span></a></li>
 </ul>
 </section>
@@ -736,13 +737,13 @@ The main caveats are these: permitted development rules and noise guidance can c
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> **New permitted development rules in England: air source heat pump installations must now comply with MCS 020a — MCS.** [https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/](https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/). Accessed 24 December 2026.
-2.<a id="endnote-2"></a> **Air source heat pump noise emissions: planning guidance and regulations — GOV.UK.** [https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations](https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations). Accessed 24 December 2026.
-3.<a id="endnote-3"></a> **Planning permission: air source heat pump — Planning Portal.** [https://www.planningportal.co.uk/permission/common-projects/heat-pumps/planning-permission-air-source-heat-pump](https://www.planningportal.co.uk/permission/common-projects/heat-pumps/planning-permission-air-source-heat-pump). Accessed 24 December 2026.
-4.<a id="endnote-4"></a> **What it’s really like to have [a heat pump]({{ '/suitability-for-older-homes/' | relative_url }}) — Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI). Accessed 24 December 2026.
-5.<a id="endnote-5"></a> **MCS 020a: noise assessment method for air source heat pumps — MCS.** [https://mcscertified.com/wp-content/uploads/2025/05/MCS-020-a-Issue-1.1-Final.pdf](https://mcscertified.com/wp-content/uploads/2025/05/MCS-020-a-Issue-1.1-Final.pdf). Accessed 24 December 2026.
-6.<a id="endnote-6"></a> **MCS certified — MCS.** [https://mcscertified.com/](https://mcscertified.com/). Accessed 24 December 2026.
-7.<a id="endnote-7"></a> **Using air-to-air heat pumps for air conditioning — Which?.** [https://www.which.co.uk/news/article/how-a-heat-pump-can-cool-your-home-a7Ww66u1hLZW](https://www.which.co.uk/news/article/how-a-heat-pump-can-cool-your-home-a7Ww66u1hLZW). Accessed 24 December 2026.
-8.<a id="endnote-8"></a> **Find an MCS certified installer — MCS.** [https://mcscertified.com/find-an-installer/](https://mcscertified.com/find-an-installer/). Accessed 24 December 2026.
-9.<a id="endnote-9"></a> **Heat pumps — Energy Saving Trust.** [https://energysavingtrust.org.uk/energy-at-home/heat-pumps/](https://energysavingtrust.org.uk/energy-at-home/heat-pumps/). Accessed 24 December 2026.
-10.<a id="endnote-10"></a> **How to buy a heat pump — Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/how-to-buy-a-heat-pump-aPlrd8J12MM4](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/how-to-buy-a-heat-pump-aPlrd8J12MM4). Accessed 24 December 2026.
+1. <a id="endnote-1"></a> **New permitted development rules in England: air source heat pump installations must now comply with MCS 020a — MCS.** [https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/](https://mcscertified.com/new-permitted-development-rules-in-england-air-source-heat-pump-installations-must-now-comply-with-mcs-020-a/). Accessed 24 December 2026.
+2. <a id="endnote-2"></a> **Air source heat pump noise emissions: planning guidance and regulations — GOV.UK.** [https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations](https://www.gov.uk/government/publications/air-source-heat-pump-noise-emissions-planning-guidance-and-regulations). Accessed 24 December 2026.
+3. <a id="endnote-3"></a> **Planning permission: air source heat pump — Planning Portal.** [https://www.planningportal.co.uk/permission/common-projects/heat-pumps/planning-permission-air-source-heat-pump](https://www.planningportal.co.uk/permission/common-projects/heat-pumps/planning-permission-air-source-heat-pump). Accessed 24 December 2026.
+4. <a id="endnote-4"></a> **What it’s really like to have [a heat pump]({{ '/suitability-for-older-homes/' | relative_url }}) — Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI). Accessed 24 December 2026.
+5. <a id="endnote-5"></a> **MCS 020a: noise assessment method for air source heat pumps — MCS.** [https://mcscertified.com/wp-content/uploads/2025/05/MCS-020-a-Issue-1.1-Final.pdf](https://mcscertified.com/wp-content/uploads/2025/05/MCS-020-a-Issue-1.1-Final.pdf). Accessed 24 December 2026.
+6. <a id="endnote-6"></a> **MCS certified — MCS.** [https://mcscertified.com/](https://mcscertified.com/). Accessed 24 December 2026.
+7. <a id="endnote-7"></a> **Using air-to-air heat pumps for air conditioning — Which?.** [https://www.which.co.uk/news/article/how-a-heat-pump-can-cool-your-home-a7Ww66u1hLZW](https://www.which.co.uk/news/article/how-a-heat-pump-can-cool-your-home-a7Ww66u1hLZW). Accessed 24 December 2026.
+8. <a id="endnote-8"></a> **Find an MCS certified installer — MCS.** [https://mcscertified.com/find-an-installer/](https://mcscertified.com/find-an-installer/). Accessed 24 December 2026.
+9. <a id="endnote-9"></a> **Heat pumps — Energy Saving Trust.** [https://energysavingtrust.org.uk/energy-at-home/heat-pumps/](https://energysavingtrust.org.uk/energy-at-home/heat-pumps/). Accessed 24 December 2026.
+10. <a id="endnote-10"></a> **How to buy a heat pump — Which?.** [https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/how-to-buy-a-heat-pump-aPlrd8J12MM4](https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/how-to-buy-a-heat-pump-aPlrd8J12MM4). Accessed 24 December 2026.
