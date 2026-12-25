@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T03:54:37.320915Z",
+  "generated_at_utc": "2026-12-25T05:28:17.693146Z",
   "report_schema_version": 1,
   "summary": {
     "total_pages_with_permalink": 16,
@@ -145,12 +145,6 @@
     ],
     "top_related_report_targets": [
       {
-        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1",
-        "title": "How reliable are heat pumps in cold weather, and what do independent field trials show?",
-        "permalink": "/how-reliable-are-heat-pumps-in-cold/",
-        "related_panel_inbound_count": 12
-      },
-      {
         "basename": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
         "title": "Suitability for older homes",
         "permalink": "/suitability-for-older-homes/",
@@ -160,13 +154,25 @@
         "basename": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
         "title": "Air vs ground source",
         "permalink": "/air-source-vs-ground-source-heat-pumps/",
-        "related_panel_inbound_count": 10
+        "related_panel_inbound_count": 11
+      },
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1",
+        "title": "How reliable are heat pumps in cold weather, and what do independent field trials show?",
+        "permalink": "/how-reliable-are-heat-pumps-in-cold/",
+        "related_panel_inbound_count": 11
       },
       {
         "basename": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4",
         "title": "What are the most common myths and questions about heat pumps?",
         "permalink": "/what-are-the-most-common-myths/",
-        "related_panel_inbound_count": 8
+        "related_panel_inbound_count": 7
+      },
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "title": "How heat pumps work",
+        "permalink": "/how-heat-pumps-work/",
+        "related_panel_inbound_count": 7
       },
       {
         "basename": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3",
@@ -175,21 +181,15 @@
         "related_panel_inbound_count": 6
       },
       {
-        "basename": "choosing_a_heat_pump_for_a_typical_54fd28",
-        "title": "Choosing a Heat Pump for a Typical UK Home in 2026",
-        "permalink": "/choosing-a-heat-pump-for-a-typical-uk/",
-        "related_panel_inbound_count": 5
-      },
-      {
-        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
-        "title": "How heat pumps work",
-        "permalink": "/how-heat-pumps-work/",
-        "related_panel_inbound_count": 5
-      },
-      {
         "basename": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6",
         "title": "Smart tariffs, time of use electricity and heat pump running costs",
         "permalink": "/smart-tariffs-time-of-use-electricity/",
+        "related_panel_inbound_count": 5
+      },
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "title": "Choosing a Heat Pump for a Typical UK Home in 2026",
+        "permalink": "/choosing-a-heat-pump-for-a-typical-uk/",
         "related_panel_inbound_count": 4
       },
       {
@@ -205,12 +205,6 @@
         "related_panel_inbound_count": 3
       },
       {
-        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2",
-        "title": "What are the key terms, units and standards homeowners should understand?",
-        "permalink": "/what-are-the-key-terms-units/",
-        "related_panel_inbound_count": 2
-      },
-      {
         "basename": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2",
         "title": "Maintenance and lifespan",
         "permalink": "/maintenance-and-lifespan/",
@@ -221,6 +215,12 @@
         "title": "Installation process",
         "permalink": "/installation-process/",
         "related_panel_inbound_count": 2
+      },
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2",
+        "title": "What are the key terms, units and standards homeowners should understand?",
+        "permalink": "/what-are-the-key-terms-units/",
+        "related_panel_inbound_count": 1
       }
     ],
     "unresolved_inline_internal_targets": [],
@@ -1892,12 +1892,6 @@
       },
       {
         "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
-        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
         "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
         "type": "related_report",
         "cross_root": false
@@ -1917,6 +1911,18 @@
       {
         "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
         "to": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
         "type": "related_report",
         "cross_root": false
       },
@@ -1941,12 +1947,6 @@
       {
         "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
         "to": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
-        "to": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2",
         "type": "related_report",
         "cross_root": false
       },
@@ -1988,12 +1988,6 @@
       },
       {
         "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
-        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
         "to": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1",
         "type": "related_report",
         "cross_root": false
@@ -2011,8 +2005,20 @@
         "cross_root": false
       },
       {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
         "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
         "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
         "type": "related_report",
         "cross_root": false
       },
@@ -2031,12 +2037,6 @@
       {
         "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
         "to": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
-        "to": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4",
         "type": "related_report",
         "cross_root": false
       },
@@ -2078,12 +2078,6 @@
       },
       {
         "from": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1",
-        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1",
         "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
         "type": "related_report",
         "cross_root": false
@@ -2101,6 +2095,12 @@
         "cross_root": false
       },
       {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
         "from": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2",
         "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
         "type": "related_report",
@@ -2114,6 +2114,12 @@
       },
       {
         "from": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2",
         "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
         "type": "related_report",
         "cross_root": false
@@ -2121,12 +2127,6 @@
       {
         "from": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2",
         "to": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2",
-        "to": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4",
         "type": "related_report",
         "cross_root": false
       },
@@ -2174,12 +2174,6 @@
       },
       {
         "from": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4",
-        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4",
         "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
         "type": "related_report",
         "cross_root": false
@@ -2187,6 +2181,12 @@
       {
         "from": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4",
         "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
         "type": "related_report",
         "cross_root": false
       },
@@ -2210,13 +2210,13 @@
       },
       {
         "from": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5",
-        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5",
-        "to": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
         "type": "related_report",
         "cross_root": false
       },
@@ -2276,7 +2276,7 @@
       },
       {
         "from": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7",
-        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
         "type": "related_report",
         "cross_root": false
       }

@@ -496,9 +496,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /choosing-a-heat-pump-for-a-typical-uk-home-in-2026/contents/
 up_link:
   basename: choosing_a_heat_pump_for_a_typical_54fd28
-  title: choosing a heat pump for a typical UK home in 2026
+  title: Choosing a Heat Pump for a Typical UK Home in 2026
   permalink: /choosing-a-heat-pump-for-a-typical-uk/
-  short_title: choosing a heat pump for a typical UK home in 2026
+  short_title: Choosing a Heat Pump for a Typical UK Home in 2026
   heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -539,8 +539,8 @@ next_link:
   permalink: /smart-tariffs-time-of-use-electricity/
   short_title: Smart tariffs, time of use electricity and heat pump running costs
   heading_title: Smart tariffs, time of use electricity and heat pump running costs
-date: '2026-12-25 03:52:40'
-last_modified_at: '2026-12-25 03:52:40'
+date: '2026-12-25 05:26:24'
+last_modified_at: '2026-12-25 05:26:24'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5-overview-social-a4893cade3.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5-overview.webp
@@ -560,7 +560,7 @@ role_data:
   - Noise. The installation must comply with the MCS 020a noise limit of 37 dB LAeq over five minutes at the nearest noise-sensitive receptor.
   - Other constraints. Listed buildings, conservation areas and flats may not benefit from permitted development, and separate rules may apply to ground source systems.
   summary: Air source heat pumps need an outdoor unit, and that unit makes some noise. The good news for most homeowners is that air source heat pumps are usually permitted development in England, provided they meet the conditions — including a noise limit that has been tightened since May 2025. The practical questions are where the unit can go, how close it can be to neighbours’ windows and gardens, how the noise is assessed…
-  heading: Choosing A Heat Pump For A Typical Noise Planning
+  heading: Heat pump noise, planning permission and permitted development in the UK
 source_count: 10
 decision_summary:
   verdict: Air source heat pumps are usually permitted development in England if they meet the siting conditions and the MCS 020a noise limit of 37 dB LAeq over five minutes at the nearest noise-sensitive receptor.
@@ -614,8 +614,8 @@ The Planning Portal guidance sets out the conditions for air source heat pumps i
 <li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which suits a typical UK home?</span></a></li>
 <li><a href="{{ '/what-are-the-key-terms-units/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">What are the key terms, units and standards homeowners should...</span><span class="article-branch-link-heading">What are the key terms, units and standards homeowners should understand?</span></a></li>
 <li><a href="{{ '/installation-process/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Installation process</span><span class="article-branch-link-heading">What does installation involve, how long does it take and what disruption should homeowners expect?</span></a></li>
+<li><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Choosing a Heat Pump for a Typical UK Home in 2026</span></a></li>
 <li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Is a heat pump suitable for an older or poorly insulated UK home?</span></a></li>
-<li><a href="{{ '/how-reliable-are-heat-pumps-in-cold/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How reliable are heat pumps in cold weather, and what do independent...</span><span class="article-branch-link-heading">How reliable are heat pumps in cold weather, and what do independent field trials show?</span></a></li>
 </ul>
 </section>
 </div>
@@ -632,7 +632,6 @@ The noise limit is the condition most likely to affect a typical installation, b
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/BRP5DRpLtjw" title="UK Solar Grants 2026: Free Solar, Batteries &amp; Heat Pump Funding Explained" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=BRP5DRpLtjw" target="_blank" rel="noopener noreferrer">UK Solar Grants 2026: Free Solar, Batteries &amp; Heat Pump Funding Explained</a></p><p class="youtube-embed-meta">Channel: CRG Direct Solar</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=BRP5DRpLtjw" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=BRP5DRpLtjw">Open on YouTube</a></p></div></div></div>
 
 ## How the MCS 020a noise assessment works {#how-the-mcs-020a-noise-assessment-works}
 
@@ -654,7 +653,6 @@ Ground source heat pumps are usually a different planning question because the g
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/fGH7l8r3vKo" title="UK Warm Homes Plan Explained: Heat Pump Costs, Grants &amp; Real Savings in 2026" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=fGH7l8r3vKo" target="_blank" rel="noopener noreferrer">UK Warm Homes Plan Explained: Heat Pump Costs, Grants &amp; Real Savings in 2026</a></p><p class="youtube-embed-meta">Channel: Heat Geek</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=fGH7l8r3vKo" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=fGH7l8r3vKo">Open on YouTube</a></p></div></div></div>
 
 ## What varies by household or case {#what-varies-by-household-or-case}
 
@@ -668,7 +666,6 @@ Ground source heat pumps are usually a different planning question because the g
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/12q_jUcgfoY" title="Warm Homes Loan Scheme Explained (up to £20k for a Heat Pump, from 2026)" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=12q_jUcgfoY" target="_blank" rel="noopener noreferrer">Warm Homes Loan Scheme Explained (up to £20k for a Heat Pump, from 2026)</a></p><p class="youtube-embed-meta">Channel: DiscreteHeat</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=12q_jUcgfoY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=12q_jUcgfoY">Open on YouTube</a></p></div></div></div>
 
 ## Practical next steps and caveats {#practical-next-steps-and-caveats}
 

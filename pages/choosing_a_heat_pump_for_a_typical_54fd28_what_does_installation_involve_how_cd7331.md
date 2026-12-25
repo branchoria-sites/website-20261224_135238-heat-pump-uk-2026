@@ -497,9 +497,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /choosing-a-heat-pump-for-a-typical-uk-home-in-2026/contents/
 up_link:
   basename: choosing_a_heat_pump_for_a_typical_54fd28
-  title: choosing a heat pump for a typical UK home in 2026
+  title: Choosing a Heat Pump for a Typical UK Home in 2026
   permalink: /choosing-a-heat-pump-for-a-typical-uk/
-  short_title: choosing a heat pump for a typical UK home in 2026
+  short_title: Choosing a Heat Pump for a Typical UK Home in 2026
   heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -540,8 +540,8 @@ next_link:
   permalink: /maintenance-and-lifespan/
   short_title: Maintenance and lifespan
   heading_title: What are the common problems, maintenance needs and lifespan of a heat pump?
-date: '2026-12-25 03:51:55'
-last_modified_at: '2026-12-25 03:51:55'
+date: '2026-12-25 05:25:55'
+last_modified_at: '2026-12-25 05:25:55'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331-overview-social-c501357595.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331-overview.webp
@@ -561,7 +561,7 @@ role_data:
   - Electrical upgrades. A marginal supply or a packed consumer unit can add a discrete task and a discrete wait.
   - Ground source civil works. Ground source systems need buried pipework and more outdoor space, and their setup and installation requirements differ from air source systems.
   summary: 'Installing a heat pump in a typical UK home is a bigger job than swapping one boiler for another, but it is a defined sequence rather than an open-ended building project. In outline: an installer surveys the property, calculates heat loss, designs the system, positions an outdoor unit, fits or adapts the heat pump indoors, checks or replaces radiators, adds or reconfigures a hot-water cylinder, makes electrical and…'
-  heading: Choosing A Heat Pump For A Typical What Does Installation Involve How
+  heading: What does installation involve, how long does it take and what disruption should homeowners expect?
 source_count: 19
 decision_summary:
   verdict: Heat pump installation is a design job before it is a building job; the survey and system design determine most of the disruption and the outcome.
@@ -615,10 +615,10 @@ A 2026 installer checklist describes what an installer is actually checking: ins
 <h3>More in this section</h3>
 <ul>
 <li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which suits a typical UK home?</span></a></li>
+<li><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Choosing a Heat Pump for a Typical UK Home in 2026</span></a></li>
 <li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Is a heat pump suitable for an older or poorly insulated UK home?</span></a></li>
 <li><a href="{{ '/how-reliable-are-heat-pumps-in-cold/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How reliable are heat pumps in cold weather, and what do independent...</span><span class="article-branch-link-heading">How reliable are heat pumps in cold weather, and what do independent field trials show?</span></a></li>
 <li><a href="{{ '/which-official-data-reports-and-consumer/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which official data, reports and consumer sources underpin this guide?</span></a></li>
-<li><a href="{{ '/what-are-the-most-common-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">What are the most common myths and questions about heat pumps? | UK</span><span class="article-branch-link-heading">What are the most common myths and questions about heat pumps?</span></a></li>
 </ul>
 </section>
 </div>
@@ -655,7 +655,6 @@ What the evidence does **not** support is a confident claim that “a typical in
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/BRP5DRpLtjw" title="UK Solar Grants 2026: Free Solar, Batteries &amp; Heat Pump Funding Explained" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=BRP5DRpLtjw" target="_blank" rel="noopener noreferrer">UK Solar Grants 2026: Free Solar, Batteries &amp; Heat Pump Funding Explained</a></p><p class="youtube-embed-meta">Channel: CRG Direct Solar</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=BRP5DRpLtjw" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=BRP5DRpLtjw">Open on YouTube</a></p></div></div></div>
 
 ## What varies by household or case {#what-varies-by-household-or-case}
 
@@ -669,7 +668,6 @@ What the evidence does **not** support is a confident claim that “a typical in
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/12q_jUcgfoY" title="Warm Homes Loan Scheme Explained (up to £20k for a Heat Pump, from 2026)" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=12q_jUcgfoY" target="_blank" rel="noopener noreferrer">Warm Homes Loan Scheme Explained (up to £20k for a Heat Pump, from 2026)</a></p><p class="youtube-embed-meta">Channel: DiscreteHeat</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=12q_jUcgfoY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=12q_jUcgfoY">Open on YouTube</a></p></div></div></div>
 
 ## Practical next steps and caveats {#practical-next-steps-and-caveats}
 
@@ -743,7 +741,6 @@ The realistic expectation is this: a straightforward air source installation wit
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/fGH7l8r3vKo" title="UK Warm Homes Plan Explained: Heat Pump Costs, Grants &amp; Real Savings in 2026" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=fGH7l8r3vKo" target="_blank" rel="noopener noreferrer">UK Warm Homes Plan Explained: Heat Pump Costs, Grants &amp; Real Savings in 2026</a></p><p class="youtube-embed-meta">Channel: Heat Geek</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=fGH7l8r3vKo" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=fGH7l8r3vKo">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 

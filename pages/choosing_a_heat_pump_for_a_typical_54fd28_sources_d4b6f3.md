@@ -536,8 +536,8 @@ prev_link:
   permalink: /what-are-the-most-common-myths/
   short_title: What are the most common myths and questions about heat pumps? | UK
   heading_title: What are the most common myths and questions about heat pumps?
-date: '2026-12-25 03:52:24'
-last_modified_at: '2026-12-25 03:52:24'
+date: '2026-12-25 05:26:17'
+last_modified_at: '2026-12-25 05:26:17'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3-overview-social-ffe21ab273.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3-overview.webp
@@ -552,7 +552,7 @@ archetype: consumer_research
 page_role: overview
 role_data:
   summary: This guide is built from official statistics and scheme rules, independent field trials, peer-reviewed research, consumer-testing organisations and standards bodies. This page sets out which sources underpin the guide, what each is good for, and where the evidence is thin. It is intended to let a reader check any claim in the guide and to make the limits of the evidence explicit.
-  heading: Choosing A Heat Pump For A Typical Sources
+  heading: Which official data, reports and consumer sources underpin this guide?
 source_count: 35
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
@@ -627,7 +627,6 @@ These sources are guide figures rather than audited national statistics, but the
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/BRP5DRpLtjw" title="UK Solar Grants 2026: Free Solar, Batteries &amp; Heat Pump Funding Explained" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=BRP5DRpLtjw" target="_blank" rel="noopener noreferrer">UK Solar Grants 2026: Free Solar, Batteries &amp; Heat Pump Funding Explained</a></p><p class="youtube-embed-meta">Channel: CRG Direct Solar</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=BRP5DRpLtjw" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=BRP5DRpLtjw">Open on YouTube</a></p></div></div></div>
 
 ## Standards and guidance {#standards-and-guidance}
 
@@ -637,7 +636,6 @@ The International Energy Agency provides an authoritative international explanat
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/fGH7l8r3vKo" title="UK Warm Homes Plan Explained: Heat Pump Costs, Grants &amp; Real Savings in 2026" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=fGH7l8r3vKo" target="_blank" rel="noopener noreferrer">UK Warm Homes Plan Explained: Heat Pump Costs, Grants &amp; Real Savings in 2026</a></p><p class="youtube-embed-meta">Channel: Heat Geek</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=fGH7l8r3vKo" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=fGH7l8r3vKo">Open on YouTube</a></p></div></div></div>
 
 ## What the evidence does not cover {#what-the-evidence-does-not-cover}
 
@@ -651,7 +649,6 @@ The guide is honest about the gaps:
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/12q_jUcgfoY" title="Warm Homes Loan Scheme Explained (up to £20k for a Heat Pump, from 2026)" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=12q_jUcgfoY" target="_blank" rel="noopener noreferrer">Warm Homes Loan Scheme Explained (up to £20k for a Heat Pump, from 2026)</a></p><p class="youtube-embed-meta">Channel: DiscreteHeat</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=12q_jUcgfoY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=12q_jUcgfoY">Open on YouTube</a></p></div></div></div>
 
 ## How to use this page {#how-to-use-this-page}
 

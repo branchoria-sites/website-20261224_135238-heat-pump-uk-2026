@@ -1,49 +1,49 @@
 {
   "schema_version": 1,
-  "site_id": "brief-20261224-heat-pump-2026",
+  "site_id": "uk-heat-pump-guide-2026",
   "within_scope_groups": {
-    "brief-20261224-heat-pump-2026::how": [
+    "uk-heat-pump-guide-2026::how": [
       {
         "path": "/how-heat-pumps-work/",
         "title": "How does a heat pump work?",
-        "property_id": "brief-20261224-heat-pump-2026"
+        "property_id": "uk-heat-pump-guide-2026"
       },
       {
         "path": "/costs-and-payback/",
         "title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?",
-        "property_id": "brief-20261224-heat-pump-2026"
+        "property_id": "uk-heat-pump-guide-2026"
       },
       {
         "path": "/how-reliable-are-heat-pumps-in-cold/",
         "title": "How reliable are heat pumps in cold weather, and what do independent field trials show?",
-        "property_id": "brief-20261224-heat-pump-2026"
+        "property_id": "uk-heat-pump-guide-2026"
       }
     ],
-    "brief-20261224-heat-pump-2026::what": [
+    "uk-heat-pump-guide-2026::what": [
       {
         "path": "/what-grants-and-financial-support/",
         "title": "What grants and financial support are available for heat pumps in the UK in 2026?",
-        "property_id": "brief-20261224-heat-pump-2026"
+        "property_id": "uk-heat-pump-guide-2026"
       },
       {
         "path": "/installation-process/",
         "title": "What does installation involve, how long does it take and what disruption should homeowners expect?",
-        "property_id": "brief-20261224-heat-pump-2026"
+        "property_id": "uk-heat-pump-guide-2026"
       },
       {
         "path": "/maintenance-and-lifespan/",
         "title": "What are the common problems, maintenance needs and lifespan of a heat pump?",
-        "property_id": "brief-20261224-heat-pump-2026"
+        "property_id": "uk-heat-pump-guide-2026"
       },
       {
         "path": "/what-are-the-key-terms-units/",
         "title": "What are the key terms, units and standards homeowners should understand?",
-        "property_id": "brief-20261224-heat-pump-2026"
+        "property_id": "uk-heat-pump-guide-2026"
       },
       {
         "path": "/what-are-the-most-common-myths/",
         "title": "What are the most common myths and questions about heat pumps?",
-        "property_id": "brief-20261224-heat-pump-2026"
+        "property_id": "uk-heat-pump-guide-2026"
       }
     ]
   },

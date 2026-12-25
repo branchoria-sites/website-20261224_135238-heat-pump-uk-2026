@@ -496,9 +496,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /choosing-a-heat-pump-for-a-typical-uk-home-in-2026/contents/
 up_link:
   basename: choosing_a_heat_pump_for_a_typical_54fd28
-  title: Choosing a Heat Pump for a Typical UK Home in 2026
+  title: choosing a heat pump for a typical UK home in 2026
   permalink: /choosing-a-heat-pump-for-a-typical-uk/
-  short_title: Choosing a Heat Pump for a Typical UK Home in 2026
+  short_title: choosing a heat pump for a typical UK home in 2026
   heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -545,8 +545,8 @@ next_link:
   permalink: /which-official-data-reports-and-consumer/
   short_title: Which official data, reports and consumer sources underpin this...
   heading_title: Which official data, reports and consumer sources underpin this guide?
-date: '2026-12-25 03:52:40'
-last_modified_at: '2026-12-25 03:52:40'
+date: '2026-12-25 05:26:21'
+last_modified_at: '2026-12-25 05:26:21'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4-overview-social-3744ee99cf.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4-overview.webp
@@ -561,7 +561,7 @@ archetype: consumer_research
 page_role: overview
 role_data:
   summary: Heat pumps attract more myths than almost any other home improvement. The common claims — that they do not work in cold weather, that they need a complete radiator replacement, that they are always more expensive to run, that they are noisy, that they only suit new-build homes — are repeated often enough that many homeowners treat them as settled facts. This page examines the most common myths and questions against…
-  heading: Choosing A Heat Pump For A Typical FAQ
+  heading: What are the most common myths and questions about heat pumps?
 source_count: 24
 decision_summary:
   verdict: 'Most common heat pump myths are overstated or conditional: heat pumps work in cold weather, often work with existing radiators, and can be cheaper to run, but the outcome depends on system design, fabric and tariff.'
@@ -608,9 +608,9 @@ The Electrification of Heat demonstration project measured performance across a 
 <ul>
 <li><a href="{{ '/how-reliable-are-heat-pumps-in-cold/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How reliable are heat pumps in cold weather, and what do independent...</span><span class="article-branch-link-heading">How reliable are heat pumps in cold weather, and what do independent field trials show?</span></a></li>
 <li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Is a heat pump suitable for an older or poorly insulated UK home?</span></a></li>
-<li><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Choosing a Heat Pump for a Typical UK Home in 2026</span></a></li>
 <li><a href="{{ '/what-grants-and-financial-support/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants and support</span><span class="article-branch-link-heading">What grants and financial support are available for heat pumps in the UK in 2026?</span></a></li>
 <li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which suits a typical UK home?</span></a></li>
+<li><a href="{{ '/how-heat-pumps-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How heat pumps work</span><span class="article-branch-link-heading">How does a heat pump work?</span></a></li>
 </ul>
 </section>
 </div>
@@ -649,7 +649,6 @@ Noise depends on the unit, its siting, the distance to neighbours and the backgr
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/12q_jUcgfoY" title="Warm Homes Loan Scheme Explained (up to £20k for a Heat Pump, from 2026)" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=12q_jUcgfoY" target="_blank" rel="noopener noreferrer">Warm Homes Loan Scheme Explained (up to £20k for a Heat Pump, from 2026)</a></p><p class="youtube-embed-meta">Channel: DiscreteHeat</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=12q_jUcgfoY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=12q_jUcgfoY">Open on YouTube</a></p></div></div></div>
 
 ## Myth 5: “Heat pumps only suit new-build or well-insulated homes” {#myth-5-heat-pumps-only-suit-new-build-or-well-insulated-homes}
 
@@ -670,7 +669,6 @@ A heat pump is still a significant purchase, and the grant does not cover radiat
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/fGH7l8r3vKo" title="UK Warm Homes Plan Explained: Heat Pump Costs, Grants &amp; Real Savings in 2026" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=fGH7l8r3vKo" target="_blank" rel="noopener noreferrer">UK Warm Homes Plan Explained: Heat Pump Costs, Grants &amp; Real Savings in 2026</a></p><p class="youtube-embed-meta">Channel: Heat Geek</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=fGH7l8r3vKo" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=fGH7l8r3vKo">Open on YouTube</a></p></div></div></div>
 
 ## Quick answers to common questions {#quick-answers-to-common-questions}
 
@@ -759,7 +757,6 @@ The main caveat is that the evidence is conditional. Heat pumps work, but how we
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/BRP5DRpLtjw" title="UK Solar Grants 2026: Free Solar, Batteries &amp; Heat Pump Funding Explained" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=BRP5DRpLtjw" target="_blank" rel="noopener noreferrer">UK Solar Grants 2026: Free Solar, Batteries &amp; Heat Pump Funding Explained</a></p><p class="youtube-embed-meta">Channel: CRG Direct Solar</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=BRP5DRpLtjw" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=BRP5DRpLtjw">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 

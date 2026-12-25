@@ -1426,8 +1426,8 @@
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6.md",
-      "anchor": "https://www.ofgem.gov.uk/energy-policy-and-regulation/policy-and-regulatory-programmes/smart-meters",
-      "target": "https://www.ofgem.gov.uk/energy-policy-and-regulation/policy-and-regulatory-programmes/smart-meters",
+      "anchor": "https://www.ofgem.gov.uk/energy-regulation/domestic-and-non-domestic/metering/smart-meters",
+      "target": "https://www.ofgem.gov.uk/energy-regulation/domestic-and-non-domestic/metering/smart-meters",
       "generic": false,
       "probable_mismatch": false
     },
@@ -2018,7 +2018,7 @@
     "max_distinct_destinations_per_anchor": 1
   },
   "grants_authority": false,
-  "site_id": "brief-20261224-heat-pump-2026",
+  "site_id": "uk-heat-pump-guide-2026",
   "pages_read": 16,
   "status": "measured"
 }

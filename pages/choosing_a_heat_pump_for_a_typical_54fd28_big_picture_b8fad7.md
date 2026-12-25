@@ -496,9 +496,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /choosing-a-heat-pump-for-a-typical-uk-home-in-2026/contents/
 up_link:
   basename: choosing_a_heat_pump_for_a_typical_54fd28
-  title: Choosing a Heat Pump for a Typical UK Home in 2026
+  title: choosing a heat pump for a typical UK home in 2026
   permalink: /choosing-a-heat-pump-for-a-typical-uk/
-  short_title: Choosing a Heat Pump for a Typical UK Home in 2026
+  short_title: choosing a heat pump for a typical UK home in 2026
   heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -533,8 +533,8 @@ next_link:
   permalink: /what-are-the-key-terms-units/
   short_title: What are the key terms, units and standards homeowners should...
   heading_title: What are the key terms, units and standards homeowners should understand?
-date: '2026-12-25 03:52:58'
-last_modified_at: '2026-12-25 03:52:58'
+date: '2026-12-25 05:26:35'
+last_modified_at: '2026-12-25 05:26:35'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7-overview-social-3cd1fb7da2.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7-overview.webp
@@ -556,7 +556,7 @@ role_data:
   - Model running costs on your own tariff. Use the installer’s heat-loss figure and your electricity price.
   - Plan maintenance and aftercare. Ask for a commissioning report and a service schedule.
   summary: 'Choosing a heat pump for a typical UK home in 2026 is not one decision but five linked ones: whether your home is ready, which type of heat pump fits, what it will cost after grants, how it will be installed and maintained, and how it will be run on your tariff. Each of those decisions has its own evidence base, and the answer to one changes the answer to the others. This page is the overview that shows how the…'
-  heading: Choosing A Heat Pump For A Typical Big Picture
+  heading: 'The big picture: how choosing a heat pump for a typical UK home in 2026 fits together'
 source_count: 23
 decision_summary:
   verdict: For most typical gas-heated UK homes in 2026, an air source heat pump is a credible boiler replacement if the home is surveyed, sized for its real heat loss and installed by an MCS-certified installer.
@@ -614,7 +614,7 @@ This page is part of our wider guide to [choosing a heat pump for a typical UK h
 <li><a href="{{ '/how-reliable-are-heat-pumps-in-cold/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How reliable are heat pumps in cold weather, and what do independent...</span><span class="article-branch-link-heading">How reliable are heat pumps in cold weather, and what do independent field trials show?</span></a></li>
 <li><a href="{{ '/what-are-the-most-common-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">What are the most common myths and questions about heat pumps? | UK</span><span class="article-branch-link-heading">What are the most common myths and questions about heat pumps?</span></a></li>
 <li><a href="{{ '/what-grants-and-financial-support/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants and support</span><span class="article-branch-link-heading">What grants and financial support are available for heat pumps in the UK in 2026?</span></a></li>
-<li><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Choosing a Heat Pump for a Typical UK Home in 2026</span></a></li>
+<li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which suits a typical UK home?</span></a></li>
 </ul>
 </section>
 </div>

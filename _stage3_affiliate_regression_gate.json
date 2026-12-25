@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T03:54:39",
+  "generated_at": "2026-12-25T05:28:20",
   "passed": true,
   "baseline": {
-    "article_pages": 8,
+    "article_pages": 16,
     "amazon_specific_pages": 0,
     "amazon_fallback_pages": 0,
     "ebay_specific_pages": 0,
@@ -15,6 +15,30 @@
         "ebay_fallback": false
       },
       "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2": {
         "amazon_specific": false,
         "amazon_fallback": false,
         "ebay_specific": false,
@@ -39,6 +63,30 @@
         "ebay_fallback": false
       },
       "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3": {
         "amazon_specific": false,
         "amazon_fallback": false,
         "ebay_specific": false,
@@ -163,6 +211,9 @@
       }
     }
   },
-  "shared_pages_compared": 8,
-  "regressions": []
+  "shared_pages_compared": 16,
+  "regressions": [],
+  "commerce_intent": false,
+  "commerce_intent_reason": "brief_excludes_commerce: Affiliate sales pitches or single-brand marketing",
+  "waived_commerce_findings": []
 }

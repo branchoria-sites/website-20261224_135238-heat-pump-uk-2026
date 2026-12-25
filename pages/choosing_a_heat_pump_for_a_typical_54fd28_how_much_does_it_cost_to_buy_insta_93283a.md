@@ -540,8 +540,8 @@ next_link:
   permalink: /what-grants-and-financial-support/
   short_title: Grants and support
   heading_title: What grants and financial support are available for heat pumps in the UK in 2026?
-date: '2026-12-25 03:51:43'
-last_modified_at: '2026-12-25 03:51:43'
+date: '2026-12-25 05:25:48'
+last_modified_at: '2026-12-25 05:25:48'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a-overview-social-cf1dd6c4f4.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a-overview.webp
@@ -556,7 +556,7 @@ archetype: consumer_research
 page_role: overview
 role_data:
   summary: 'For a typical gas-heated UK home in 2026, the practical headline is this: an air source heat pump typically costs around £8,000–£15,000 installed before a grant, and the Boiler Upgrade Scheme reduces that by £7,500 — leaving many homeowners with a net cost somewhere between roughly £500 and £7,500 depending on the property and the work needed. Which? reports a median installed cost of £12,826 for air source heat…'
-  heading: Choosing A Heat Pump For A Typical How Much Does It Cost To Buy Insta
+  heading: How much does it cost to buy, install and run a heat pump in the UK in 2026?
 source_count: 20
 decision_summary:
   verdict: A typical air source heat pump costs around £8,000–£15,000 installed before the £7,500 Boiler Upgrade Scheme grant, but the net cost and payback depend on the work your home needs and your tariff.
@@ -597,7 +597,6 @@ Air-to-air systems have their own price scale. A single-room wall unit costs far
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/BRP5DRpLtjw" title="UK Solar Grants 2026: Free Solar, Batteries &amp; Heat Pump Funding Explained" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=BRP5DRpLtjw" target="_blank" rel="noopener noreferrer">UK Solar Grants 2026: Free Solar, Batteries &amp; Heat Pump Funding Explained</a></p><p class="youtube-embed-meta">Channel: CRG Direct Solar</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=BRP5DRpLtjw" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=BRP5DRpLtjw">Open on YouTube</a></p></div></div></div>
 
 ## What drives the quote: equipment is only one line {#what-drives-the-quote-equipment-is-only-one-line}
 
@@ -632,7 +631,6 @@ Installation quality is also a cost variable in the long run. The Electrificatio
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/12q_jUcgfoY" title="Warm Homes Loan Scheme Explained (up to £20k for a Heat Pump, from 2026)" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=12q_jUcgfoY" target="_blank" rel="noopener noreferrer">Warm Homes Loan Scheme Explained (up to £20k for a Heat Pump, from 2026)</a></p><p class="youtube-embed-meta">Channel: DiscreteHeat</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=12q_jUcgfoY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=12q_jUcgfoY">Open on YouTube</a></p></div></div></div>
 
 ## Running costs: the saving is real but conditional {#running-costs-the-saving-is-real-but-conditional}
 
@@ -671,7 +669,6 @@ Installer capacity and quality vary as well. The government’s heat pump deploy
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/fGH7l8r3vKo" title="UK Warm Homes Plan Explained: Heat Pump Costs, Grants &amp; Real Savings in 2026" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=fGH7l8r3vKo" target="_blank" rel="noopener noreferrer">UK Warm Homes Plan Explained: Heat Pump Costs, Grants &amp; Real Savings in 2026</a></p><p class="youtube-embed-meta">Channel: Heat Geek</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=fGH7l8r3vKo" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=fGH7l8r3vKo">Open on YouTube</a></p></div></div></div>
 
 ## Practical next steps and caveats {#practical-next-steps-and-caveats}
 

@@ -517,8 +517,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
-date: '2026-12-25 03:51:12'
-last_modified_at: '2026-12-25 03:51:12'
+date: '2026-12-25 05:25:30'
+last_modified_at: '2026-12-25 05:25:30'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28-overview-social-2b88bf82cd.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28-overview.webp
@@ -533,7 +533,7 @@ archetype: consumer_research
 page_role: overview
 role_data:
   summary: For most typical gas-heated UK homes in 2026, a heat pump is a credible replacement for a boiler — but only when the home is surveyed properly, insulated where needed, sized for its actual heat loss and installed by someone who understands low-temperature heating. Air source is the practical default for most households, while ground source is a specialist option rather than the norm. The financial case is real but…
-  heading: Choosing A Heat Pump For A Typical
+  heading: Choosing a Heat Pump for a Typical UK Home in 2026
 source_count: 14
 decision_summary:
   verdict: A heat pump is a credible boiler replacement for most typical UK homes in 2026, provided the home is surveyed, sized for its real heat loss and installed by an accredited installer.

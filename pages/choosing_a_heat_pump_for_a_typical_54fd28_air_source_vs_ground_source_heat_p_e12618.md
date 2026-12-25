@@ -497,9 +497,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /choosing-a-heat-pump-for-a-typical-uk-home-in-2026/contents/
 up_link:
   basename: choosing_a_heat_pump_for_a_typical_54fd28
-  title: choosing a heat pump for a typical UK home in 2026
+  title: Choosing a Heat Pump for a Typical UK Home in 2026
   permalink: /choosing-a-heat-pump-for-a-typical-uk/
-  short_title: choosing a heat pump for a typical UK home in 2026
+  short_title: Choosing a Heat Pump for a Typical UK Home in 2026
   heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -534,8 +534,8 @@ next_link:
   permalink: /costs-and-payback/
   short_title: Costs and payback
   heading_title: How much does it cost to buy, install and run a heat pump in the UK in 2026?
-date: '2026-12-25 03:51:35'
-last_modified_at: '2026-12-25 03:51:35'
+date: '2026-12-25 05:25:42'
+last_modified_at: '2026-12-25 05:25:42'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618-overview-social-745455f03c.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618-overview.webp
@@ -550,7 +550,7 @@ archetype: consumer_research
 page_role: overview
 role_data:
   summary: For most typical gas-heated UK homes in 2026, an air source heat pump is the practical default, and a ground source system is a specialist option worth pricing only where you have the land, the budget and a long-term reason to stay put. Air source units are the most common type in the UK because they need less space and are easier to install; ground source systems use buried ground loops and more extensive civil…
-  heading: Choosing A Heat Pump For A Typical Air Source Vs Ground Source Heat
+  heading: 'Air source vs ground source heat pumps: which suits a typical UK home?'
 source_count: 18
 decision_summary:
   verdict: Choose air source for most typical UK homes; consider ground source only where land, budget and a long time horizon justify the ground works.
@@ -615,11 +615,11 @@ Upfront cost is the decisive difference for most households. Air source heat pum
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
+<li><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Choosing a Heat Pump for a Typical UK Home in 2026</span></a></li>
 <li><a href="{{ '/how-reliable-are-heat-pumps-in-cold/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How reliable are heat pumps in cold weather, and what do independent...</span><span class="article-branch-link-heading">How reliable are heat pumps in cold weather, and what do independent field trials show?</span></a></li>
 <li><a href="{{ '/which-official-data-reports-and-consumer/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which official data, reports and consumer sources underpin this guide?</span></a></li>
 <li><a href="{{ '/what-are-the-most-common-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">What are the most common myths and questions about heat pumps? | UK</span><span class="article-branch-link-heading">What are the most common myths and questions about heat pumps?</span></a></li>
 <li><a href="{{ '/smart-tariffs-time-of-use-electricity/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Smart tariffs, time of use electricity and heat pump running costs</span></a></li>
-<li><a href="{{ '/what-are-the-key-terms-units/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">What are the key terms, units and standards homeowners should...</span><span class="article-branch-link-heading">What are the key terms, units and standards homeowners should understand?</span></a></li>
 </ul>
 </section>
 </div>

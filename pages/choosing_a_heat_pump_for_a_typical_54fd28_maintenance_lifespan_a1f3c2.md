@@ -536,8 +536,8 @@ next_link:
   permalink: /noise-and-planning/
   short_title: Noise and planning
   heading_title: Heat pump noise, planning permission and permitted development in the UK
-date: '2026-12-25 03:52:04'
-last_modified_at: '2026-12-25 03:52:04'
+date: '2026-12-25 05:26:02'
+last_modified_at: '2026-12-25 05:26:02'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2-overview-social-620ccd711c.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2-overview.webp
@@ -559,7 +559,7 @@ role_data:
   - Clean or check filters. Some systems have indoor filters that should be checked and cleaned periodically; the installer should show you where they are and how often to check them.
   - Check for leaks and unusual noises. Dripping water indoors, ice build-up that does not clear, or new noises are reasons to call a technician.
   summary: 'A heat pump is a mechanical system with a compressor, fans, pumps, valves, controls and a refrigerant circuit, so it needs sensible commissioning, routine cleaning and periodic checking by a competent technician. The good news is that the maintenance burden is modest compared with a gas boiler: there is no combustion, no flue and no annual gas safety check, and the main tasks are filter and outdoor-unit cleaning…'
-  heading: Choosing A Heat Pump For A Typical Maintenance Lifespan
+  heading: What are the common problems, maintenance needs and lifespan of a heat pump?
 source_count: 14
 decision_summary:
   verdict: Heat pumps need modest but real maintenance; most problems trace back to design, commissioning or settings rather than the unit wearing out.
@@ -601,7 +601,6 @@ The Electrification of Heat demonstration project, which installed 742 heat pump
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/BRP5DRpLtjw" title="UK Solar Grants 2026: Free Solar, Batteries &amp; Heat Pump Funding Explained" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=BRP5DRpLtjw" target="_blank" rel="noopener noreferrer">UK Solar Grants 2026: Free Solar, Batteries &amp; Heat Pump Funding Explained</a></p><p class="youtube-embed-meta">Channel: CRG Direct Solar</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=BRP5DRpLtjw" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=BRP5DRpLtjw">Open on YouTube</a></p></div></div></div>
 
 ## What routine maintenance involves {#what-routine-maintenance-involves}
 
@@ -639,7 +638,6 @@ Refrigerant work is regulated: handling and topping up refrigerant requires a ce
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/fGH7l8r3vKo" title="UK Warm Homes Plan Explained: Heat Pump Costs, Grants &amp; Real Savings in 2026" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=fGH7l8r3vKo" target="_blank" rel="noopener noreferrer">UK Warm Homes Plan Explained: Heat Pump Costs, Grants &amp; Real Savings in 2026</a></p><p class="youtube-embed-meta">Channel: Heat Geek</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=fGH7l8r3vKo" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=fGH7l8r3vKo">Open on YouTube</a></p></div></div></div>
 
 ## How long should a heat pump last? {#how-long-should-a-heat-pump-last}
 
@@ -743,7 +741,6 @@ The main caveats are these: lifespan figures are design expectations rather than
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/12q_jUcgfoY" title="Warm Homes Loan Scheme Explained (up to £20k for a Heat Pump, from 2026)" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=12q_jUcgfoY" target="_blank" rel="noopener noreferrer">Warm Homes Loan Scheme Explained (up to £20k for a Heat Pump, from 2026)</a></p><p class="youtube-embed-meta">Channel: DiscreteHeat</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=12q_jUcgfoY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=12q_jUcgfoY">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 

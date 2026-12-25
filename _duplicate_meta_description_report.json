@@ -6,7 +6,7 @@
   "descriptions_absent_or_short": 0,
   "within_scope_duplicate_groups": [
     {
-      "scope": "brief-20261224-heat-pump-2026",
+      "scope": "uk-heat-pump-guide-2026",
       "description": "a explainer page for uk homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
       "count": 4,
       "pages": [
@@ -17,7 +17,7 @@
       ]
     },
     {
-      "scope": "brief-20261224-heat-pump-2026",
+      "scope": "uk-heat-pump-guide-2026",
       "description": "an explainer page for uk homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
       "count": 4,
       "pages": [
@@ -31,5 +31,5 @@
   "across_scope_duplicate_groups": [],
   "within_scope_duplicate_count": 2,
   "across_scope_duplicate_count": 0,
-  "site_id": "brief-20261224-heat-pump-2026"
+  "site_id": "uk-heat-pump-guide-2026"
 }
