@@ -69,7 +69,7 @@
    "url": "/air-source-vs-ground-source-heat-pumps/",
    "title": "Air source vs ground source heat pumps: which suits a typical UK home?",
    "description": "A comparison page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 2126,
+   "word_count": 2137,
    "section_count": 8,
    "sections": [
     {
@@ -166,7 +166,7 @@
    "url": "/costs-and-payback/",
    "title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?",
    "description": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 2151,
+   "word_count": 2157,
    "section_count": 8,
    "sections": [
     {
@@ -205,7 +205,7 @@
    "citation_count": 0,
    "unique_sources": 0,
    "modality_counts": {
-    "statement": 87,
+    "statement": 88,
     "inference": 7,
     "reported_fact": 8,
     "disputed": 1
@@ -215,7 +215,7 @@
    "url": "/suitability-for-older-homes/",
    "title": "Is a heat pump suitable for an older or poorly insulated UK home?",
    "description": "A decision guide page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 2645,
+   "word_count": 2648,
    "section_count": 11,
    "sections": [
     {
@@ -266,7 +266,7 @@
    "citation_count": 0,
    "unique_sources": 0,
    "modality_counts": {
-    "statement": 99,
+    "statement": 98,
     "inference": 11,
     "speculation": 3,
     "reported_fact": 2,
@@ -277,7 +277,7 @@
    "url": "/installation-process/",
    "title": "What does installation involve, how long does it take and what disruption should homeowners expect?",
    "description": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 1981,
+   "word_count": 1989,
    "section_count": 8,
    "sections": [
     {
@@ -327,7 +327,7 @@
    "url": "/what-grants-and-financial-support/",
    "title": "What grants and financial support are available for heat pumps in the UK in 2026?",
    "description": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 2302,
+   "word_count": 2293,
    "section_count": 8,
    "sections": [
     {
@@ -366,7 +366,7 @@
    "citation_count": 0,
    "unique_sources": 0,
    "modality_counts": {
-    "statement": 91,
+    "statement": 90,
     "reported_fact": 6,
     "inference": 6,
     "disputed": 3
@@ -1661,8 +1661,8 @@
    "text": "A heat pump moves heat rather than burning fuel, and it performs best at lower flow temperatures than a gas boiler .",
    "modality": "statement",
    "markers": [
-    11,
-    12
+    10,
+    11
    ],
    "refs": []
   },
@@ -1698,7 +1698,7 @@
    "text": "Carbon Brief’s factcheck reports that Nesta estimates typical households could cut annual energy bills by nearly £300 by switching from a gas boiler, while noting that claims heat pumps are more expensive to run have been widely disputed .",
    "modality": "disputed",
    "markers": [
-    9
+    8
    ],
    "refs": []
   },
@@ -1707,8 +1707,8 @@
    "text": "The key mechanism is the ratio of heat delivered to electricity used: a heat pump can deliver several units of heat per unit of electricity, but that ratio falls when it must work harder to deliver higher temperatures .",
    "modality": "statement",
    "markers": [
-    11,
-    12
+    10,
+    11
    ],
    "refs": []
   },
@@ -1738,7 +1738,7 @@
    "text": "Axiom Eco Homes similarly quotes £8,000–£15,000 before grants and £500–£7,500 after the £7,500 grant for many homeowners .",
    "modality": "statement",
    "markers": [
-    10
+    9
    ],
    "refs": []
   },
@@ -1756,7 +1756,7 @@
    "text": "The Nesta estimate of nearly £300 annual savings is a modelled typical-household figure, not a guarantee .",
    "modality": "statement",
    "markers": [
-    9
+    8
    ],
    "refs": []
   },
@@ -1840,7 +1840,7 @@
    "markers": [
     1,
     7,
-    9
+    8
    ],
    "refs": []
   },
@@ -1860,7 +1860,7 @@
    "markers": [
     1,
     2,
-    11
+    10
    ],
    "refs": []
   },
@@ -1869,7 +1869,7 @@
    "text": "The International Energy Agency puts the trade-off plainly: heat pumps work best in a well-insulated house because they deliver heat at a lower temperature and perform best with minimal heat loss, but a poorly insulated house can still have one if the unit is sized for the higher heat demand—ideally alongside insulation improvements .",
    "modality": "statement",
    "markers": [
-    11
+    10
    ],
    "refs": []
   },
@@ -1897,7 +1897,7 @@
    "modality": "statement",
    "markers": [
     2,
-    11
+    10
    ],
    "refs": []
   },
@@ -1907,7 +1907,7 @@
    "modality": "inference",
    "markers": [
     4,
-    11
+    10
    ],
    "refs": []
   },
@@ -1916,7 +1916,7 @@
    "text": "This is the approach most consistent with the evidence: heat pumps and insulation work better together, and the IEA describes both as the best option .",
    "modality": "inference",
    "markers": [
-    11
+    10
    ],
    "refs": []
   },
@@ -1979,8 +1979,8 @@
    "text": "Our explainer on how a heat pump works explains why flow temperature and heat loss matter; the short version is that a heat pump delivers heat more efficiently at lower temperatures, so a leaky home with small radiators may need a larger unit or higher flow temperatures, or both .",
    "modality": "statement",
    "markers": [
-    10,
-    11
+    9,
+    10
    ],
    "refs": []
   },
@@ -1989,7 +1989,7 @@
    "text": "The IEA says heat pumps do work best in a well-insulated house because their heat output is at a lower temperature than a traditional boiler, and they perform best when providing consistent heat output with minimal losses; if a house loses a lot of heat through the fabric or air leakage, the heat pump needs to produce more heat and therefore have a larger capacity .",
    "modality": "inference",
    "markers": [
-    11
+    10
    ],
    "refs": []
   },
@@ -2017,7 +2017,7 @@
    "modality": "statement",
    "markers": [
     8,
-    11
+    10
    ],
    "refs": []
   },
@@ -2044,7 +2044,7 @@
    "text": "Air source heat pumps absorb heat from outside air and release it at a higher temperature for radiator, underfloor or hot-water circuits, typically delivering three or four units of heat per unit of electricity in favourable conditions .",
    "modality": "statement",
    "markers": [
-    10
+    9
    ],
    "refs": []
   },
@@ -2062,7 +2062,7 @@
    "text": "Academic reviews describe heat pumps as a leading high-efficiency low-carbon heating option, while noting that performance and emissions depend on system design and electricity supply .",
    "modality": "statement",
    "markers": [
-    12
+    11
    ],
    "refs": []
   },
@@ -2071,7 +2071,7 @@
    "text": "In an older home, the practical issue is usually the emitter circuit: whether existing radiators can deliver enough heat at the flow temperature the heat pump can efficiently produce .",
    "modality": "statement",
    "markers": [
-    11
+    10
    ],
    "refs": []
   },
@@ -2089,7 +2089,7 @@
    "text": "Heat Geek’s 2026 guide warns that installation quality has not kept pace with demand, which is why a proper survey and commissioning matter as much as the headline price .",
    "modality": "statement",
    "markers": [
-    13
+    12
    ],
    "refs": []
   },
@@ -2098,8 +2098,8 @@
    "text": "For a typical air source installation, 2026 guides cluster around £7,000–£15,000 before grants, with the Boiler Upgrade Scheme reducing the cost by £7,500 in England and Wales for eligible households .",
    "modality": "statement",
    "markers": [
-    15,
-    16
+    14,
+    15
    ],
    "refs": []
   },
@@ -2108,7 +2108,7 @@
    "text": "BoilerCentral puts air source installation at £7,000–£10,000 and ground source at £14,000–£25,000 depending on horizontal or vertical loops, with the £7,500 grant reducing ground source to a net £6,500–£17,500 .",
    "modality": "statement",
    "markers": [
-    16
+    15
    ],
    "refs": []
   },
@@ -2117,7 +2117,7 @@
    "text": "Axiom Eco Homes quotes £8,000–£15,000 before grants and £500–£7,500 after the £7,500 grant for many homeowners .",
    "modality": "statement",
    "markers": [
-    15
+    14
    ],
    "refs": []
   },
@@ -2126,7 +2126,7 @@
    "text": "Which? is more cautious, saying an air source heat pump can cost more than £10,000 to buy and install, with government grants reducing the bill .",
    "modality": "statement",
    "markers": [
-    17
+    16
    ],
    "refs": []
   },
@@ -2135,7 +2135,7 @@
    "text": "BoilerCentral says running costs can be 30–70% lower than a gas boiler in appropriate properties, with typical annual running costs of £540–£1,000 depending on system type and insulation .",
    "modality": "statement",
    "markers": [
-    16
+    15
    ],
    "refs": []
   },
@@ -2144,7 +2144,7 @@
    "text": "Carbon Brief’s factcheck notes that Nesta estimates typical households could cut annual energy bills by nearly £300 by switching from gas, while reporting that claims heat pumps are more expensive to run have been widely disputed .",
    "modality": "disputed",
    "markers": [
-    14
+    13
    ],
    "refs": []
   },
@@ -2153,7 +2153,7 @@
    "text": "A heat pump that must run at a higher flow temperature to keep a leaky house warm will use more electricity than the same unit in a well-insulated home .",
    "modality": "statement",
    "markers": [
-    11
+    10
    ],
    "refs": []
   },
@@ -2190,8 +2190,8 @@
    "text": "Running costs depend on how electricity is priced as well as how efficient the unit is .",
    "modality": "statement",
    "markers": [
-    14,
-    16
+    13,
+    15
    ],
    "refs": []
   },
@@ -2210,7 +2210,7 @@
    "modality": "statement",
    "markers": [
     2,
-    11
+    10
    ],
    "refs": []
   },
@@ -2220,7 +2220,7 @@
    "modality": "statement",
    "markers": [
     8,
-    11
+    10
    ],
    "refs": []
   },
@@ -2247,7 +2247,7 @@
    "text": "Compare the scope, the unit size, the radiator changes, the hot-water work, commissioning and aftercare; installation quality is part of performance .",
    "modality": "statement",
    "markers": [
-    13
+    12
    ],
    "refs": []
   },
@@ -2256,8 +2256,8 @@
    "text": "Grants can reduce the upfront cost substantially, but schemes and funding can change .",
    "modality": "statement",
    "markers": [
-    15,
-    16
+    14,
+    15
    ],
    "refs": []
   },
@@ -2266,8 +2266,8 @@
    "text": "Use the installer’s survey and your electricity price, not a generic “30–70% saving” claim .",
    "modality": "statement",
    "markers": [
-    14,
-    16
+    13,
+    15
    ],
    "refs": []
   },
@@ -2277,7 +2277,7 @@
    "modality": "speculation",
    "markers": [
     2,
-    11
+    10
    ],
    "refs": []
   },
@@ -2287,7 +2287,7 @@
    "modality": "statement",
    "markers": [
     1,
-    11
+    10
    ],
    "refs": []
   },
@@ -2422,7 +2422,6 @@
    "text": "What the evidence does not support is a confident claim that “a typical install takes X days.” The Independent’s buyer’s guide and Which?’s cost review both frame installation as something assessed per property rather than generalised .",
    "modality": "statement",
    "markers": [
-    3,
     4
    ],
    "refs": []
@@ -2499,7 +2498,7 @@
    "text": "Ask what scheme accreditation applies, since grants depend on it .",
    "modality": "statement",
    "markers": [
-    11
+    12
    ],
    "refs": []
   },
@@ -2806,7 +2805,7 @@
    "text": "A separate Oxford analysis of five government actions to accelerate deployment argues that a coordinated approach is required .",
    "modality": "disputed",
    "markers": [
-    12
+    11
    ],
    "refs": []
   },

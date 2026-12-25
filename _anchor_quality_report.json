@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "links_scanned": 103,
+  "links_scanned": 98,
   "unreadable_destination_total": 71,
   "links": [
     {
@@ -221,13 +221,6 @@
       "probable_mismatch": false
     },
     {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618.md",
-      "anchor": "https://www.aol.co.uk/articles/heat-pump-grants-uk-2026-143659000.html",
-      "target": "https://www.aol.co.uk/articles/heat-pump-grants-uk-2026-143659000.html",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54.md",
       "anchor": "https://www.carrier.com/us/en/residential/hvac-resources/heat-pumps/what-is-a-heat-pump-how-does-it-work/",
       "target": "https://www.carrier.com/us/en/residential/hvac-resources/heat-pumps/what-is-a-heat-pump-how-does-it-work/",
@@ -362,13 +355,6 @@
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
-      "anchor": "https://www.heatgeek.com/heat-pump-guide-2026",
-      "target": "https://www.heatgeek.com/heat-pump-guide-2026",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a.md",
       "anchor": "https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump",
       "target": "https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump",
       "generic": false,
@@ -453,13 +439,6 @@
     },
     {
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
-      "anchor": "https://www.independent.co.uk/home-improvement/heat-pumps-work-large-old-houses-b2944376.html",
-      "target": "https://www.independent.co.uk/home-improvement/heat-pumps-work-large-old-houses-b2944376.html",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
       "anchor": "https://en.wikipedia.org/wiki/Air\\_source\\_heat\\_pump",
       "target": "https://en.wikipedia.org/wiki/Air_source_heat_pump",
       "generic": false,
@@ -511,13 +490,6 @@
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
       "anchor": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd",
       "target": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b.md",
-      "anchor": "https://energysavingtrust.org.uk/advice/air-source-heat-pumps/",
-      "target": "https://energysavingtrust.org.uk/advice/air-source-heat-pumps/",
       "generic": false,
       "probable_mismatch": false
     },
@@ -707,13 +679,6 @@
       "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
       "anchor": "https://journal-buildingscities.org/articles/10.5334/bc.816",
       "target": "https://journal-buildingscities.org/articles/10.5334/bc.816",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9.md",
-      "anchor": "https://ukerc.rl.ac.uk/cgi-bin/publicationsDiscover.pl?Action=detail&publicationid=c8cda3df-51a9-4d38-9e29-d26660ebfa19",
-      "target": "https://ukerc.rl.ac.uk/cgi-bin/publicationsDiscover.pl?Action=detail&publicationid=c8cda3df-51a9-4d38-9e29-d26660ebfa19",
       "generic": false,
       "probable_mismatch": false
     },

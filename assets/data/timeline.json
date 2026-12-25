@@ -230,7 +230,7 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Follow this branch More in this section Choosing a Heat Pump for a Typical UK Home in 2026 Suitability for older homesIs a heat pump suitable for an older or poorly insulated UK home?",
+  "text": "Grants and supportWhat grants and financial support are available for heat pumps in the UK in 2026?",
   "markers": [],
   "page": "/costs-and-payback/",
   "page_title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?"
@@ -336,7 +336,15 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Grants and supportWhat grants and financial support are available for heat pumps in the UK in 2026?",
+  "text": "Follow this branch More in this section Grants and supportWhat grants and financial support are available for heat pumps in the UK in 2026?",
+  "markers": [],
+  "page": "/suitability-for-older-homes/",
+  "page_title": "Is a heat pump suitable for an older or poorly insulated UK home?"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Choosing a Heat Pump for a Typical UK Home in 2026 Installation processWhat does installation involve, how long does it take and what disruption should homeowners expect?",
   "markers": [],
   "page": "/suitability-for-older-homes/",
   "page_title": "Is a heat pump suitable for an older or poorly insulated UK home?"
@@ -362,7 +370,7 @@
   "date": "2026",
   "text": "Heat Geek’s 2026 guide warns that installation quality has not kept pace with demand, which is why a proper survey and commissioning matter as much as the headline price .",
   "markers": [
-   13
+   12
   ],
   "page": "/suitability-for-older-homes/",
   "page_title": "Is a heat pump suitable for an older or poorly insulated UK home?"
@@ -372,8 +380,8 @@
   "date": "2026",
   "text": "For a typical air source installation, 2026 guides cluster around £7,000–£15,000 before grants, with the Boiler Upgrade Scheme reducing the cost by £7,500 in England and Wales for eligible households .",
   "markers": [
-   15,
-   16
+   14,
+   15
   ],
   "page": "/suitability-for-older-homes/",
   "page_title": "Is a heat pump suitable for an older or poorly insulated UK home?"
@@ -436,7 +444,7 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Costs and paybackHow much does it cost to buy, install and run a heat pump in the UK in 2026?",
+  "text": "Follow this branch More in this section Choosing a Heat Pump for a Typical UK Home in 2026 Suitability for older homesIs a heat pump suitable for an older or poorly insulated UK home?",
   "markers": [],
   "page": "/what-grants-and-financial-support/",
   "page_title": "What grants and financial support are available for heat pumps in the UK in 2026?"

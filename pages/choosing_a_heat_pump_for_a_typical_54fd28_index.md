@@ -13,8 +13,8 @@ description: Guide to sub-topic pages of choosing a heat pump for a typical UK h
   in 2026, covering Air vs ground source, How heat pumps work and Costs and payback
   and more.
 breadcrumb_title: 'choosing a heat pump for a typical UK home in 2026: All Topics'
-date: '2026-12-24 19:58:01'
-last_modified_at: '2026-12-24 19:58:01'
+date: '2026-12-25 01:31:02'
+last_modified_at: '2026-12-25 01:31:02'
 media_optional: true
 layout: default
 is_topic_index: true
