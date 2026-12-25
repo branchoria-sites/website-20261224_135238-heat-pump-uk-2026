@@ -10,10 +10,10 @@
       "description": "a explainer page for uk homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
       "count": 4,
       "pages": [
-        "/how-reliable-are-heat-pumps-in-cold/",
+        "/heat-pump-reliability-in-cold-weather/",
         "/maintenance-and-lifespan/",
         "/noise-and-planning/",
-        "/smart-tariffs-time-of-use-electricity/"
+        "/smart-tariffs-and-time-of-use-heat-pump/"
       ]
     },
     {
@@ -22,9 +22,9 @@
       "count": 4,
       "pages": [
         "/costs-and-payback/",
+        "/heat-pump-grants-and-financial-support/",
         "/how-heat-pumps-work/",
-        "/installation-process/",
-        "/what-grants-and-financial-support/"
+        "/installation-process/"
       ]
     }
   ],

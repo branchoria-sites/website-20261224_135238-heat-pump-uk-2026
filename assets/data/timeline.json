@@ -8,7 +8,7 @@
    15
   ],
   "page": "/air-source-vs-ground-source-heat-pumps/",
-  "page_title": "Air source vs ground source heat pumps: which suits a typical UK home?"
+  "page_title": "Air source vs ground source heat pumps: which fits?"
  },
  {
   "year": 2009,
@@ -28,7 +28,7 @@
    4
   ],
   "page": "/air-source-vs-ground-source-heat-pumps/",
-  "page_title": "Air source vs ground source heat pumps: which suits a typical UK home?"
+  "page_title": "Air source vs ground source heat pumps: which fits?"
  },
  {
   "year": 2025,
@@ -49,8 +49,8 @@
    9,
    10
   ],
-  "page": "/what-are-the-key-terms-units/",
-  "page_title": "What are the key terms, units and standards homeowners should understand?"
+  "page": "/heat-pump-key-terms-units-and-standards/",
+  "page_title": "Heat pump key terms, units and standards explained"
  },
  {
   "year": 2025,
@@ -58,7 +58,7 @@
   "text": "That does not mean grants will disappear, but it does mean eligibility and funding should be confirmed before signing, not assumed from a 2025 headline.",
   "markers": [],
   "page": "/costs-and-payback/",
-  "page_title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?"
+  "page_title": "Heat pump costs and payback in the UK in 2026"
  },
  {
   "year": 2025,
@@ -69,7 +69,7 @@
    2
   ],
   "page": "/noise-and-planning/",
-  "page_title": "Heat pump noise, planning permission and permitted development in the UK"
+  "page_title": "Heat pump noise, planning and permitted development"
  },
  {
   "year": 2025,
@@ -80,19 +80,7 @@
    4
   ],
   "page": "/noise-and-planning/",
-  "page_title": "Heat pump noise, planning permission and permitted development in the UK"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "For most typical gas-heated UK homes in 2026, a heat pump is a credible replacement for a boiler \u2014 but only when the home is surveyed properly, insulated where needed, sized for its actual heat loss and installed by someone who understands low-temperature heating .",
-  "markers": [
-   6,
-   7,
-   8
-  ],
-  "page": "/choosing-a-heat-pump-for-a-typical-uk/",
-  "page_title": "Choosing a Heat Pump for a Typical UK Home in 2026"
+  "page_title": "Heat pump noise, planning and permitted development"
  },
  {
   "year": 2026,
@@ -125,7 +113,15 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Our cost guide, how much it costs to buy, install and run a heat pump in the UK in 2026, breaks down the quote items, and the grants guide, what grants and financial support are available for heat pumps in the UK in 2026, explains the main schemes and eligibility checks.",
+  "text": "Our cost guide, how much it costs to buy, install and run a heat pump in the UK in 2026, breaks down the quote items.",
+  "markers": [],
+  "page": "/choosing-a-heat-pump-for-a-typical-uk/",
+  "page_title": "Choosing a Heat Pump for a Typical UK Home in 2026"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "The grants guide, what grants and financial support are available for heat pumps in the UK in 2026, explains the main schemes and eligibility checks.",
   "markers": [],
   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
   "page_title": "Choosing a Heat Pump for a Typical UK Home in 2026"
@@ -168,7 +164,7 @@
   "text": "For most typical gas-heated UK homes in 2026, an air source heat pump is the practical default, and a ground source system is a specialist option worth pricing only where you have the land, the budget and a long-term reason to stay put.",
   "markers": [],
   "page": "/air-source-vs-ground-source-heat-pumps/",
-  "page_title": "Air source vs ground source heat pumps: which suits a typical UK home?"
+  "page_title": "Air source vs ground source heat pumps: which fits?"
  },
  {
   "year": 2026,
@@ -176,7 +172,7 @@
   "text": "This comparison belongs to our wider guide to choosing a heat pump for a typical UK home in 2026, which covers cost, grants, suitability, installation and maintenance.",
   "markers": [],
   "page": "/air-source-vs-ground-source-heat-pumps/",
-  "page_title": "Air source vs ground source heat pumps: which suits a typical UK home?"
+  "page_title": "Air source vs ground source heat pumps: which fits?"
  },
  {
   "year": 2026,
@@ -186,7 +182,7 @@
    7
   ],
   "page": "/air-source-vs-ground-source-heat-pumps/",
-  "page_title": "Air source vs ground source heat pumps: which suits a typical UK home?"
+  "page_title": "Air source vs ground source heat pumps: which fits?"
  },
  {
   "year": 2026,
@@ -194,7 +190,7 @@
   "text": "The cost of an air-source system varies with radiator changes, hot-water cylinder work, electrical work and outdoor-unit siting; our cost guide, how much it costs to buy, install and run a heat pump in the UK in 2026, breaks down the quote items.",
   "markers": [],
   "page": "/air-source-vs-ground-source-heat-pumps/",
-  "page_title": "Air source vs ground source heat pumps: which suits a typical UK home?"
+  "page_title": "Air source vs ground source heat pumps: which fits?"
  },
  {
   "year": 2026,
@@ -202,23 +198,23 @@
   "text": "Eligibility for each scheme should be checked before comparing net prices, and our grants guide, what grants and financial support are available for heat pumps in the UK in 2026, explains the current rules.",
   "markers": [],
   "page": "/air-source-vs-ground-source-heat-pumps/",
-  "page_title": "Air source vs ground source heat pumps: which suits a typical UK home?"
+  "page_title": "Air source vs ground source heat pumps: which fits?"
  },
  {
   "year": 2026,
   "date": "2026",
-  "text": "Choosing a heat pump for a typical UK home in 2026 is not one decision but five linked ones: whether your home is ready, which type of heat pump fits, what it will cost after grants, how it will be installed and maintained, and how it will be run on your tariff.",
+  "text": "Choosing a heat pump for a typical UK home in 2026 is not one decision but five linked ones.",
   "markers": [],
-  "page": "/the-big-picture/",
-  "page_title": "The big picture: how choosing a heat pump for a typical UK home in 2026 fits together"
+  "page": "/the-big-picture-how-the-heat-pump/",
+  "page_title": "The big picture: how the heat pump decision fits together"
  },
  {
   "year": 2026,
   "date": "2026",
   "text": "This page is part of our wider guide to choosing a heat pump for a typical UK home in 2026.",
   "markers": [],
-  "page": "/the-big-picture/",
-  "page_title": "The big picture: how choosing a heat pump for a typical UK home in 2026 fits together"
+  "page": "/the-big-picture-how-the-heat-pump/",
+  "page_title": "The big picture: how the heat pump decision fits together"
  },
  {
   "year": 2026,
@@ -227,8 +223,8 @@
   "markers": [
    10
   ],
-  "page": "/the-big-picture/",
-  "page_title": "The big picture: how choosing a heat pump for a typical UK home in 2026 fits together"
+  "page": "/the-big-picture-how-the-heat-pump/",
+  "page_title": "The big picture: how the heat pump decision fits together"
  },
  {
   "year": 2026,
@@ -237,24 +233,24 @@
   "markers": [
    14
   ],
-  "page": "/the-big-picture/",
-  "page_title": "The big picture: how choosing a heat pump for a typical UK home in 2026 fits together"
+  "page": "/the-big-picture-how-the-heat-pump/",
+  "page_title": "The big picture: how the heat pump decision fits together"
  },
  {
   "year": 2026,
   "date": "2026",
   "text": "Median installed cost around \u00a312,800 before grant (Which?, Jul\u2013Sep 2026 BUS data).",
   "markers": [],
-  "page": "/the-big-picture/",
-  "page_title": "The big picture: how choosing a heat pump for a typical UK home in 2026 fits together"
+  "page": "/the-big-picture-how-the-heat-pump/",
+  "page_title": "The big picture: how the heat pump decision fits together"
  },
  {
   "year": 2026,
   "date": "2026",
   "text": "This page is part of our wider guide to choosing a heat pump for a typical UK home in 2026.",
   "markers": [],
-  "page": "/how-reliable-are-heat-pumps-in-cold/",
-  "page_title": "How reliable are heat pumps in cold weather, and what do independent field trials show?"
+  "page": "/heat-pump-reliability-in-cold-weather/",
+  "page_title": "Heat pump reliability in cold weather: what trials show"
  },
  {
   "year": 2026,
@@ -263,16 +259,16 @@
   "markers": [
    15
   ],
-  "page": "/how-reliable-are-heat-pumps-in-cold/",
-  "page_title": "How reliable are heat pumps in cold weather, and what do independent field trials show?"
+  "page": "/heat-pump-reliability-in-cold-weather/",
+  "page_title": "Heat pump reliability in cold weather: what trials show"
  },
  {
   "year": 2026,
   "date": "2026",
   "text": "For the wider decision, return to our main guide to choosing a heat pump for a typical UK home in 2026; for the technology, see how a heat pump works; and for common objections, see the heat-pump FAQ.",
   "markers": [],
-  "page": "/how-reliable-are-heat-pumps-in-cold/",
-  "page_title": "How reliable are heat pumps in cold weather, and what do independent field trials show?"
+  "page": "/heat-pump-reliability-in-cold-weather/",
+  "page_title": "Heat pump reliability in cold weather: what trials show"
  },
  {
   "year": 2026,
@@ -305,16 +301,16 @@
   "date": "2026",
   "text": "This glossary explains the key terms, units and standards a UK homeowner is likely to meet when choosing a heat pump in 2026, in plain language and with the official source for each standard.",
   "markers": [],
-  "page": "/what-are-the-key-terms-units/",
-  "page_title": "What are the key terms, units and standards homeowners should understand?"
+  "page": "/heat-pump-key-terms-units-and-standards/",
+  "page_title": "Heat pump key terms, units and standards explained"
  },
  {
   "year": 2026,
   "date": "2026",
   "text": "This page is part of our wider guide to choosing a heat pump for a typical UK home in 2026.",
   "markers": [],
-  "page": "/what-are-the-key-terms-units/",
-  "page_title": "What are the key terms, units and standards homeowners should understand?"
+  "page": "/heat-pump-key-terms-units-and-standards/",
+  "page_title": "Heat pump key terms, units and standards explained"
  },
  {
   "year": 2026,
@@ -323,16 +319,16 @@
   "markers": [
    18
   ],
-  "page": "/what-are-the-key-terms-units/",
-  "page_title": "What are the key terms, units and standards homeowners should understand?"
+  "page": "/heat-pump-key-terms-units-and-standards/",
+  "page_title": "Heat pump key terms, units and standards explained"
  },
  {
   "year": 2026,
   "date": "2026",
-  "text": "For the wider decision, return to our main guide to choosing a heat pump for a typical UK home in 2026; for the technology, see how a heat pump works; and for the evidence base, see which official data, reports and consumer sources underpin this guide.",
+  "text": "For the wider decision, return to our main guide to choosing a heat pump for a typical UK home in 2026.",
   "markers": [],
-  "page": "/what-are-the-key-terms-units/",
-  "page_title": "What are the key terms, units and standards homeowners should understand?"
+  "page": "/heat-pump-key-terms-units-and-standards/",
+  "page_title": "Heat pump key terms, units and standards explained"
  },
  {
   "year": 2026,
@@ -353,15 +349,10 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "For a typical gas-heated UK home in 2026, the practical headline is this: an air source heat pump typically costs around \u00a38,000\u2013\u00a315,000 installed before a grant, and the Boiler Upgrade Scheme reduces that by \u00a37,500 \u2014 leaving many homeowners with a net cost somewhere between roughly \u00a3500 and \u00a37,500 depending on the property and the work needed .",
-  "markers": [
-   1,
-   2,
-   3,
-   4
-  ],
+  "text": "For a typical gas-heated UK home in 2026, the practical headline is this: an air source heat pump typically costs around \u00a38,000\u2013\u00a315,000 installed before a grant.",
+  "markers": [],
   "page": "/costs-and-payback/",
-  "page_title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?"
+  "page_title": "Heat pump costs and payback in the UK in 2026"
  },
  {
   "year": 2026,
@@ -371,7 +362,7 @@
    3
   ],
   "page": "/costs-and-payback/",
-  "page_title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?"
+  "page_title": "Heat pump costs and payback in the UK in 2026"
  },
  {
   "year": 2026,
@@ -379,7 +370,7 @@
   "text": "This is part of our wider guide to choosing a heat pump for a typical UK home in 2026.",
   "markers": [],
   "page": "/costs-and-payback/",
-  "page_title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?"
+  "page_title": "Heat pump costs and payback in the UK in 2026"
  },
  {
   "year": 2026,
@@ -387,17 +378,15 @@
   "text": "The published 2026 figures cluster more tightly than the scare stories suggest.",
   "markers": [],
   "page": "/costs-and-payback/",
-  "page_title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?"
+  "page_title": "Heat pump costs and payback in the UK in 2026"
  },
  {
   "year": 2026,
   "date": "2026",
-  "text": "Which? reports that an air source heat pump typically costs around \u00a312,800 installed before the grant, based on Boiler Upgrade Scheme installation data for July to September 2026, with a typical capacity of 8.0 kW and most households paying under \u00a35,500 after the \u00a37,500 grant .",
-  "markers": [
-   3
-  ],
+  "text": "Which? reports that an air source heat pump typically costs around \u00a312,800 installed before the grant, based on Boiler Upgrade Scheme installation data for July to September 2026.",
+  "markers": [],
   "page": "/costs-and-payback/",
-  "page_title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?"
+  "page_title": "Heat pump costs and payback in the UK in 2026"
  },
  {
   "year": 2026,
@@ -407,7 +396,7 @@
    14
   ],
   "page": "/costs-and-payback/",
-  "page_title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?"
+  "page_title": "Heat pump costs and payback in the UK in 2026"
  },
  {
   "year": 2026,
@@ -417,7 +406,7 @@
    17
   ],
   "page": "/costs-and-payback/",
-  "page_title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?"
+  "page_title": "Heat pump costs and payback in the UK in 2026"
  },
  {
   "year": 2026,
@@ -425,7 +414,7 @@
   "text": "Our grants guide, what grants and financial support are available for heat pumps in the UK in 2026, covers the current schemes and eligibility checks.",
   "markers": [],
   "page": "/costs-and-payback/",
-  "page_title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?"
+  "page_title": "Heat pump costs and payback in the UK in 2026"
  },
  {
   "year": 2026,
@@ -433,7 +422,7 @@
   "text": "Annual running costs are modelled for a typical gas-heated home on the October\u2013December 2026 Ofgem price cap; your own figures will differ with insulation, tariff and system design.",
   "markers": [],
   "page": "/costs-and-payback/",
-  "page_title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?"
+  "page_title": "Heat pump costs and payback in the UK in 2026"
  },
  {
   "year": 2026,
@@ -441,7 +430,7 @@
   "text": "This guide is part of our wider resource on choosing a heat pump for a typical UK home in 2026.",
   "markers": [],
   "page": "/suitability-for-older-homes/",
-  "page_title": "Is a heat pump suitable for an older or poorly insulated UK home?"
+  "page_title": "Heat pumps for older or poorly insulated UK homes"
  },
  {
   "year": 2026,
@@ -452,7 +441,7 @@
    13
   ],
   "page": "/suitability-for-older-homes/",
-  "page_title": "Is a heat pump suitable for an older or poorly insulated UK home?"
+  "page_title": "Heat pumps for older or poorly insulated UK homes"
  },
  {
   "year": 2026,
@@ -462,7 +451,7 @@
    3
   ],
   "page": "/suitability-for-older-homes/",
-  "page_title": "Is a heat pump suitable for an older or poorly insulated UK home?"
+  "page_title": "Heat pumps for older or poorly insulated UK homes"
  },
  {
   "year": 2026,
@@ -472,7 +461,7 @@
    16
   ],
   "page": "/suitability-for-older-homes/",
-  "page_title": "Is a heat pump suitable for an older or poorly insulated UK home?"
+  "page_title": "Heat pumps for older or poorly insulated UK homes"
  },
  {
   "year": 2026,
@@ -480,7 +469,7 @@
   "text": "This page is part of our wider guide to choosing a heat pump for a typical UK home in 2026.",
   "markers": [],
   "page": "/maintenance-and-lifespan/",
-  "page_title": "What are the common problems, maintenance needs and lifespan of a heat pump?"
+  "page_title": "Heat pump maintenance, common problems and lifespan"
  },
  {
   "year": 2026,
@@ -488,7 +477,7 @@
   "text": "For the wider decision, return to our main guide to choosing a heat pump for a typical UK home in 2026; for costs, see costs and payback; and for common objections, see the heat-pump FAQ.",
   "markers": [],
   "page": "/maintenance-and-lifespan/",
-  "page_title": "What are the common problems, maintenance needs and lifespan of a heat pump?"
+  "page_title": "Heat pump maintenance, common problems and lifespan"
  },
  {
   "year": 2026,
@@ -496,7 +485,7 @@
   "text": "This page is part of our wider guide to choosing a heat pump for a typical UK home in 2026.",
   "markers": [],
   "page": "/noise-and-planning/",
-  "page_title": "Heat pump noise, planning permission and permitted development in the UK"
+  "page_title": "Heat pump noise, planning and permitted development"
  },
  {
   "year": 2026,
@@ -504,15 +493,15 @@
   "text": "For the wider decision, return to our main guide to choosing a heat pump for a typical UK home in 2026; for the technology, see how a heat pump works; and for common questions, see the heat-pump FAQ.",
   "markers": [],
   "page": "/noise-and-planning/",
-  "page_title": "Heat pump noise, planning permission and permitted development in the UK"
+  "page_title": "Heat pump noise, planning and permitted development"
  },
  {
   "year": 2026,
   "date": "2026",
   "text": "This page is part of our wider guide to choosing a heat pump for a typical UK home in 2026.",
   "markers": [],
-  "page": "/smart-tariffs-time-of-use-electricity/",
-  "page_title": "Smart tariffs, time of use electricity and heat pump running costs"
+  "page": "/smart-tariffs-and-time-of-use-heat-pump/",
+  "page_title": "Smart tariffs and time of use heat pump running costs"
  },
  {
   "year": 2026,
@@ -522,8 +511,8 @@
    4,
    5
   ],
-  "page": "/smart-tariffs-time-of-use-electricity/",
-  "page_title": "Smart tariffs, time of use electricity and heat pump running costs"
+  "page": "/smart-tariffs-and-time-of-use-heat-pump/",
+  "page_title": "Smart tariffs and time of use heat pump running costs"
  },
  {
   "year": 2026,
@@ -532,32 +521,32 @@
   "markers": [
    4
   ],
-  "page": "/smart-tariffs-time-of-use-electricity/",
-  "page_title": "Smart tariffs, time of use electricity and heat pump running costs"
+  "page": "/smart-tariffs-and-time-of-use-heat-pump/",
+  "page_title": "Smart tariffs and time of use heat pump running costs"
  },
  {
   "year": 2026,
   "date": "2026",
   "text": "For the wider decision, return to our main guide to choosing a heat pump for a typical UK home in 2026; for costs, see costs and payback; and for the technology, see how a heat pump works.",
   "markers": [],
-  "page": "/smart-tariffs-time-of-use-electricity/",
-  "page_title": "Smart tariffs, time of use electricity and heat pump running costs"
+  "page": "/smart-tariffs-and-time-of-use-heat-pump/",
+  "page_title": "Smart tariffs and time of use heat pump running costs"
  },
  {
   "year": 2026,
   "date": "2026",
   "text": "Based on a typical gas-heated home with a heat pump SPF of around 2.8 and Ofgem\u2019s October\u2013December 2026 price cap.",
   "markers": [],
-  "page": "/smart-tariffs-time-of-use-electricity/",
-  "page_title": "Smart tariffs, time of use electricity and heat pump running costs"
+  "page": "/smart-tariffs-and-time-of-use-heat-pump/",
+  "page_title": "Smart tariffs and time of use heat pump running costs"
  },
  {
   "year": 2026,
   "date": "2026",
   "text": "This page is part of our wider guide to choosing a heat pump for a typical UK home in 2026.",
   "markers": [],
-  "page": "/which-official-data-reports-and-consumer/",
-  "page_title": "Which official data, reports and consumer sources underpin this guide?"
+  "page": "/official-data-and-consumer-sources/",
+  "page_title": "Official data and consumer sources behind this guide"
  },
  {
   "year": 2026,
@@ -567,8 +556,8 @@
    5,
    6
   ],
-  "page": "/which-official-data-reports-and-consumer/",
-  "page_title": "Which official data, reports and consumer sources underpin this guide?"
+  "page": "/official-data-and-consumer-sources/",
+  "page_title": "Official data and consumer sources behind this guide"
  },
  {
   "year": 2026,
@@ -577,8 +566,8 @@
   "markers": [
    8
   ],
-  "page": "/which-official-data-reports-and-consumer/",
-  "page_title": "Which official data, reports and consumer sources underpin this guide?"
+  "page": "/official-data-and-consumer-sources/",
+  "page_title": "Official data and consumer sources behind this guide"
  },
  {
   "year": 2026,
@@ -587,8 +576,8 @@
   "markers": [
    16
   ],
-  "page": "/which-official-data-reports-and-consumer/",
-  "page_title": "Which official data, reports and consumer sources underpin this guide?"
+  "page": "/official-data-and-consumer-sources/",
+  "page_title": "Official data and consumer sources behind this guide"
  },
  {
   "year": 2026,
@@ -598,8 +587,8 @@
    21,
    22
   ],
-  "page": "/which-official-data-reports-and-consumer/",
-  "page_title": "Which official data, reports and consumer sources underpin this guide?"
+  "page": "/official-data-and-consumer-sources/",
+  "page_title": "Official data and consumer sources behind this guide"
  },
  {
   "year": 2026,
@@ -607,7 +596,7 @@
   "text": "This page sits within our wider guide to choosing a heat pump for a typical UK home in 2026.",
   "markers": [],
   "page": "/installation-process/",
-  "page_title": "What does installation involve, how long does it take and what disruption should homeowners expect?"
+  "page_title": "Heat pump installation: process, time and disruption"
  },
  {
   "year": 2026,
@@ -617,27 +606,23 @@
    4
   ],
   "page": "/installation-process/",
-  "page_title": "What does installation involve, how long does it take and what disruption should homeowners expect?"
+  "page_title": "Heat pump installation: process, time and disruption"
  },
  {
   "year": 2026,
   "date": "2026",
-  "text": "For most homeowners in England and Wales, the main support in 2026 is the Boiler Upgrade Scheme: \u00a37,500 off an air source or ground source heat pump, rising to \u00a39,000 for eligible households replacing oil or LPG heating until 31 March 2027, and \u00a32,500 for qualifying air-to-air systems .",
-  "markers": [
-   1,
-   2,
-   3
-  ],
-  "page": "/what-grants-and-financial-support/",
-  "page_title": "What grants and financial support are available for heat pumps in the UK in 2026?"
+  "text": "For most homeowners in England and Wales, the main support in 2026 is the Boiler Upgrade Scheme: \u00a37,500 off an air source or ground source heat pump, rising to \u00a39,000 for eligible households replacing oil or LPG heating until 31 March 2027.",
+  "markers": [],
+  "page": "/heat-pump-grants-and-financial-support/",
+  "page_title": "Heat pump grants and financial support in the UK in 2026"
  },
  {
   "year": 2026,
   "date": "2026",
   "text": "This page is part of our wider guide to choosing a heat pump for a typical UK home in 2026.",
   "markers": [],
-  "page": "/what-grants-and-financial-support/",
-  "page_title": "What grants and financial support are available for heat pumps in the UK in 2026?"
+  "page": "/heat-pump-grants-and-financial-support/",
+  "page_title": "Heat pump grants and financial support in the UK in 2026"
  },
  {
   "year": 2026,
@@ -647,8 +632,8 @@
    2,
    10
   ],
-  "page": "/what-grants-and-financial-support/",
-  "page_title": "What grants and financial support are available for heat pumps in the UK in 2026?"
+  "page": "/heat-pump-grants-and-financial-support/",
+  "page_title": "Heat pump grants and financial support in the UK in 2026"
  },
  {
   "year": 2026,
@@ -658,8 +643,8 @@
    13,
    14
   ],
-  "page": "/what-grants-and-financial-support/",
-  "page_title": "What grants and financial support are available for heat pumps in the UK in 2026?"
+  "page": "/heat-pump-grants-and-financial-support/",
+  "page_title": "Heat pump grants and financial support in the UK in 2026"
  },
  {
   "year": 2026,
@@ -668,8 +653,8 @@
   "markers": [
    17
   ],
-  "page": "/what-grants-and-financial-support/",
-  "page_title": "What grants and financial support are available for heat pumps in the UK in 2026?"
+  "page": "/heat-pump-grants-and-financial-support/",
+  "page_title": "Heat pump grants and financial support in the UK in 2026"
  },
  {
   "year": 2026,
@@ -679,7 +664,7 @@
    1,
    2
   ],
-  "page": "/what-grants-and-financial-support/",
-  "page_title": "What grants and financial support are available for heat pumps in the UK in 2026?"
+  "page": "/heat-pump-grants-and-financial-support/",
+  "page_title": "Heat pump grants and financial support in the UK in 2026"
  }
 ]

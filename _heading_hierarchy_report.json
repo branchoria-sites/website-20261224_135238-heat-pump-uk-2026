@@ -18,110 +18,104 @@
           },
           {
             "level": 2,
-            "text": "Introduction",
-            "position": 214,
-            "id": null
-          },
-          {
-            "level": 2,
             "text": "The short answer",
-            "position": 5877,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Follow this branch",
-            "position": 15473,
-            "id": null
-          },
-          {
-            "level": 3,
-            "text": "More in this section",
-            "position": 15618,
+            "position": 1263,
             "id": null
           },
           {
             "level": 2,
             "text": "Why 2026 changes the calculation",
-            "position": 17177,
+            "position": 10892,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 14824,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 14969,
             "id": null
           },
           {
             "level": 2,
             "text": "How a heat pump works — and why “flow temperature” is the word to learn",
-            "position": 21809,
+            "position": 17937,
             "id": null
           },
           {
             "level": 2,
             "text": "Air source or ground source: the practical default for most UK homes",
-            "position": 28062,
+            "position": 23474,
             "id": null
           },
           {
             "level": 2,
             "text": "What it costs, what grants exist and what you actually pay",
-            "position": 32302,
+            "position": 28519,
             "id": null
           },
           {
             "level": 2,
             "text": "Older and poorly insulated homes: not a blanket no",
-            "position": 42163,
+            "position": 37485,
             "id": null
           },
           {
             "level": 2,
             "text": "Installation, disruption, maintenance and cold weather: what to expect",
-            "position": 46743,
+            "position": 41990,
             "id": null
           },
           {
             "level": 2,
             "text": "What this guide covers — and what it leaves out",
-            "position": 53430,
+            "position": 47974,
             "id": null
           },
           {
             "level": 2,
             "text": "How to use this guide: five checks before you sign",
-            "position": 55741,
+            "position": 50228,
             "id": null
           },
           {
             "level": 2,
             "text": "Which heat pump route fits a typical UK home?",
-            "position": 55965,
+            "position": 50452,
             "id": "decision-recommendations-0-heading"
           },
           {
             "level": 3,
             "text": "Air-to-water air source heat pump",
-            "position": 56342,
+            "position": 50829,
             "id": null
           },
           {
             "level": 3,
             "text": "Ground source heat pump",
-            "position": 57466,
+            "position": 51953,
             "id": null
           },
           {
             "level": 3,
             "text": "Air-to-air heat pump",
-            "position": 58514,
+            "position": 53001,
             "id": null
           },
           {
             "level": 2,
             "text": "Five checks before you sign a heat pump quote",
-            "position": 59482,
+            "position": 53969,
             "id": "decision-checklist-1-heading"
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 63869,
+            "position": 58294,
             "id": null
           }
         ],
@@ -134,7 +128,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 19,
+          "total_headings": 18,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -147,98 +141,98 @@
         "headings": [
           {
             "level": 1,
-            "text": "Air source vs ground source heat pumps: which suits a typical UK home?",
+            "text": "Air source vs ground source heat pumps: which fits?",
             "position": 0,
             "id": null
           },
           {
             "level": 2,
             "text": "Introduction",
-            "position": 442,
+            "position": 445,
             "id": null
           },
           {
             "level": 2,
             "text": "The short answer for a typical UK home",
-            "position": 5595,
+            "position": 4667,
             "id": null
           },
           {
             "level": 2,
             "text": "The two options at a glance",
-            "position": 10969,
+            "position": 10408,
             "id": null
           },
           {
             "level": 2,
             "text": "How the options compare on cost",
-            "position": 19600,
+            "position": 19117,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 22814,
+            "position": 22361,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 22959,
+            "position": 22506,
             "id": null
           },
           {
             "level": 2,
             "text": "How the options compare on performance and suitability",
-            "position": 30146,
+            "position": 29556,
             "id": null
           },
           {
             "level": 2,
             "text": "Tradeoffs, risks and hidden costs",
-            "position": 41319,
+            "position": 39821,
             "id": null
           },
           {
             "level": 2,
             "text": "Which option fits which situation",
-            "position": 48459,
+            "position": 47044,
             "id": null
           },
           {
             "level": 2,
             "text": "Air source vs ground source heat pumps for a typical UK home",
-            "position": 56780,
+            "position": 55437,
             "id": "decision-comparison-0-heading"
           },
           {
             "level": 2,
             "text": "Weighted decision matrix: air source vs ground source",
-            "position": 64148,
+            "position": 62805,
             "id": "decision-matrix-1-heading"
           },
           {
             "level": 2,
             "text": "Which source suits which household?",
-            "position": 68001,
+            "position": 66658,
             "id": "decision-who-for-2-heading"
           },
           {
             "level": 3,
             "text": "Air source is likely right if…",
-            "position": 68194,
+            "position": 66851,
             "id": null
           },
           {
             "level": 3,
             "text": "Ground source is worth pricing if…",
-            "position": 69070,
+            "position": 67727,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 70934,
+            "position": 69591,
             "id": null
           }
         ],
@@ -264,86 +258,86 @@
         "headings": [
           {
             "level": 1,
-            "text": "The big picture: how choosing a heat pump for a typical UK home in 2026 fits together",
+            "text": "The big picture: how the heat pump decision fits together",
             "position": 0,
             "id": null
           },
           {
             "level": 2,
             "text": "Introduction",
-            "position": 627,
+            "position": 551,
             "id": null
           },
           {
             "level": 2,
             "text": "The five decisions, in order",
-            "position": 4393,
+            "position": 4702,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 14963,
+            "position": 15307,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 15108,
+            "position": 15452,
             "id": null
           },
           {
             "level": 2,
             "text": "What the evidence says overall",
-            "position": 18247,
+            "position": 18333,
             "id": null
           },
           {
             "level": 2,
             "text": "What could change the answer",
-            "position": 25821,
+            "position": 26074,
             "id": null
           },
           {
             "level": 2,
             "text": "Practical next steps",
-            "position": 30294,
+            "position": 30631,
             "id": null
           },
           {
             "level": 2,
             "text": "Three household scenarios and what fits them",
-            "position": 37380,
+            "position": 37794,
             "id": "decision-recommendations-0-heading"
           },
           {
             "level": 3,
             "text": "Typical gas-heated semi or terrace",
-            "position": 37755,
+            "position": 38169,
             "id": null
           },
           {
             "level": 3,
             "text": "Older or poorly insulated home",
-            "position": 38813,
+            "position": 39227,
             "id": null
           },
           {
             "level": 3,
             "text": "Detached home with land",
-            "position": 39875,
+            "position": 40289,
             "id": null
           },
           {
             "level": 2,
             "text": "Which decision matters most for your home?",
-            "position": 40875,
+            "position": 41289,
             "id": "decision-matrix-1-heading"
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 46313,
+            "position": 46727,
             "id": null
           }
         ],
@@ -369,86 +363,86 @@
         "headings": [
           {
             "level": 1,
-            "text": "How reliable are heat pumps in cold weather, and what do independent field trials show?",
+            "text": "Heat pump reliability in cold weather: what trials show",
             "position": 0,
             "id": null
           },
           {
             "level": 2,
             "text": "Introduction",
-            "position": 532,
+            "position": 601,
             "id": null
           },
           {
             "level": 2,
             "text": "The direct answer: cold weather reduces efficiency, not capability",
-            "position": 4119,
+            "position": 3645,
             "id": null
           },
           {
             "level": 2,
             "text": "What independent field trials show",
-            "position": 9089,
+            "position": 8663,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 11928,
+            "position": 12873,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 12073,
+            "position": 13018,
             "id": null
           },
           {
             "level": 2,
             "text": "What drives cold-weather performance",
-            "position": 17426,
+            "position": 17073,
             "id": null
           },
           {
             "level": 2,
             "text": "What varies by household or case",
-            "position": 25034,
+            "position": 24743,
             "id": null
           },
           {
             "level": 2,
             "text": "Practical next steps and caveats",
-            "position": 31916,
+            "position": 30842,
             "id": null
           },
           {
             "level": 2,
             "text": "Cold-weather performance: what the evidence measures",
-            "position": 40895,
+            "position": 39907,
             "id": "decision-comparison-0-heading"
           },
           {
             "level": 2,
             "text": "Who needs to look hardest at cold-weather performance?",
-            "position": 48058,
+            "position": 47070,
             "id": "decision-who-for-1-heading"
           },
           {
             "level": 3,
             "text": "Look closely at cold-weather design if…",
-            "position": 48270,
+            "position": 47282,
             "id": null
           },
           {
             "level": 3,
             "text": "Less critical if…",
-            "position": 49131,
+            "position": 48143,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 50123,
+            "position": 49968,
             "id": null
           }
         ],
@@ -481,109 +475,109 @@
           {
             "level": 2,
             "text": "Introduction",
-            "position": 517,
+            "position": 461,
             "id": null
           },
           {
             "level": 2,
             "text": "Myth 1: “Heat pumps don’t work in cold weather”",
-            "position": 4126,
+            "position": 4380,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 9597,
+            "position": 9905,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 9742,
+            "position": 10050,
             "id": null
           },
           {
             "level": 2,
             "text": "Myth 2: “You always need to replace all your radiators”",
-            "position": 12431,
+            "position": 12614,
             "id": null
           },
           {
             "level": 2,
             "text": "Myth 3: “Heat pumps are always more expensive to run”",
-            "position": 18475,
+            "position": 18712,
             "id": null
           },
           {
             "level": 2,
             "text": "Myth 4: “Heat pumps are noisy”",
-            "position": 24774,
+            "position": 25007,
             "id": null
           },
           {
             "level": 2,
             "text": "Myth 5: “Heat pumps only suit new-build or well-insulated homes”",
-            "position": 29493,
+            "position": 29827,
             "id": null
           },
           {
             "level": 2,
             "text": "Myth 6: “Heat pumps are only for people who can afford a full retrofit”",
-            "position": 35098,
+            "position": 35486,
             "id": null
           },
           {
             "level": 2,
             "text": "Quick answers to common questions",
-            "position": 41454,
+            "position": 41914,
             "id": null
           },
           {
             "level": 2,
             "text": "Practical next steps and caveats",
-            "position": 52235,
+            "position": 52863,
             "id": null
           },
           {
             "level": 2,
             "text": "Heat pump myths vs the evidence",
-            "position": 59303,
+            "position": 60003,
             "id": "decision-pros-cons-0-heading"
           },
           {
             "level": 3,
             "text": "What the evidence supports",
-            "position": 59598,
+            "position": 60298,
             "id": null
           },
           {
             "level": 3,
             "text": "What is overstated or conditional",
-            "position": 61002,
+            "position": 61702,
             "id": null
           },
           {
             "level": 2,
             "text": "Who should look beyond the myths?",
-            "position": 62523,
+            "position": 63223,
             "id": "decision-who-for-1-heading"
           },
           {
             "level": 3,
             "text": "Get a survey and quote if…",
-            "position": 62714,
+            "position": 63414,
             "id": null
           },
           {
             "level": 3,
             "text": "Think carefully first if…",
-            "position": 63599,
+            "position": 64299,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 64595,
+            "position": 65295,
             "id": null
           }
         ],
@@ -609,68 +603,68 @@
         "headings": [
           {
             "level": 1,
-            "text": "What are the key terms, units and standards homeowners should understand?",
+            "text": "Heat pump key terms, units and standards explained",
             "position": 0,
             "id": null
           },
           {
             "level": 2,
             "text": "Introduction",
-            "position": 610,
+            "position": 592,
             "id": null
           },
           {
             "level": 2,
             "text": "Performance terms",
-            "position": 3568,
+            "position": 3844,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 13290,
+            "position": 13656,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 13435,
+            "position": 13801,
             "id": null
           },
           {
             "level": 2,
             "text": "Standards and schemes",
-            "position": 17444,
+            "position": 17594,
             "id": null
           },
           {
             "level": 2,
             "text": "Units you will see in quotes and reports",
-            "position": 25982,
+            "position": 26255,
             "id": null
           },
           {
             "level": 2,
             "text": "Practical next steps and caveats",
-            "position": 30318,
+            "position": 30567,
             "id": null
           },
           {
             "level": 2,
             "text": "Key heat pump units and what they measure",
-            "position": 37939,
+            "position": 38256,
             "id": "decision-comparison-0-heading"
           },
           {
             "level": 2,
             "text": "Standards and schemes you will meet",
-            "position": 45126,
+            "position": 45443,
             "id": "decision-comparison-1-heading"
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 52868,
+            "position": 53171,
             "id": null
           }
         ],
@@ -703,67 +697,67 @@
           {
             "level": 2,
             "text": "Introduction",
-            "position": 473,
+            "position": 1379,
             "id": null
           },
           {
             "level": 2,
             "text": "The direct answer: it moves heat rather than burning fuel",
-            "position": 4996,
+            "position": 5408,
             "id": null
           },
           {
             "level": 2,
             "text": "Inside the cycle: four steps from outside air to warm rooms",
-            "position": 14274,
+            "position": 15664,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 15885,
+            "position": 17293,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 16030,
+            "position": 17438,
             "id": null
           },
           {
             "level": 2,
             "text": "What drives the numbers: COP, temperature lift and flow temperature",
-            "position": 27666,
+            "position": 28088,
             "id": null
           },
           {
             "level": 2,
             "text": "What the evidence and official sources show",
-            "position": 35255,
+            "position": 35748,
             "id": null
           },
           {
             "level": 2,
             "text": "What varies by household and why",
-            "position": 44850,
+            "position": 45373,
             "id": null
           },
           {
             "level": 2,
             "text": "Practical next steps and caveats",
-            "position": 50421,
+            "position": 51957,
             "id": null
           },
           {
             "level": 2,
             "text": "Three heat pump configurations compared",
-            "position": 58967,
+            "position": 60586,
             "id": "decision-comparison-0-heading"
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 67905,
+            "position": 69610,
             "id": null
           }
         ],
@@ -789,86 +783,86 @@
         "headings": [
           {
             "level": 1,
-            "text": "How much does it cost to buy, install and run a heat pump in the UK in 2026?",
+            "text": "Heat pump costs and payback in the UK in 2026",
             "position": 0,
             "id": null
           },
           {
             "level": 2,
             "text": "Introduction",
-            "position": 527,
+            "position": 518,
             "id": null
           },
           {
             "level": 2,
             "text": "What the 2026 prices actually look like",
-            "position": 6543,
+            "position": 6912,
             "id": null
           },
           {
             "level": 2,
             "text": "What drives the quote: equipment is only one line",
-            "position": 12863,
+            "position": 13306,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 15640,
+            "position": 14375,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 15785,
+            "position": 14520,
             "id": null
           },
           {
             "level": 2,
             "text": "Running costs: the saving is real but conditional",
-            "position": 19776,
+            "position": 20931,
             "id": null
           },
           {
             "level": 2,
             "text": "What the evidence supports — and what it does not",
-            "position": 28672,
+            "position": 29911,
             "id": null
           },
           {
             "level": 2,
             "text": "What varies by household or case",
-            "position": 35172,
+            "position": 35564,
             "id": null
           },
           {
             "level": 2,
             "text": "Practical next steps and caveats",
-            "position": 39366,
+            "position": 39793,
             "id": null
           },
           {
             "level": 2,
             "text": "Ten-year cost of ownership: heat pump vs gas boiler",
-            "position": 44535,
+            "position": 45004,
             "id": "decision-tco-0-heading"
           },
           {
             "level": 2,
             "text": "What should be in a heat pump quote?",
-            "position": 47306,
+            "position": 47775,
             "id": "decision-comparison-1-heading"
           },
           {
             "level": 2,
             "text": "Five checks before you treat a price as real",
-            "position": 53424,
+            "position": 53893,
             "id": "decision-checklist-2-heading"
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 57431,
+            "position": 57900,
             "id": null
           }
         ],
@@ -927,116 +921,116 @@
         "headings": [
           {
             "level": 1,
-            "text": "Is a heat pump suitable for an older or poorly insulated UK home?",
+            "text": "Heat pumps for older or poorly insulated UK homes",
             "position": 0,
             "id": null
           },
           {
             "level": 2,
             "text": "Introduction",
-            "position": 590,
+            "position": 596,
             "id": null
           },
           {
             "level": 2,
             "text": "The short answer",
-            "position": 5966,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "What you are deciding between: boiler replacement, fabric-first retrofit, or not yet",
-            "position": 11862,
+            "position": 6344,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 15671,
+            "position": 12346,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 15816,
+            "position": 12491,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What you are deciding between: boiler replacement, fabric-first retrofit, or not yet",
+            "position": 13913,
             "id": null
           },
           {
             "level": 2,
             "text": "The decisive facts and costs",
-            "position": 19914,
+            "position": 19301,
             "id": null
           },
           {
             "level": 3,
             "text": "Fabric: the biggest single lever",
-            "position": 19952,
+            "position": 19339,
             "id": null
           },
           {
             "level": 3,
             "text": "Heat pumps can work, but sizing and emitters change",
-            "position": 25242,
+            "position": 25589,
             "id": null
           },
           {
             "level": 3,
             "text": "Upfront costs and grants",
-            "position": 31824,
+            "position": 31314,
             "id": null
           },
           {
             "level": 3,
             "text": "Running costs and payback",
-            "position": 36065,
+            "position": 36487,
             "id": null
           },
           {
             "level": 2,
             "text": "Risks, caveats and what could change the answer",
-            "position": 41497,
+            "position": 41957,
             "id": null
           },
           {
             "level": 2,
             "text": "A practical decision checklist",
-            "position": 48246,
+            "position": 48760,
             "id": null
           },
           {
             "level": 2,
             "text": "Three routes for an older or poorly insulated home",
-            "position": 58653,
+            "position": 59274,
             "id": "decision-matrix-0-heading"
           },
           {
             "level": 2,
             "text": "Is a heat pump right for this older home?",
-            "position": 63464,
+            "position": 64085,
             "id": "decision-who-for-1-heading"
           },
           {
             "level": 3,
             "text": "Proceed with a heat pump if…",
-            "position": 63663,
+            "position": 64284,
             "id": null
           },
           {
             "level": 3,
             "text": "Pause or plan fabric work first if…",
-            "position": 64612,
+            "position": 65233,
             "id": null
           },
           {
             "level": 2,
             "text": "Practical checklist for an older home",
-            "position": 65890,
+            "position": 66511,
             "id": "decision-checklist-2-heading"
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 70908,
+            "position": 71529,
             "id": null
           }
         ],
@@ -1062,74 +1056,74 @@
         "headings": [
           {
             "level": 1,
-            "text": "What are the common problems, maintenance needs and lifespan of a heat pump?",
+            "text": "Heat pump maintenance, common problems and lifespan",
             "position": 0,
             "id": null
           },
           {
             "level": 2,
             "text": "Introduction",
-            "position": 626,
+            "position": 1394,
             "id": null
           },
           {
             "level": 2,
             "text": "The direct answer: what goes wrong and why",
-            "position": 5146,
+            "position": 5416,
             "id": null
           },
           {
             "level": 2,
             "text": "What routine maintenance involves",
-            "position": 11167,
+            "position": 11491,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 11412,
+            "position": 11736,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 11557,
+            "position": 11881,
             "id": null
           },
           {
             "level": 2,
             "text": "How long should a heat pump last?",
-            "position": 19170,
+            "position": 19503,
             "id": null
           },
           {
             "level": 2,
             "text": "What varies by household or case",
-            "position": 24189,
+            "position": 24624,
             "id": null
           },
           {
             "level": 2,
             "text": "Practical next steps and caveats",
-            "position": 29880,
+            "position": 29567,
             "id": null
           },
           {
             "level": 2,
             "text": "Heat pump maintenance tasks and how often they are needed",
-            "position": 37315,
+            "position": 37074,
             "id": "decision-comparison-0-heading"
           },
           {
             "level": 2,
             "text": "What to ask your installer about maintenance and aftercare",
-            "position": 44556,
+            "position": 44315,
             "id": "decision-checklist-1-heading"
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 47923,
+            "position": 47682,
             "id": null
           }
         ],
@@ -1155,80 +1149,80 @@
         "headings": [
           {
             "level": 1,
-            "text": "Heat pump noise, planning permission and permitted development in the UK",
+            "text": "Heat pump noise, planning and permitted development",
             "position": 0,
             "id": null
           },
           {
             "level": 2,
             "text": "Introduction",
-            "position": 596,
+            "position": 511,
             "id": null
           },
           {
             "level": 2,
             "text": "The direct answer: usually permitted development, with conditions",
-            "position": 4114,
+            "position": 4372,
             "id": null
           },
           {
             "level": 2,
             "text": "What the permitted development conditions cover",
-            "position": 11302,
+            "position": 11632,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 12070,
+            "position": 12406,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 12215,
+            "position": 12551,
             "id": null
           },
           {
             "level": 2,
             "text": "How the MCS 020a noise assessment works",
-            "position": 18854,
+            "position": 18955,
             "id": null
           },
           {
             "level": 2,
             "text": "What differs across the UK",
-            "position": 26484,
+            "position": 26716,
             "id": null
           },
           {
             "level": 2,
             "text": "What varies by household or case",
-            "position": 29514,
+            "position": 29770,
             "id": null
           },
           {
             "level": 2,
             "text": "Practical next steps and caveats",
-            "position": 33684,
+            "position": 33976,
             "id": null
           },
           {
             "level": 2,
             "text": "Permitted development conditions for air source heat pumps in England",
-            "position": 39967,
+            "position": 40313,
             "id": "decision-comparison-0-heading"
           },
           {
             "level": 2,
             "text": "Planning and noise checks before installation",
-            "position": 45846,
+            "position": 46192,
             "id": "decision-checklist-1-heading"
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 49765,
+            "position": 50111,
             "id": null
           }
         ],
@@ -1254,80 +1248,80 @@
         "headings": [
           {
             "level": 1,
-            "text": "Smart tariffs, time of use electricity and heat pump running costs",
+            "text": "Smart tariffs and time of use heat pump running costs",
             "position": 0,
             "id": null
           },
           {
             "level": 2,
             "text": "Introduction",
-            "position": 604,
+            "position": 724,
             "id": null
           },
           {
             "level": 2,
             "text": "How heat pump running costs are priced",
-            "position": 4016,
+            "position": 4365,
             "id": null
           },
           {
             "level": 2,
             "text": "What time-of-use tariffs are and how they work",
-            "position": 8693,
+            "position": 9090,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 13701,
+            "position": 12401,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 13846,
+            "position": 12546,
             "id": null
           },
           {
             "level": 2,
             "text": "What the evidence says about savings",
-            "position": 15370,
+            "position": 15704,
             "id": null
           },
           {
             "level": 2,
             "text": "What varies by household or case",
-            "position": 21721,
+            "position": 22115,
             "id": null
           },
           {
             "level": 2,
             "text": "Practical next steps and caveats",
-            "position": 27482,
+            "position": 27911,
             "id": null
           },
           {
             "level": 2,
             "text": "Flat-rate vs time-of-use tariffs for a heat pump",
-            "position": 33861,
+            "position": 34350,
             "id": "decision-comparison-0-heading"
           },
           {
             "level": 2,
             "text": "Illustrative annual running cost: flat rate vs time-of-use",
-            "position": 39934,
+            "position": 40423,
             "id": "decision-tco-1-heading"
           },
           {
             "level": 2,
             "text": "What to check before switching to a time-of-use tariff",
-            "position": 42695,
+            "position": 43184,
             "id": "decision-checklist-2-heading"
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 46527,
+            "position": 46935,
             "id": null
           }
         ],
@@ -1353,80 +1347,80 @@
         "headings": [
           {
             "level": 1,
-            "text": "Which official data, reports and consumer sources underpin this guide?",
+            "text": "Official data and consumer sources behind this guide",
             "position": 0,
             "id": null
           },
           {
             "level": 2,
             "text": "Introduction",
-            "position": 617,
+            "position": 630,
             "id": null
           },
           {
             "level": 2,
             "text": "Official statistics and scheme rules",
-            "position": 3381,
+            "position": 3700,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 9752,
+            "position": 10155,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 9897,
+            "position": 10300,
             "id": null
           },
           {
             "level": 2,
             "text": "Independent field trials",
-            "position": 11553,
+            "position": 11782,
             "id": null
           },
           {
             "level": 2,
             "text": "Peer-reviewed research",
-            "position": 14920,
+            "position": 15179,
             "id": null
           },
           {
             "level": 2,
             "text": "Consumer and comparison sources",
-            "position": 21792,
+            "position": 22097,
             "id": null
           },
           {
             "level": 2,
             "text": "Standards and guidance",
-            "position": 28468,
+            "position": 28775,
             "id": null
           },
           {
             "level": 2,
             "text": "What the evidence does not cover",
-            "position": 32502,
+            "position": 32851,
             "id": null
           },
           {
             "level": 2,
             "text": "How to use this page",
-            "position": 37320,
+            "position": 37717,
             "id": null
           },
           {
             "level": 2,
             "text": "Source types used in this guide",
-            "position": 38873,
+            "position": 39293,
             "id": "decision-comparison-0-heading"
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 48560,
+            "position": 48966,
             "id": null
           }
         ],
@@ -1452,80 +1446,80 @@
         "headings": [
           {
             "level": 1,
-            "text": "What does installation involve, how long does it take and what disruption should homeowners expect?",
+            "text": "Heat pump installation: process, time and disruption",
             "position": 0,
             "id": null
           },
           {
             "level": 2,
             "text": "Introduction",
-            "position": 533,
+            "position": 523,
             "id": null
           },
           {
             "level": 2,
             "text": "The direct answer: a design job before it is a building job",
-            "position": 2927,
+            "position": 3201,
             "id": null
           },
           {
             "level": 2,
             "text": "The sequence, stage by stage",
-            "position": 5449,
+            "position": 5736,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 10937,
+            "position": 9852,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 11082,
+            "position": 9997,
             "id": null
           },
           {
             "level": 2,
             "text": "What drives duration and disruption",
-            "position": 16114,
+            "position": 16252,
             "id": null
           },
           {
             "level": 2,
             "text": "What the evidence shows — and what it does not",
-            "position": 20883,
+            "position": 21045,
             "id": null
           },
           {
             "level": 2,
             "text": "What varies by household or case",
-            "position": 25386,
+            "position": 25602,
             "id": null
           },
           {
             "level": 2,
             "text": "Practical next steps and caveats",
-            "position": 31390,
+            "position": 31660,
             "id": null
           },
           {
             "level": 2,
             "text": "Air source vs ground source installation: what changes",
-            "position": 37274,
+            "position": 37603,
             "id": "decision-comparison-0-heading"
           },
           {
             "level": 2,
             "text": "What to ask before work starts",
-            "position": 43383,
+            "position": 43712,
             "id": "decision-checklist-1-heading"
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 47449,
+            "position": 47778,
             "id": null
           }
         ],
@@ -1551,80 +1545,80 @@
         "headings": [
           {
             "level": 1,
-            "text": "What grants and financial support are available for heat pumps in the UK in 2026?",
+            "text": "Heat pump grants and financial support in the UK in 2026",
             "position": 0,
             "id": null
           },
           {
             "level": 2,
             "text": "Introduction",
-            "position": 540,
+            "position": 629,
             "id": null
           },
           {
             "level": 2,
             "text": "The direct answer: who gets what in 2026",
-            "position": 6379,
+            "position": 6056,
             "id": null
           },
           {
             "level": 2,
             "text": "How the money reaches a homeowner — and what drives the amount",
-            "position": 18450,
+            "position": 18253,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 25406,
+            "position": 20667,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 25551,
+            "position": 20812,
             "id": null
           },
           {
             "level": 2,
             "text": "What the official and independent evidence says",
-            "position": 30326,
+            "position": 30022,
             "id": null
           },
           {
             "level": 2,
             "text": "What varies by household and what the grant does not cover",
-            "position": 38233,
+            "position": 37935,
             "id": null
           },
           {
             "level": 2,
             "text": "Risks, caveats and what could change the answer",
-            "position": 48767,
+            "position": 48571,
             "id": null
           },
           {
             "level": 2,
             "text": "Practical next steps and caveats",
-            "position": 57160,
+            "position": 57048,
             "id": null
           },
           {
             "level": 2,
             "text": "Heat pump grants and support across the UK in 2026",
-            "position": 68150,
+            "position": 68169,
             "id": "decision-comparison-0-heading"
           },
           {
             "level": 2,
             "text": "Grant checks before you sign",
-            "position": 79193,
+            "position": 79212,
             "id": "decision-checklist-1-heading"
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 83774,
+            "position": 83761,
             "id": null
           }
         ],

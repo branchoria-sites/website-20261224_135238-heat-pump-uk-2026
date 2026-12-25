@@ -2,108 +2,108 @@
   "pages": [
     {
       "archetype": "consumer_research",
-      "item_count": 0,
+      "item_count": 5,
       "page_role": "overview",
       "source": "front_matter",
       "title": "Choosing a Heat Pump for a Typical UK Home in 2026"
     },
     {
       "archetype": "consumer_research",
-      "item_count": 0,
+      "item_count": 5,
       "page_role": "overview",
       "source": "front_matter",
-      "title": "Air source vs ground source heat pumps: which suits a typical UK home?"
+      "title": "Air source vs ground source heat pumps: which fits?"
     },
     {
       "archetype": "consumer_research",
-      "item_count": 6,
+      "item_count": 5,
       "page_role": "overview",
       "source": "front_matter",
-      "title": "The big picture: how choosing a heat pump for a typical UK home in 2026 fits together"
+      "title": "The big picture: how the heat pump decision fits together"
     },
     {
       "archetype": "consumer_research",
-      "item_count": 6,
+      "item_count": 5,
       "page_role": "overview",
       "source": "front_matter",
-      "title": "How reliable are heat pumps in cold weather, and what do independent field trials show?"
+      "title": "Heat pump reliability in cold weather: what trials show"
     },
     {
       "archetype": "consumer_research",
-      "item_count": 0,
+      "item_count": 5,
       "page_role": "overview",
       "source": "front_matter",
       "title": "What are the most common myths and questions about heat pumps?"
     },
     {
       "archetype": "consumer_research",
-      "item_count": 6,
+      "item_count": 5,
       "page_role": "overview",
       "source": "front_matter",
-      "title": "What are the key terms, units and standards homeowners should understand?"
+      "title": "Heat pump key terms, units and standards explained"
     },
     {
       "archetype": "consumer_research",
-      "item_count": 6,
+      "item_count": 5,
       "page_role": "overview",
       "source": "front_matter",
       "title": "How does a heat pump work?"
     },
     {
       "archetype": "consumer_research",
-      "item_count": 0,
+      "item_count": 5,
       "page_role": "overview",
       "source": "front_matter",
-      "title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?"
+      "title": "Heat pump costs and payback in the UK in 2026"
     },
     {
       "archetype": "consumer_research",
-      "item_count": 2,
+      "item_count": 3,
       "page_role": "overview",
       "source": "front_matter",
-      "title": "Is a heat pump suitable for an older or poorly insulated UK home?"
+      "title": "Heat pumps for older or poorly insulated UK homes"
     },
     {
       "archetype": "consumer_research",
-      "item_count": 6,
+      "item_count": 5,
       "page_role": "overview",
       "source": "front_matter",
-      "title": "What are the common problems, maintenance needs and lifespan of a heat pump?"
-    },
-    {
-      "archetype": "consumer_research",
-      "item_count": 4,
-      "page_role": "overview",
-      "source": "front_matter",
-      "title": "Heat pump noise, planning permission and permitted development in the UK"
-    },
-    {
-      "archetype": "consumer_research",
-      "item_count": 6,
-      "page_role": "overview",
-      "source": "front_matter",
-      "title": "Smart tariffs, time of use electricity and heat pump running costs"
-    },
-    {
-      "archetype": "consumer_research",
-      "item_count": 0,
-      "page_role": "overview",
-      "source": "front_matter",
-      "title": "Which official data, reports and consumer sources underpin this guide?"
+      "title": "Heat pump maintenance, common problems and lifespan"
     },
     {
       "archetype": "consumer_research",
       "item_count": 4,
       "page_role": "overview",
       "source": "front_matter",
-      "title": "What does installation involve, how long does it take and what disruption should homeowners expect?"
+      "title": "Heat pump noise, planning and permitted development"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 5,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Smart tariffs and time of use heat pump running costs"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 5,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Official data and consumer sources behind this guide"
     },
     {
       "archetype": "consumer_research",
       "item_count": 4,
       "page_role": "overview",
       "source": "front_matter",
-      "title": "What grants and financial support are available for heat pumps in the UK in 2026?"
+      "title": "Heat pump installation: process, time and disruption"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 4,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Heat pump grants and financial support in the UK in 2026"
     }
   ],
   "role_counts": {

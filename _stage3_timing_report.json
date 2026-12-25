@@ -1,273 +1,273 @@
 {
   "version": 1,
   "page_count": 15,
-  "total_page_seconds": 360.6858,
-  "average_page_seconds": 24.0457,
+  "total_page_seconds": 484.1642,
+  "average_page_seconds": 32.2776,
   "phase_totals_seconds": {
-    "media_svg": 177.3533,
-    "youtube": 173.976,
-    "content_assembly": 3.5833,
-    "quality_write": 2.379,
-    "internal_links": 1.9915,
-    "content_cleanup_final": 0.8193,
-    "monetization": 0.5668,
-    "content_cleanup_initial": 0.0097,
-    "preparation": 0.0067
+    "media_svg": 426.5467,
+    "content_assembly": 24.7397,
+    "internal_links": 11.2273,
+    "quality_write": 8.67,
+    "monetization": 7.0555,
+    "youtube": 4.0744,
+    "content_cleanup_final": 1.7274,
+    "content_cleanup_initial": 0.093,
+    "preparation": 0.0307
   },
   "slowest_pages": [
-    {
-      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 83.0957,
-      "phases": {
-        "preparation": 0.0053,
-        "content_cleanup_initial": 0.0011,
-        "internal_links": 0.3591,
-        "content_cleanup_final": 0.0687,
-        "media_svg": 11.8568,
-        "youtube": 70.2933,
-        "content_assembly": 0.3041,
-        "monetization": 0.0397,
-        "quality_write": 0.1676
-      }
-    },
-    {
-      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 61.6431,
-      "phases": {
-        "preparation": 0.0001,
-        "content_cleanup_initial": 0.0009,
-        "internal_links": 0.3057,
-        "content_cleanup_final": 0.0957,
-        "media_svg": 12.1276,
-        "youtube": 48.4928,
-        "content_assembly": 0.3723,
-        "monetization": 0.051,
-        "quality_write": 0.1969
-      }
-    },
-    {
-      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28",
-      "level": 1,
-      "outcome": "rebuilt",
-      "total_seconds": 55.7646,
-      "phases": {
-        "preparation": 0.0001,
-        "content_cleanup_initial": 0.0007,
-        "internal_links": 0.2175,
-        "content_cleanup_final": 0.0648,
-        "media_svg": 11.7069,
-        "youtube": 43.2108,
-        "content_assembly": 0.3199,
-        "monetization": 0.05,
-        "quality_write": 0.1938
-      }
-    },
-    {
-      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 23.1328,
-      "phases": {
-        "preparation": 0.0001,
-        "content_cleanup_initial": 0.0008,
-        "internal_links": 0.2455,
-        "content_cleanup_final": 0.0627,
-        "media_svg": 10.6363,
-        "youtube": 11.7451,
-        "content_assembly": 0.2298,
-        "monetization": 0.0395,
-        "quality_write": 0.173
-      }
-    },
-    {
-      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 14.322,
-      "phases": {
-        "preparation": 0.0001,
-        "content_cleanup_initial": 0.0004,
-        "internal_links": 0.0335,
-        "content_cleanup_final": 0.0432,
-        "media_svg": 13.7818,
-        "youtube": 0.021,
-        "content_assembly": 0.2502,
-        "monetization": 0.0353,
-        "quality_write": 0.1565
-      }
-    },
-    {
-      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 13.9182,
-      "phases": {
-        "preparation": 0.0001,
-        "content_cleanup_initial": 0.0004,
-        "internal_links": 0.034,
-        "content_cleanup_final": 0.0434,
-        "media_svg": 13.4854,
-        "youtube": 0.0188,
-        "content_assembly": 0.1819,
-        "monetization": 0.0293,
-        "quality_write": 0.1248
-      }
-    },
-    {
-      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 13.6854,
-      "phases": {
-        "preparation": 0.0001,
-        "content_cleanup_initial": 0.001,
-        "internal_links": 0.0472,
-        "content_cleanup_final": 0.056,
-        "media_svg": 13.0433,
-        "youtube": 0.0214,
-        "content_assembly": 0.2934,
-        "monetization": 0.0333,
-        "quality_write": 0.1896
-      }
-    },
     {
       "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 13.4147,
+      "total_seconds": 47.7116,
       "phases": {
         "preparation": 0.0001,
-        "content_cleanup_initial": 0.0005,
-        "internal_links": 0.0319,
-        "content_cleanup_final": 0.0363,
-        "media_svg": 12.906,
-        "youtube": 0.021,
-        "content_assembly": 0.2262,
-        "monetization": 0.0423,
-        "quality_write": 0.1505
-      }
-    },
-    {
-      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 12.7665,
-      "phases": {
-        "preparation": 0.0001,
-        "content_cleanup_initial": 0.0005,
-        "internal_links": 0.0291,
-        "content_cleanup_final": 0.038,
-        "media_svg": 12.3501,
-        "youtube": 0.0247,
-        "content_assembly": 0.1844,
-        "monetization": 0.0278,
-        "quality_write": 0.1118
-      }
-    },
-    {
-      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 12.5336,
-      "phases": {
-        "preparation": 0.0001,
-        "content_cleanup_initial": 0.0006,
-        "internal_links": 0.191,
-        "content_cleanup_final": 0.0403,
-        "media_svg": 11.9714,
-        "youtube": 0.019,
-        "content_assembly": 0.1674,
-        "monetization": 0.0307,
-        "quality_write": 0.113
-      }
-    },
-    {
-      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 12.1838,
-      "phases": {
-        "preparation": 0.0001,
-        "content_cleanup_initial": 0.0004,
-        "internal_links": 0.0351,
-        "content_cleanup_final": 0.0513,
-        "media_svg": 11.6965,
-        "youtube": 0.021,
-        "content_assembly": 0.2045,
-        "monetization": 0.0296,
-        "quality_write": 0.1453
+        "content_cleanup_initial": 0.0007,
+        "internal_links": 0.0389,
+        "content_cleanup_final": 0.107,
+        "media_svg": 45.2666,
+        "youtube": 0.4694,
+        "content_assembly": 0.9578,
+        "monetization": 0.6203,
+        "quality_write": 0.2508
       }
     },
     {
       "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 12.1172,
+      "total_seconds": 47.3063,
+      "phases": {
+        "preparation": 0.0004,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.2684,
+        "content_cleanup_final": 0.064,
+        "media_svg": 42.6124,
+        "youtube": 0.2802,
+        "content_assembly": 2.1876,
+        "monetization": 1.6208,
+        "quality_write": 0.2717
+      }
+    },
+    {
+      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 36.5302,
       "phases": {
         "preparation": 0.0001,
-        "content_cleanup_initial": 0.0005,
-        "internal_links": 0.0369,
-        "content_cleanup_final": 0.0515,
-        "media_svg": 11.6268,
-        "youtube": 0.0202,
-        "content_assembly": 0.1976,
-        "monetization": 0.0314,
-        "quality_write": 0.1523
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.021,
+        "content_cleanup_final": 0.0444,
+        "media_svg": 32.8616,
+        "youtube": 0.0559,
+        "content_assembly": 2.6237,
+        "monetization": 0.7197,
+        "quality_write": 0.2032
+      }
+    },
+    {
+      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 35.8054,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0349,
+        "internal_links": 0.6022,
+        "content_cleanup_final": 0.0531,
+        "media_svg": 32.8032,
+        "youtube": 0.2917,
+        "content_assembly": 1.3256,
+        "monetization": 0.3423,
+        "quality_write": 0.3524
+      }
+    },
+    {
+      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 35.3922,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0315,
+        "internal_links": 0.0978,
+        "content_cleanup_final": 0.0748,
+        "media_svg": 34.2082,
+        "youtube": 0.0675,
+        "content_assembly": 0.6676,
+        "monetization": 0.0481,
+        "quality_write": 0.1967
       }
     },
     {
       "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 10.9015,
+      "total_seconds": 34.788,
       "phases": {
         "preparation": 0.0001,
-        "content_cleanup_initial": 0.0007,
-        "internal_links": 0.1909,
-        "content_cleanup_final": 0.0607,
-        "media_svg": 10.1002,
-        "youtube": 0.0259,
-        "content_assembly": 0.2675,
-        "monetization": 0.0519,
-        "quality_write": 0.2036
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.1581,
+        "content_cleanup_final": 0.1284,
+        "media_svg": 28.4673,
+        "youtube": 0.0598,
+        "content_assembly": 5.4519,
+        "monetization": 0.1335,
+        "quality_write": 0.3884
       }
     },
     {
-      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 10.6078,
+      "total_seconds": 33.8199,
       "phases": {
         "preparation": 0.0001,
-        "content_cleanup_initial": 0.0007,
-        "internal_links": 0.1904,
-        "content_cleanup_final": 0.0511,
-        "media_svg": 9.9065,
-        "youtube": 0.0232,
-        "content_assembly": 0.2205,
-        "monetization": 0.0421,
-        "quality_write": 0.1733
+        "content_cleanup_initial": 0.0008,
+        "internal_links": 0.7194,
+        "content_cleanup_final": 0.1133,
+        "media_svg": 27.582,
+        "youtube": 0.1036,
+        "content_assembly": 3.4282,
+        "monetization": 0.5458,
+        "quality_write": 1.3268
+      }
+    },
+    {
+      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 30.4928,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0026,
+        "internal_links": 0.0393,
+        "content_cleanup_final": 0.0564,
+        "media_svg": 28.6367,
+        "youtube": 0.1044,
+        "content_assembly": 0.7507,
+        "monetization": 0.1351,
+        "quality_write": 0.7676
+      }
+    },
+    {
+      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 28.0542,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0256,
+        "content_cleanup_final": 0.0483,
+        "media_svg": 26.2768,
+        "youtube": 0.1913,
+        "content_assembly": 1.1073,
+        "monetization": 0.1368,
+        "quality_write": 0.2675
       }
     },
     {
       "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 10.5989,
+      "total_seconds": 28.0271,
       "phases": {
         "preparation": 0.0001,
-        "content_cleanup_initial": 0.0005,
-        "internal_links": 0.0437,
-        "content_cleanup_final": 0.0556,
-        "media_svg": 10.1577,
-        "youtube": 0.0178,
-        "content_assembly": 0.1636,
-        "monetization": 0.0329,
-        "quality_write": 0.127
+        "content_cleanup_initial": 0.0133,
+        "internal_links": 3.2007,
+        "content_cleanup_final": 0.1152,
+        "media_svg": 23.056,
+        "youtube": 0.4866,
+        "content_assembly": 0.3783,
+        "monetization": 0.4783,
+        "quality_write": 0.2986
+      }
+    },
+    {
+      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 27.4909,
+      "phases": {
+        "preparation": 0.029,
+        "content_cleanup_initial": 0.0042,
+        "internal_links": 2.8803,
+        "content_cleanup_final": 0.2315,
+        "media_svg": 22.1783,
+        "youtube": 0.536,
+        "content_assembly": 0.6096,
+        "monetization": 0.5386,
+        "quality_write": 0.4835
+      }
+    },
+    {
+      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 26.8297,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0008,
+        "internal_links": 0.6804,
+        "content_cleanup_final": 0.0885,
+        "media_svg": 23.2188,
+        "youtube": 0.2836,
+        "content_assembly": 1.781,
+        "monetization": 0.4006,
+        "quality_write": 0.376
+      }
+    },
+    {
+      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 26.7108,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0008,
+        "internal_links": 1.8628,
+        "content_cleanup_final": 0.2018,
+        "media_svg": 20.3059,
+        "youtube": 0.5667,
+        "content_assembly": 1.0684,
+        "monetization": 0.5779,
+        "quality_write": 2.1263
+      }
+    },
+    {
+      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 22.6871,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0007,
+        "internal_links": 0.5076,
+        "content_cleanup_final": 0.1035,
+        "media_svg": 18.9719,
+        "youtube": 0.4665,
+        "content_assembly": 0.8869,
+        "monetization": 0.6348,
+        "quality_write": 1.1151
+      }
+    },
+    {
+      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 22.518,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0004,
+        "internal_links": 0.1248,
+        "content_cleanup_final": 0.2972,
+        "media_svg": 20.101,
+        "youtube": 0.1112,
+        "content_assembly": 1.5151,
+        "monetization": 0.1229,
+        "quality_write": 0.2454
       }
     }
   ],
@@ -276,255 +276,255 @@
       "base_name": "choosing_a_heat_pump_for_a_typical_54fd28",
       "level": 1,
       "outcome": "rebuilt",
-      "total_seconds": 55.7646,
-      "phases": {
-        "preparation": 0.0001,
-        "content_cleanup_initial": 0.0007,
-        "internal_links": 0.2175,
-        "content_cleanup_final": 0.0648,
-        "media_svg": 11.7069,
-        "youtube": 43.2108,
-        "content_assembly": 0.3199,
-        "monetization": 0.05,
-        "quality_write": 0.1938
-      }
-    },
-    {
-      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 61.6431,
-      "phases": {
-        "preparation": 0.0001,
-        "content_cleanup_initial": 0.0009,
-        "internal_links": 0.3057,
-        "content_cleanup_final": 0.0957,
-        "media_svg": 12.1276,
-        "youtube": 48.4928,
-        "content_assembly": 0.3723,
-        "monetization": 0.051,
-        "quality_write": 0.1969
-      }
-    },
-    {
-      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 23.1328,
+      "total_seconds": 26.7108,
       "phases": {
         "preparation": 0.0001,
         "content_cleanup_initial": 0.0008,
-        "internal_links": 0.2455,
-        "content_cleanup_final": 0.0627,
-        "media_svg": 10.6363,
-        "youtube": 11.7451,
-        "content_assembly": 0.2298,
-        "monetization": 0.0395,
-        "quality_write": 0.173
-      }
-    },
-    {
-      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 10.6078,
-      "phases": {
-        "preparation": 0.0001,
-        "content_cleanup_initial": 0.0007,
-        "internal_links": 0.1904,
-        "content_cleanup_final": 0.0511,
-        "media_svg": 9.9065,
-        "youtube": 0.0232,
-        "content_assembly": 0.2205,
-        "monetization": 0.0421,
-        "quality_write": 0.1733
+        "internal_links": 1.8628,
+        "content_cleanup_final": 0.2018,
+        "media_svg": 20.3059,
+        "youtube": 0.5667,
+        "content_assembly": 1.0684,
+        "monetization": 0.5779,
+        "quality_write": 2.1263
       }
     },
     {
       "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 83.0957,
+      "total_seconds": 26.8297,
       "phases": {
-        "preparation": 0.0053,
-        "content_cleanup_initial": 0.0011,
-        "internal_links": 0.3591,
-        "content_cleanup_final": 0.0687,
-        "media_svg": 11.8568,
-        "youtube": 70.2933,
-        "content_assembly": 0.3041,
-        "monetization": 0.0397,
-        "quality_write": 0.1676
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0008,
+        "internal_links": 0.6804,
+        "content_cleanup_final": 0.0885,
+        "media_svg": 23.2188,
+        "youtube": 0.2836,
+        "content_assembly": 1.781,
+        "monetization": 0.4006,
+        "quality_write": 0.376
+      }
+    },
+    {
+      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 33.8199,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0008,
+        "internal_links": 0.7194,
+        "content_cleanup_final": 0.1133,
+        "media_svg": 27.582,
+        "youtube": 0.1036,
+        "content_assembly": 3.4282,
+        "monetization": 0.5458,
+        "quality_write": 1.3268
+      }
+    },
+    {
+      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 27.4909,
+      "phases": {
+        "preparation": 0.029,
+        "content_cleanup_initial": 0.0042,
+        "internal_links": 2.8803,
+        "content_cleanup_final": 0.2315,
+        "media_svg": 22.1783,
+        "youtube": 0.536,
+        "content_assembly": 0.6096,
+        "monetization": 0.5386,
+        "quality_write": 0.4835
+      }
+    },
+    {
+      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 22.6871,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0007,
+        "internal_links": 0.5076,
+        "content_cleanup_final": 0.1035,
+        "media_svg": 18.9719,
+        "youtube": 0.4665,
+        "content_assembly": 0.8869,
+        "monetization": 0.6348,
+        "quality_write": 1.1151
       }
     },
     {
       "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 10.9015,
+      "total_seconds": 34.788,
       "phases": {
         "preparation": 0.0001,
-        "content_cleanup_initial": 0.0007,
-        "internal_links": 0.1909,
-        "content_cleanup_final": 0.0607,
-        "media_svg": 10.1002,
-        "youtube": 0.0259,
-        "content_assembly": 0.2675,
-        "monetization": 0.0519,
-        "quality_write": 0.2036
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.1581,
+        "content_cleanup_final": 0.1284,
+        "media_svg": 28.4673,
+        "youtube": 0.0598,
+        "content_assembly": 5.4519,
+        "monetization": 0.1335,
+        "quality_write": 0.3884
       }
     },
     {
       "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 10.5989,
+      "total_seconds": 28.0271,
       "phases": {
         "preparation": 0.0001,
-        "content_cleanup_initial": 0.0005,
-        "internal_links": 0.0437,
-        "content_cleanup_final": 0.0556,
-        "media_svg": 10.1577,
-        "youtube": 0.0178,
-        "content_assembly": 0.1636,
-        "monetization": 0.0329,
-        "quality_write": 0.127
+        "content_cleanup_initial": 0.0133,
+        "internal_links": 3.2007,
+        "content_cleanup_final": 0.1152,
+        "media_svg": 23.056,
+        "youtube": 0.4866,
+        "content_assembly": 0.3783,
+        "monetization": 0.4783,
+        "quality_write": 0.2986
       }
     },
     {
       "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 12.5336,
+      "total_seconds": 35.8054,
       "phases": {
         "preparation": 0.0001,
-        "content_cleanup_initial": 0.0006,
-        "internal_links": 0.191,
-        "content_cleanup_final": 0.0403,
-        "media_svg": 11.9714,
-        "youtube": 0.019,
-        "content_assembly": 0.1674,
-        "monetization": 0.0307,
-        "quality_write": 0.113
+        "content_cleanup_initial": 0.0349,
+        "internal_links": 0.6022,
+        "content_cleanup_final": 0.0531,
+        "media_svg": 32.8032,
+        "youtube": 0.2917,
+        "content_assembly": 1.3256,
+        "monetization": 0.3423,
+        "quality_write": 0.3524
       }
     },
     {
       "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 12.1172,
+      "total_seconds": 47.3063,
       "phases": {
-        "preparation": 0.0001,
-        "content_cleanup_initial": 0.0005,
-        "internal_links": 0.0369,
-        "content_cleanup_final": 0.0515,
-        "media_svg": 11.6268,
-        "youtube": 0.0202,
-        "content_assembly": 0.1976,
-        "monetization": 0.0314,
-        "quality_write": 0.1523
-      }
-    },
-    {
-      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 13.4147,
-      "phases": {
-        "preparation": 0.0001,
-        "content_cleanup_initial": 0.0005,
-        "internal_links": 0.0319,
-        "content_cleanup_final": 0.0363,
-        "media_svg": 12.906,
-        "youtube": 0.021,
-        "content_assembly": 0.2262,
-        "monetization": 0.0423,
-        "quality_write": 0.1505
+        "preparation": 0.0004,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.2684,
+        "content_cleanup_final": 0.064,
+        "media_svg": 42.6124,
+        "youtube": 0.2802,
+        "content_assembly": 2.1876,
+        "monetization": 1.6208,
+        "quality_write": 0.2717
       }
     },
     {
       "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 14.322,
+      "total_seconds": 35.3922,
       "phases": {
         "preparation": 0.0001,
-        "content_cleanup_initial": 0.0004,
-        "internal_links": 0.0335,
-        "content_cleanup_final": 0.0432,
-        "media_svg": 13.7818,
-        "youtube": 0.021,
-        "content_assembly": 0.2502,
-        "monetization": 0.0353,
-        "quality_write": 0.1565
+        "content_cleanup_initial": 0.0315,
+        "internal_links": 0.0978,
+        "content_cleanup_final": 0.0748,
+        "media_svg": 34.2082,
+        "youtube": 0.0675,
+        "content_assembly": 0.6676,
+        "monetization": 0.0481,
+        "quality_write": 0.1967
       }
     },
     {
-      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4",
+      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 13.6854,
+      "total_seconds": 47.7116,
       "phases": {
         "preparation": 0.0001,
-        "content_cleanup_initial": 0.001,
-        "internal_links": 0.0472,
-        "content_cleanup_final": 0.056,
-        "media_svg": 13.0433,
-        "youtube": 0.0214,
-        "content_assembly": 0.2934,
-        "monetization": 0.0333,
-        "quality_write": 0.1896
+        "content_cleanup_initial": 0.0007,
+        "internal_links": 0.0389,
+        "content_cleanup_final": 0.107,
+        "media_svg": 45.2666,
+        "youtube": 0.4694,
+        "content_assembly": 0.9578,
+        "monetization": 0.6203,
+        "quality_write": 0.2508
       }
     },
     {
       "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 13.9182,
+      "total_seconds": 28.0542,
       "phases": {
         "preparation": 0.0001,
-        "content_cleanup_initial": 0.0004,
-        "internal_links": 0.034,
-        "content_cleanup_final": 0.0434,
-        "media_svg": 13.4854,
-        "youtube": 0.0188,
-        "content_assembly": 0.1819,
-        "monetization": 0.0293,
-        "quality_write": 0.1248
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0256,
+        "content_cleanup_final": 0.0483,
+        "media_svg": 26.2768,
+        "youtube": 0.1913,
+        "content_assembly": 1.1073,
+        "monetization": 0.1368,
+        "quality_write": 0.2675
       }
     },
     {
-      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7",
+      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 12.1838,
+      "total_seconds": 30.4928,
       "phases": {
         "preparation": 0.0001,
-        "content_cleanup_initial": 0.0004,
-        "internal_links": 0.0351,
-        "content_cleanup_final": 0.0513,
-        "media_svg": 11.6965,
-        "youtube": 0.021,
-        "content_assembly": 0.2045,
-        "monetization": 0.0296,
-        "quality_write": 0.1453
+        "content_cleanup_initial": 0.0026,
+        "internal_links": 0.0393,
+        "content_cleanup_final": 0.0564,
+        "media_svg": 28.6367,
+        "youtube": 0.1044,
+        "content_assembly": 0.7507,
+        "monetization": 0.1351,
+        "quality_write": 0.7676
       }
     },
     {
       "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 12.7665,
+      "total_seconds": 36.5302,
       "phases": {
         "preparation": 0.0001,
-        "content_cleanup_initial": 0.0005,
-        "internal_links": 0.0291,
-        "content_cleanup_final": 0.038,
-        "media_svg": 12.3501,
-        "youtube": 0.0247,
-        "content_assembly": 0.1844,
-        "monetization": 0.0278,
-        "quality_write": 0.1118
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.021,
+        "content_cleanup_final": 0.0444,
+        "media_svg": 32.8616,
+        "youtube": 0.0559,
+        "content_assembly": 2.6237,
+        "monetization": 0.7197,
+        "quality_write": 0.2032
+      }
+    },
+    {
+      "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 22.518,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0004,
+        "internal_links": 0.1248,
+        "content_cleanup_final": 0.2972,
+        "media_svg": 20.101,
+        "youtube": 0.1112,
+        "content_assembly": 1.5151,
+        "monetization": 0.1229,
+        "quality_write": 0.2454
       }
     }
   ],
@@ -541,200 +541,200 @@
     "reused_pages": 0,
     "rebuilt_pages": 15,
     "error_pages": 0,
-    "page_work_wall_seconds": 133.997,
-    "rebuilt_pages_per_minute": 6.7166,
-    "queued_rebuild_pages_per_minute": 6.7166,
-    "apparent_page_work_speedup": 2.6917,
+    "page_work_wall_seconds": 221.721,
+    "rebuilt_pages_per_minute": 4.0592,
+    "queued_rebuild_pages_per_minute": 4.0592,
+    "apparent_page_work_speedup": 2.1837,
     "worker_cpu_clock": "process",
-    "worker_cpu_seconds": 184.4061,
-    "worker_process_cpu_seconds": 184.4061,
-    "worker_thread_cpu_seconds": 183.7969,
-    "worker_cpu_to_wall_ratio": 1.3762,
-    "page_work_parallel_efficiency": 0.8972,
-    "worker_cpu_per_slot": 0.4587,
+    "worker_cpu_seconds": 177.3905,
+    "worker_process_cpu_seconds": 177.3905,
+    "worker_thread_cpu_seconds": 176.75,
+    "worker_cpu_to_wall_ratio": 0.8001,
+    "page_work_parallel_efficiency": 0.7279,
+    "worker_cpu_per_slot": 0.2667,
     "youtube_cache_prepare": {
-      "entries": 18,
-      "updated": false,
-      "elapsed_seconds": 0.0031
+      "entries": 24,
+      "updated": true,
+      "elapsed_seconds": 0.2393
     },
     "process_worker_diagnostics": {
       "completed_pages": 15,
       "successful_pages": 15,
       "failed_pages": 0,
       "worker_summary": {
-        "36980": {
-          "pages": 6,
-          "successes": 6,
-          "failures": 0,
-          "total_worker_seconds": 127.8254,
-          "max_worker_seconds": 55.7712,
-          "total_worker_process_cpu_seconds": 72.7343,
-          "total_worker_thread_cpu_seconds": 72.4999,
-          "total_worker_cpu_seconds": 72.7343,
-          "last_base_name": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7"
-        },
-        "6088": {
+        "30832": {
           "pages": 5,
           "successes": 5,
           "failures": 0,
-          "total_worker_seconds": 110.2153,
-          "max_worker_seconds": 61.6509,
-          "total_worker_process_cpu_seconds": 61.5625,
-          "total_worker_thread_cpu_seconds": 61.4845,
-          "total_worker_cpu_seconds": 61.5625,
-          "last_base_name": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5"
+          "total_worker_seconds": 173.6452,
+          "max_worker_seconds": 47.3142,
+          "total_worker_process_cpu_seconds": 58.7187,
+          "total_worker_thread_cpu_seconds": 58.5937,
+          "total_worker_cpu_seconds": 58.7187,
+          "last_base_name": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4"
         },
-        "8440": {
+        "43460": {
+          "pages": 6,
+          "successes": 6,
+          "failures": 0,
+          "total_worker_seconds": 171.8528,
+          "max_worker_seconds": 35.8812,
+          "total_worker_process_cpu_seconds": 69.6561,
+          "total_worker_thread_cpu_seconds": 69.2812,
+          "total_worker_cpu_seconds": 69.6561,
+          "last_base_name": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7"
+        },
+        "27724": {
           "pages": 4,
           "successes": 4,
           "failures": 0,
-          "total_worker_seconds": 122.7418,
-          "max_worker_seconds": 83.1026,
-          "total_worker_process_cpu_seconds": 50.1093,
-          "total_worker_thread_cpu_seconds": 49.8125,
-          "total_worker_cpu_seconds": 50.1093,
+          "total_worker_seconds": 140.0238,
+          "max_worker_seconds": 47.7534,
+          "total_worker_process_cpu_seconds": 49.0157,
+          "total_worker_thread_cpu_seconds": 48.8751,
+          "total_worker_cpu_seconds": 49.0157,
           "last_base_name": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6"
         }
       },
       "slowest_worker_pages": [
         {
-          "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
-          "level": 2,
-          "success": true,
-          "worker_pid": 8440,
-          "worker_duration_seconds": 83.1026,
-          "worker_process_cpu_seconds": 16.1406,
-          "worker_thread_cpu_seconds": 16.1094,
-          "total_seconds": 83.0957,
-          "worker_started_at_utc": "2026-12-25T12:24:49.278298Z",
-          "worker_finished_at_utc": "2026-12-25T12:26:12.374063Z",
-          "result_merge_seconds": 0.0
-        },
-        {
-          "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
-          "level": 2,
-          "success": true,
-          "worker_pid": 6088,
-          "worker_duration_seconds": 61.6509,
-          "worker_process_cpu_seconds": 18.125,
-          "worker_thread_cpu_seconds": 18.0938,
-          "total_seconds": 61.6431,
-          "worker_started_at_utc": "2026-12-25T12:24:54.565096Z",
-          "worker_finished_at_utc": "2026-12-25T12:25:56.208271Z",
-          "result_merge_seconds": 0.0
-        },
-        {
-          "base_name": "choosing_a_heat_pump_for_a_typical_54fd28",
-          "level": 1,
-          "success": true,
-          "worker_pid": 36980,
-          "worker_duration_seconds": 55.7712,
-          "worker_process_cpu_seconds": 16.9375,
-          "worker_thread_cpu_seconds": 16.8906,
-          "total_seconds": 55.7646,
-          "worker_started_at_utc": "2026-12-25T12:24:43.747231Z",
-          "worker_finished_at_utc": "2026-12-25T12:25:39.511855Z",
-          "result_merge_seconds": 0.0
-        },
-        {
-          "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
-          "level": 2,
-          "success": true,
-          "worker_pid": 36980,
-          "worker_duration_seconds": 23.1396,
-          "worker_process_cpu_seconds": 12.3594,
-          "worker_thread_cpu_seconds": 12.3594,
-          "total_seconds": 23.1328,
-          "worker_started_at_utc": "2026-12-25T12:25:39.518992Z",
-          "worker_finished_at_utc": "2026-12-25T12:26:02.651803Z",
-          "result_merge_seconds": 0.0
-        },
-        {
-          "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3",
-          "level": 2,
-          "success": true,
-          "worker_pid": 8440,
-          "worker_duration_seconds": 14.3284,
-          "worker_process_cpu_seconds": 11.7812,
-          "worker_thread_cpu_seconds": 11.625,
-          "total_seconds": 14.322,
-          "worker_started_at_utc": "2026-12-25T12:26:24.920792Z",
-          "worker_finished_at_utc": "2026-12-25T12:26:39.242831Z",
-          "result_merge_seconds": 0.0
-        },
-        {
-          "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5",
-          "level": 2,
-          "success": true,
-          "worker_pid": 6088,
-          "worker_duration_seconds": 13.9245,
-          "worker_process_cpu_seconds": 11.1562,
-          "worker_thread_cpu_seconds": 11.1094,
-          "total_seconds": 13.9182,
-          "worker_started_at_utc": "2026-12-25T12:26:30.857949Z",
-          "worker_finished_at_utc": "2026-12-25T12:26:44.776159Z",
-          "result_merge_seconds": 0.0
-        },
-        {
-          "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4",
-          "level": 2,
-          "success": true,
-          "worker_pid": 36980,
-          "worker_duration_seconds": 13.6928,
-          "worker_process_cpu_seconds": 11.0625,
-          "worker_thread_cpu_seconds": 10.9531,
-          "total_seconds": 13.6854,
-          "worker_started_at_utc": "2026-12-25T12:26:25.692273Z",
-          "worker_finished_at_utc": "2026-12-25T12:26:39.377686Z",
-          "result_merge_seconds": 0.0
-        },
-        {
           "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2",
           "level": 2,
           "success": true,
-          "worker_pid": 6088,
-          "worker_duration_seconds": 13.4208,
-          "worker_process_cpu_seconds": 11.4219,
-          "worker_thread_cpu_seconds": 11.4219,
-          "total_seconds": 13.4147,
-          "worker_started_at_utc": "2026-12-25T12:26:17.436684Z",
-          "worker_finished_at_utc": "2026-12-25T12:26:30.851447Z",
+          "worker_pid": 27724,
+          "worker_duration_seconds": 47.7534,
+          "worker_process_cpu_seconds": 12.7344,
+          "worker_thread_cpu_seconds": 12.7344,
+          "total_seconds": 47.7116,
+          "worker_started_at_utc": "2026-12-25T21:29:01.386532Z",
+          "worker_finished_at_utc": "2026-12-25T21:29:49.098173Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1",
+          "level": 2,
+          "success": true,
+          "worker_pid": 30832,
+          "worker_duration_seconds": 47.3142,
+          "worker_process_cpu_seconds": 11.7812,
+          "worker_thread_cpu_seconds": 11.7812,
+          "total_seconds": 47.3063,
+          "worker_started_at_utc": "2026-12-25T21:28:58.322110Z",
+          "worker_finished_at_utc": "2026-12-25T21:29:45.628444Z",
           "result_merge_seconds": 0.0
         },
         {
           "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6",
           "level": 2,
           "success": true,
-          "worker_pid": 8440,
-          "worker_duration_seconds": 12.7718,
-          "worker_process_cpu_seconds": 11.1406,
-          "worker_thread_cpu_seconds": 11.0312,
-          "total_seconds": 12.7665,
-          "worker_started_at_utc": "2026-12-25T12:26:39.249705Z",
-          "worker_finished_at_utc": "2026-12-25T12:26:52.016242Z",
+          "worker_pid": 27724,
+          "worker_duration_seconds": 36.6529,
+          "worker_process_cpu_seconds": 12.1094,
+          "worker_thread_cpu_seconds": 11.9688,
+          "total_seconds": 36.5302,
+          "worker_started_at_utc": "2026-12-25T21:29:49.141113Z",
+          "worker_finished_at_utc": "2026-12-25T21:30:25.671350Z",
           "result_merge_seconds": 0.0
         },
         {
           "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2",
           "level": 2,
           "success": true,
-          "worker_pid": 8440,
-          "worker_duration_seconds": 12.539,
-          "worker_process_cpu_seconds": 11.0469,
-          "worker_thread_cpu_seconds": 11.0469,
-          "total_seconds": 12.5336,
-          "worker_started_at_utc": "2026-12-25T12:26:12.381383Z",
-          "worker_finished_at_utc": "2026-12-25T12:26:24.915017Z",
+          "worker_pid": 43460,
+          "worker_duration_seconds": 35.8812,
+          "worker_process_cpu_seconds": 10.7031,
+          "worker_thread_cpu_seconds": 10.7031,
+          "total_seconds": 35.8054,
+          "worker_started_at_utc": "2026-12-25T21:28:34.590892Z",
+          "worker_finished_at_utc": "2026-12-25T21:29:10.396301Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3",
+          "level": 2,
+          "success": true,
+          "worker_pid": 43460,
+          "worker_duration_seconds": 35.3994,
+          "worker_process_cpu_seconds": 11.875,
+          "worker_thread_cpu_seconds": 11.6875,
+          "total_seconds": 35.3922,
+          "worker_started_at_utc": "2026-12-25T21:29:10.472522Z",
+          "worker_finished_at_utc": "2026-12-25T21:29:45.864805Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+          "level": 2,
+          "success": true,
+          "worker_pid": 30832,
+          "worker_duration_seconds": 34.9558,
+          "worker_process_cpu_seconds": 12.0938,
+          "worker_thread_cpu_seconds": 12.0938,
+          "total_seconds": 34.788,
+          "worker_started_at_utc": "2026-12-25T21:28:23.293483Z",
+          "worker_finished_at_utc": "2026-12-25T21:28:58.081561Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+          "level": 2,
+          "success": true,
+          "worker_pid": 30832,
+          "worker_duration_seconds": 34.0014,
+          "worker_process_cpu_seconds": 11.5156,
+          "worker_thread_cpu_seconds": 11.5156,
+          "total_seconds": 33.8199,
+          "worker_started_at_utc": "2026-12-25T21:27:49.291455Z",
+          "worker_finished_at_utc": "2026-12-25T21:28:23.111435Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4",
+          "level": 2,
+          "success": true,
+          "worker_pid": 30832,
+          "worker_duration_seconds": 30.5629,
+          "worker_process_cpu_seconds": 11.7031,
+          "worker_thread_cpu_seconds": 11.5781,
+          "total_seconds": 30.4928,
+          "worker_started_at_utc": "2026-12-25T21:29:45.636733Z",
+          "worker_finished_at_utc": "2026-12-25T21:30:16.129610Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5",
+          "level": 2,
+          "success": true,
+          "worker_pid": 43460,
+          "worker_duration_seconds": 28.1095,
+          "worker_process_cpu_seconds": 12.1406,
+          "worker_thread_cpu_seconds": 12.0938,
+          "total_seconds": 28.0542,
+          "worker_started_at_utc": "2026-12-25T21:29:45.872478Z",
+          "worker_finished_at_utc": "2026-12-25T21:30:13.926682Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+          "level": 2,
+          "success": true,
+          "worker_pid": 27724,
+          "worker_duration_seconds": 28.1016,
+          "worker_process_cpu_seconds": 11.4375,
+          "worker_thread_cpu_seconds": 11.4375,
+          "total_seconds": 28.0271,
+          "worker_started_at_utc": "2026-12-25T21:28:33.244669Z",
+          "worker_finished_at_utc": "2026-12-25T21:29:01.271867Z",
           "result_merge_seconds": 0.0
         }
       ],
       "cpu_clock": "process",
-      "worker_cpu_seconds": 184.4061,
-      "total_worker_cpu_seconds": 184.4061,
-      "worker_process_cpu_seconds": 184.4061,
-      "worker_thread_cpu_seconds": 183.7969,
-      "total_worker_process_cpu_seconds": 184.4061,
-      "total_worker_thread_cpu_seconds": 183.7969
+      "worker_cpu_seconds": 177.3905,
+      "total_worker_cpu_seconds": 177.3905,
+      "worker_process_cpu_seconds": 177.3905,
+      "worker_thread_cpu_seconds": 176.75,
+      "total_worker_process_cpu_seconds": 177.3905,
+      "total_worker_thread_cpu_seconds": 176.75
     }
   }
 }

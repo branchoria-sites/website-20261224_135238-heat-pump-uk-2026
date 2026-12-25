@@ -7,13 +7,9 @@
    "url": "/choosing-a-heat-pump-for-a-typical-uk/",
    "title": "Choosing a Heat Pump for a Typical UK Home in 2026",
    "description": "For most typical gas-heated UK homes in 2026, a heat pump is a credible replacement for a boiler \u2014 but only when the home is surveyed properly, insulated...",
-   "word_count": 2428,
-   "section_count": 11,
+   "word_count": 2297,
+   "section_count": 10,
    "sections": [
-    {
-     "level": 2,
-     "text": "Introduction"
-    },
     {
      "level": 2,
      "text": "The short answer"
@@ -55,11 +51,11 @@
      "text": "Endnotes"
     }
    ],
-   "citation_count": 68,
+   "citation_count": 59,
    "unique_sources": 14,
    "modality_counts": {
-    "statement": 83,
-    "inference": 5,
+    "statement": 82,
+    "inference": 6,
     "disputed": 3,
     "reported_fact": 3,
     "speculation": 2
@@ -67,9 +63,9 @@
   },
   {
    "url": "/air-source-vs-ground-source-heat-pumps/",
-   "title": "Air source vs ground source heat pumps: which suits a typical UK home?",
+   "title": "Air source vs ground source heat pumps: which fits?",
    "description": "A comparison page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 2083,
+   "word_count": 2090,
    "section_count": 8,
    "sections": [
     {
@@ -108,17 +104,17 @@
    "citation_count": 76,
    "unique_sources": 18,
    "modality_counts": {
-    "statement": 74,
+    "statement": 79,
     "inference": 6,
     "reported_fact": 2,
     "speculation": 1
    }
   },
   {
-   "url": "/the-big-picture/",
-   "title": "The big picture: how choosing a heat pump for a typical UK home in 2026 fits together",
+   "url": "/the-big-picture-how-the-heat-pump/",
+   "title": "The big picture: how the heat pump decision fits together",
    "description": "A section overview page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...",
-   "word_count": 974,
+   "word_count": 981,
    "section_count": 6,
    "sections": [
     {
@@ -149,16 +145,16 @@
    "citation_count": 52,
    "unique_sources": 23,
    "modality_counts": {
-    "statement": 40,
+    "statement": 42,
     "inference": 2,
     "reported_fact": 5
    }
   },
   {
-   "url": "/how-reliable-are-heat-pumps-in-cold/",
-   "title": "How reliable are heat pumps in cold weather, and what do independent field trials show?",
+   "url": "/heat-pump-reliability-in-cold-weather/",
+   "title": "Heat pump reliability in cold weather: what trials show",
    "description": "A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 1284,
+   "word_count": 1291,
    "section_count": 7,
    "sections": [
     {
@@ -193,7 +189,7 @@
    "citation_count": 56,
    "unique_sources": 16,
    "modality_counts": {
-    "statement": 50,
+    "statement": 52,
     "reported_fact": 5,
     "inference": 3
    }
@@ -202,7 +198,7 @@
    "url": "/what-are-the-most-common-myths/",
    "title": "What are the most common myths and questions about heat pumps?",
    "description": "A faq page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that answers...",
-   "word_count": 1529,
+   "word_count": 1530,
    "section_count": 10,
    "sections": [
     {
@@ -249,17 +245,17 @@
    "citation_count": 91,
    "unique_sources": 24,
    "modality_counts": {
-    "statement": 63,
+    "statement": 64,
     "reported_fact": 3,
     "disputed": 1,
     "inference": 1
    }
   },
   {
-   "url": "/what-are-the-key-terms-units/",
-   "title": "What are the key terms, units and standards homeowners should understand?",
+   "url": "/heat-pump-key-terms-units-and-standards/",
+   "title": "Heat pump key terms, units and standards explained",
    "description": "A glossary page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 1126,
+   "word_count": 1127,
    "section_count": 6,
    "sections": [
     {
@@ -290,7 +286,7 @@
    "citation_count": 55,
    "unique_sources": 18,
    "modality_counts": {
-    "statement": 52,
+    "statement": 53,
     "inference": 1,
     "reported_fact": 7,
     "speculation": 1
@@ -300,7 +296,7 @@
    "url": "/how-heat-pumps-work/",
    "title": "How does a heat pump work?",
    "description": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 1955,
+   "word_count": 1957,
    "section_count": 8,
    "sections": [
     {
@@ -321,7 +317,7 @@
     },
     {
      "level": 2,
-     "text": "What the evidence and official [sources]({{ 'which-official-data-reports-and-consumer/' | relative_url }}) show"
+     "text": "What the evidence and official [sources]({{ 'official-data-and-consumer-sources/' | relative_url }}) show"
     },
     {
      "level": 2,
@@ -339,16 +335,16 @@
    "citation_count": 85,
    "unique_sources": 15,
    "modality_counts": {
-    "statement": 80,
+    "statement": 82,
     "reported_fact": 6,
     "inference": 1
    }
   },
   {
    "url": "/costs-and-payback/",
-   "title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?",
+   "title": "Heat pump costs and payback in the UK in 2026",
    "description": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 2038,
+   "word_count": 2042,
    "section_count": 8,
    "sections": [
     {
@@ -387,7 +383,7 @@
    "citation_count": 56,
    "unique_sources": 20,
    "modality_counts": {
-    "statement": 81,
+    "statement": 84,
     "inference": 6,
     "reported_fact": 6,
     "disputed": 1
@@ -395,9 +391,9 @@
   },
   {
    "url": "/suitability-for-older-homes/",
-   "title": "Is a heat pump suitable for an older or poorly insulated UK home?",
+   "title": "Heat pumps for older or poorly insulated UK homes",
    "description": "A decision guide page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 2603,
+   "word_count": 2606,
    "section_count": 11,
    "sections": [
     {
@@ -448,8 +444,8 @@
    "citation_count": 75,
    "unique_sources": 19,
    "modality_counts": {
-    "statement": 89,
-    "inference": 14,
+    "statement": 95,
+    "inference": 15,
     "speculation": 3,
     "reported_fact": 5,
     "disputed": 1
@@ -457,7 +453,7 @@
   },
   {
    "url": "/maintenance-and-lifespan/",
-   "title": "What are the common problems, maintenance needs and lifespan of a heat pump?",
+   "title": "Heat pump maintenance, common problems and lifespan",
    "description": "A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
    "word_count": 1180,
    "section_count": 7,
@@ -494,7 +490,7 @@
    "citation_count": 50,
    "unique_sources": 14,
    "modality_counts": {
-    "statement": 43,
+    "statement": 44,
     "inference": 2,
     "reported_fact": 4,
     "speculation": 2
@@ -502,7 +498,7 @@
   },
   {
    "url": "/noise-and-planning/",
-   "title": "Heat pump noise, planning permission and permitted development in the UK",
+   "title": "Heat pump noise, planning and permitted development",
    "description": "A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
    "word_count": 1139,
    "section_count": 8,
@@ -550,10 +546,10 @@
    }
   },
   {
-   "url": "/smart-tariffs-time-of-use-electricity/",
-   "title": "Smart tariffs, time of use electricity and heat pump running costs",
+   "url": "/smart-tariffs-and-time-of-use-heat-pump/",
+   "title": "Smart tariffs and time of use heat pump running costs",
    "description": "A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 1099,
+   "word_count": 1109,
    "section_count": 7,
    "sections": [
     {
@@ -588,17 +584,17 @@
    "citation_count": 48,
    "unique_sources": 13,
    "modality_counts": {
-    "statement": 44,
+    "statement": 45,
     "inference": 6,
     "disputed": 1,
     "reported_fact": 1
    }
   },
   {
-   "url": "/which-official-data-reports-and-consumer/",
-   "title": "Which official data, reports and consumer sources underpin this guide?",
+   "url": "/official-data-and-consumer-sources/",
+   "title": "Official data and consumer sources behind this guide",
    "description": "A sources page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that answers...",
-   "word_count": 1015,
+   "word_count": 1019,
    "section_count": 9,
    "sections": [
     {
@@ -641,7 +637,7 @@
    "citation_count": 57,
    "unique_sources": 35,
    "modality_counts": {
-    "statement": 46,
+    "statement": 47,
     "reported_fact": 4,
     "disputed": 1,
     "inference": 3
@@ -649,9 +645,9 @@
   },
   {
    "url": "/installation-process/",
-   "title": "What does installation involve, how long does it take and what disruption should homeowners expect?",
+   "title": "Heat pump installation: process, time and disruption",
    "description": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 1775,
+   "word_count": 1784,
    "section_count": 8,
    "sections": [
     {
@@ -690,17 +686,17 @@
    "citation_count": 45,
    "unique_sources": 19,
    "modality_counts": {
-    "statement": 68,
+    "statement": 72,
     "inference": 4,
     "reported_fact": 3,
     "speculation": 1
    }
   },
   {
-   "url": "/what-grants-and-financial-support/",
-   "title": "What grants and financial support are available for heat pumps in the UK in 2026?",
+   "url": "/heat-pump-grants-and-financial-support/",
+   "title": "Heat pump grants and financial support in the UK in 2026",
    "description": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 1994,
+   "word_count": 2002,
    "section_count": 8,
    "sections": [
     {
@@ -739,7 +735,7 @@
    "citation_count": 110,
    "unique_sources": 20,
    "modality_counts": {
-    "statement": 88,
+    "statement": 89,
     "inference": 4,
     "reported_fact": 1,
     "disputed": 2
@@ -754,22 +750,22 @@
    "cited_by": 80
   },
   {
-   "href": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
-   "label": "es.catapult.org.uk",
-   "domain": "es.catapult.org.uk",
-   "cited_by": 66
-  },
-  {
    "href": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
    "label": "energysavingtrust.org.uk",
    "domain": "energysavingtrust.org.uk",
-   "cited_by": 66
+   "cited_by": 64
+  },
+  {
+   "href": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
+   "label": "es.catapult.org.uk",
+   "domain": "es.catapult.org.uk",
+   "cited_by": 64
   },
   {
    "href": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
    "label": "iea.org",
    "domain": "iea.org",
-   "cited_by": 60
+   "cited_by": 59
   },
   {
    "href": "https://www.iea.org/reports/energy-efficiency-2024/does-a-heat-pump-work-in-a-house-with-poor-insulation",
@@ -781,7 +777,7 @@
    "href": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
    "label": "gov.uk",
    "domain": "gov.uk",
-   "cited_by": 47
+   "cited_by": 46
   },
   {
    "href": "https://www.gov.uk/apply-boiler-upgrade-scheme",
@@ -790,34 +786,34 @@
    "cited_by": 35
   },
   {
-   "href": "https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump",
-   "label": "carbonbrief.org",
-   "domain": "carbonbrief.org",
-   "cited_by": 32
-  },
-  {
    "href": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd",
    "label": "which.co.uk",
    "domain": "which.co.uk",
    "cited_by": 31
   },
   {
+   "href": "https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump",
+   "label": "carbonbrief.org",
+   "domain": "carbonbrief.org",
+   "cited_by": 31
+  },
+  {
    "href": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
    "label": "ofgem.gov.uk",
    "domain": "ofgem.gov.uk",
-   "cited_by": 30
-  },
-  {
-   "href": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
-   "label": "ofgem.gov.uk",
-   "domain": "ofgem.gov.uk",
-   "cited_by": 28
+   "cited_by": 29
   },
   {
    "href": "https://www.nesta.org.uk/blog/can-time-of-use-tariffs-make-heat-pumps-cheaper-to-run/",
    "label": "nesta.org.uk",
    "domain": "nesta.org.uk",
    "cited_by": 28
+  },
+  {
+   "href": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
+   "label": "ofgem.gov.uk",
+   "domain": "ofgem.gov.uk",
+   "cited_by": 27
   },
   {
    "href": "https://www.which.co.uk/reviews/ground-and-air-source-heat-pumps/article/what-its-really-like-to-have-a-heat-pump-aa4Ek3X3T7qI",
@@ -1133,105 +1129,6 @@
   }
  ],
  "claims": [
-  {
-   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
-   "text": "For most typical gas-heated UK homes in 2026, a heat pump is a credible replacement for a boiler \u2014 but only when the home is surveyed properly, insulated where needed, sized for its actual heat loss and installed by someone who understands low-temperature heating .",
-   "modality": "statement",
-   "markers": [
-    6,
-    7,
-    8
-   ],
-   "refs": [
-    {
-     "marker": 6,
-     "href": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
-     "domain": "es.catapult.org.uk",
-     "label": "es.catapult.org.uk"
-    },
-    {
-     "marker": 7,
-     "href": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
-     "domain": "iea.org",
-     "label": "iea.org"
-    },
-    {
-     "marker": 8,
-     "href": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
-     "domain": "energysavingtrust.org.uk",
-     "label": "energysavingtrust.org.uk"
-    }
-   ]
-  },
-  {
-   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
-   "text": "Air source is the practical default for most households, while ground source is a specialist option rather than the norm .",
-   "modality": "statement",
-   "markers": [
-    6,
-    8
-   ],
-   "refs": [
-    {
-     "marker": 6,
-     "href": "https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/",
-     "domain": "es.catapult.org.uk",
-     "label": "es.catapult.org.uk"
-    },
-    {
-     "marker": 8,
-     "href": "https://energysavingtrust.org.uk/energy-at-home/heat-pumps/",
-     "domain": "energysavingtrust.org.uk",
-     "label": "energysavingtrust.org.uk"
-    }
-   ]
-  },
-  {
-   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
-   "text": "The financial case is real but conditional: the Boiler Upgrade Scheme provides a fixed \u00a37,500 grant towards an air source or ground source heat pump in England and Wales, with \u00a39,000 for eligible households replacing oil or LPG heating until 31 March 2027 .",
-   "modality": "statement",
-   "markers": [
-    2,
-    3
-   ],
-   "refs": [
-    {
-     "marker": 2,
-     "href": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
-     "domain": "gov.uk",
-     "label": "gov.uk"
-    },
-    {
-     "marker": 3,
-     "href": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
-     "domain": "ofgem.gov.uk",
-     "label": "ofgem.gov.uk"
-    }
-   ]
-  },
-  {
-   "page": "/choosing-a-heat-pump-for-a-typical-uk/",
-   "text": "Running costs depend heavily on the tariff, the fabric of the home and the quality of the installation, not just the headline efficiency of the unit .",
-   "modality": "statement",
-   "markers": [
-    9,
-    14
-   ],
-   "refs": [
-    {
-     "marker": 9,
-     "href": "https://www.carbonbrief.org/factcheck-what-it-really-costs-to-heat-a-home-in-the-uk-with-a-heat-pump",
-     "domain": "carbonbrief.org",
-     "label": "carbonbrief.org"
-    },
-    {
-     "marker": 14,
-     "href": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
-     "domain": "ofgem.gov.uk",
-     "label": "ofgem.gov.uk"
-    }
-   ]
-  },
   {
    "page": "/choosing-a-heat-pump-for-a-typical-uk/",
    "text": "The same heat pump can be efficient and comfortable in one home and disappointing in another if it is oversized, poorly commissioned or left running at boiler-like flow temperatures .",
@@ -1787,7 +1684,7 @@
   },
   {
    "page": "/choosing-a-heat-pump-for-a-typical-uk/",
-   "text": "On running costs, Carbon Brief\u2019s factcheck reported that Nesta estimates typical households could save nearly \u00a3300 a year on energy bills by switching from gas to a heat pump, while noting that a report claiming heat pumps are more expensive to run had been widely covered and disputed .",
+   "text": "It also noted that a report claiming heat pumps are more expensive to run had been widely covered and disputed .",
    "modality": "disputed",
    "markers": [
     9
@@ -2007,13 +1904,11 @@
   },
   {
    "page": "/air-source-vs-ground-source-heat-pumps/",
-   "text": "Air source units are the most common type in the UK because they need less space and are easier to install ; ground source systems use buried ground loops and more extensive civil works, and can deliver steady efficiency because the ground temperature is more stable than outdoor air .",
+   "text": "Air source units are the most common type in the UK because they need less space and are easier to install .",
    "modality": "statement",
    "markers": [
     1,
-    2,
-    3,
-    4
+    2
    ],
    "refs": [
     {
@@ -2027,7 +1922,18 @@
      "href": "https://energysavingtrust.org.uk/advice/air-source-heat-pumps/",
      "domain": "energysavingtrust.org.uk",
      "label": "energysavingtrust.org.uk"
-    },
+    }
+   ]
+  },
+  {
+   "page": "/air-source-vs-ground-source-heat-pumps/",
+   "text": "They can deliver steady efficiency because the ground temperature is more stable than outdoor air .",
+   "modality": "statement",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": [
     {
      "marker": 3,
      "href": "https://medcraveonline.com/MOJABB/heat-exchanger-technology-and-applications-ground-source-heat-pump-system-for-buildings-heating-and-cooling.html",
@@ -2439,7 +2345,7 @@
   },
   {
    "page": "/air-source-vs-ground-source-heat-pumps/",
-   "text": "The Boiler Upgrade Scheme currently offers \u00a37,500 as standard for air source and ground source heat pumps in England and Wales, with up to \u00a39,000 for eligible households replacing oil or LPG heating until 31 March 2027, and a separate \u00a32,500 for qualifying air-to-air heat pumps .",
+   "text": "It offers up to \u00a39,000 for eligible households replacing oil or LPG heating until 31 March 2027, and a separate \u00a32,500 for qualifying air-to-air heat pumps .",
    "modality": "statement",
    "markers": [
     12,
@@ -2747,7 +2653,7 @@
   },
   {
    "page": "/air-source-vs-ground-source-heat-pumps/",
-   "text": "Real-household case studies are useful here: Which? has documented installations including an air source heat pump in a 1950s suburban semi in Cheshire, an air-to-air heat pump in a top-floor London flat, a hybrid heat pump in an 1890s Glasgow tenement flat and a ground source heat pump in a detached, listed property in Dorset .",
+   "text": "It also covers a hybrid heat pump in an 1890s Glasgow tenement flat and a ground source heat pump in a detached, listed property in Dorset .",
    "modality": "statement",
    "markers": [
     18
@@ -2909,7 +2815,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "Each of those decisions has its own evidence base, and the answer to one changes the answer to the others .",
    "modality": "statement",
    "markers": [
@@ -2939,7 +2845,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "A heat-loss survey establishes the load room by room, and cheap fabric improvements \u2014 loft insulation, draught-proofing, cavity insulation where available \u2014 usually give the best first spend .",
    "modality": "statement",
    "markers": [
@@ -2962,7 +2868,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "A heat pump can work in a poorly insulated home if it is sized for the higher heat demand, but the running-cost case is stronger when the fabric is improved .",
    "modality": "statement",
    "markers": [
@@ -2978,7 +2884,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "For most typical UK homes, air source is the practical default; ground source is a specialist option where land, budget and a long time horizon justify the ground works .",
    "modality": "statement",
    "markers": [
@@ -3001,7 +2907,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "The type decision interacts with siting, noise and planning: air source units need an outdoor position with clear airflow space and must meet the MCS 020a noise limit for permitted development in England .",
    "modality": "statement",
    "markers": [
@@ -3024,7 +2930,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "Which? reports a median installed air source cost of \u00a312,826 before the grant, based on Boiler Upgrade Scheme installations between July and September 2026 .",
    "modality": "statement",
    "markers": [
@@ -3040,7 +2946,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "The Boiler Upgrade Scheme pays \u00a37,500 for an air source or ground source heat pump, \u00a39,000 for eligible oil and LPG households until 31 March 2027, \u00a35,000 for biomass and \u00a32,500 for qualifying air-to-air systems .",
    "modality": "statement",
    "markers": [
@@ -3063,7 +2969,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "The grant is fixed, so radiator, hot-water and electrical work remain yours to pay .",
    "modality": "statement",
    "markers": [
@@ -3086,7 +2992,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "Installation is a design job before it is a building job: the survey, heat-loss calculation, radiator schedule and flow-temperature design determine most of the disruption and the outcome .",
    "modality": "statement",
    "markers": [
@@ -3109,7 +3015,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "Commissioning and handover matter as much as the equipment; the Electrification of Heat project found that measured performance varied with system design and commissioning .",
    "modality": "reported_fact",
    "markers": [
@@ -3132,7 +3038,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "Ofgem\u2019s price cap sets electricity at 26.32p per kWh and gas at 7.97p per kWh for October to December 2026, rising to 32.69p and 10.96p from January 2027 .",
    "modality": "statement",
    "markers": [
@@ -3148,7 +3054,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "Nesta\u2019s work suggests time-of-use tariffs can cut heat pump running costs by up to \u00a3600 a year in some cases .",
    "modality": "inference",
    "markers": [
@@ -3164,7 +3070,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "The Electrification of Heat project measured a median air source heat pump SPF of 2.80 across 742 UK homes, which is a more realistic planning figure than a laboratory COP .",
    "modality": "reported_fact",
    "markers": [
@@ -3187,7 +3093,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "The IEA explains why heat pumps work best in well-insulated homes and how insulation affects performance .",
    "modality": "statement",
    "markers": [
@@ -3210,7 +3116,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "Consumer sources provide installed-cost ranges and household experience .",
    "modality": "statement",
    "markers": [
@@ -3233,7 +3139,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "Academic research examines market context and barriers .",
    "modality": "statement",
    "markers": [
@@ -3263,7 +3169,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "The government\u2019s Warm Homes Plan sets a target of 450,000 heat pump installations a year by 2030, and deployment statistics show current installations remain below that level .",
    "modality": "statement",
    "markers": [
@@ -3286,7 +3192,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "That matters for homeowners because it signals continued policy support and installer demand, but also that the market and incentives are still evolving .",
    "modality": "statement",
    "markers": [
@@ -3302,7 +3208,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "Several things could change the picture: grant amounts and eligibility can change ; electricity and gas prices can move ; installer quality and availability vary ; and the household\u2019s own circumstances \u2014 boiler condition, budget, time horizon, willingness to switch tariff \u2014 matter as much as the technology .",
    "modality": "statement",
    "markers": [
@@ -3360,7 +3266,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "It is the foundation for the unit size, the radiator schedule and the running-cost model .",
    "modality": "reported_fact",
    "markers": [
@@ -3383,7 +3289,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "Permitted development in England requires compliance with the 37 dB limit .",
    "modality": "reported_fact",
    "markers": [
@@ -3406,7 +3312,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "Use the installer\u2019s heat-loss figure and your electricity price .",
    "modality": "statement",
    "markers": [
@@ -3429,7 +3335,7 @@
    ]
   },
   {
-   "page": "/the-big-picture/",
+   "page": "/the-big-picture-how-the-heat-pump/",
    "text": "Ask for a commissioning report and a service schedule .",
    "modality": "statement",
    "markers": [
@@ -3452,8 +3358,8 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
-   "text": "A heat pump extracts heat from outdoor air or the ground and raises it to a temperature useful for radiators or hot water; even cold air contains usable thermal energy, but the temperature lift is larger when the outside air is colder, so efficiency falls and the unit must work harder .",
+   "page": "/heat-pump-reliability-in-cold-weather/",
+   "text": "Even cold air contains usable thermal energy, but the temperature lift is larger when the outside air is colder, so efficiency falls and the unit must work harder .",
    "modality": "statement",
    "markers": [
     1,
@@ -3475,8 +3381,8 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
-   "text": "The practical question for a UK homeowner is not whether a heat pump can heat a home in January, but how much output and efficiency it retains on the coldest days, how the system is designed for those days, and what independent field trials actually measured .",
+   "page": "/heat-pump-reliability-in-cold-weather/",
+   "text": "It is how much output and efficiency it retains on the coldest days, how the system is designed for those days, and what independent field trials actually measured .",
    "modality": "reported_fact",
    "markers": [
     3,
@@ -3498,7 +3404,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "The refrigerant absorbs heat from outdoor air at a lower temperature and the compressor raises it to a temperature useful for the heating circuit .",
    "modality": "statement",
    "markers": [
@@ -3521,7 +3427,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "As the outdoor temperature falls, the temperature lift increases and the compressor must work harder, so the coefficient of performance (COP) falls and the unit\u2019s maximum output may also fall .",
    "modality": "statement",
    "markers": [
@@ -3544,7 +3450,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "Manufacturers and suppliers describe air source heat pumps as capable of supplying heating and hot water in sub-zero conditions .",
    "modality": "statement",
    "markers": [
@@ -3567,7 +3473,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "The better guide is independent field data, which measures how systems actually perform in occupied homes across a heating season .",
    "modality": "statement",
    "markers": [
@@ -3590,7 +3496,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "It installed 742 heat pumps across a representative sample of UK homes and published detailed performance data .",
    "modality": "reported_fact",
    "markers": [
@@ -3606,7 +3512,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "The interim analysis found a median air source heat pump seasonal performance factor (SPF) of 2.80, with performance varying by system design, commissioning and household behaviour .",
    "modality": "reported_fact",
    "markers": [
@@ -3629,7 +3535,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "The project also reported coldest-day performance data and found that most households did not need a backup heating system, although performance on the coldest days was lower than the seasonal average .",
    "modality": "reported_fact",
    "markers": [
@@ -3645,7 +3551,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "The IEA\u2019s typical COP of around four is a useful orientation for a well-designed system in favourable conditions, but it is not a prediction for a cold day or a poorly insulated home .",
    "modality": "statement",
    "markers": [
@@ -3668,7 +3574,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "A review of the role of heat pumps in decarbonising the building sector describes heat pumps as a leading high-efficiency low-carbon heating option, while noting that performance and emissions depend on system design and electricity supply .",
    "modality": "statement",
    "markers": [
@@ -3684,7 +3590,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "Work on ground source systems notes that the ground is a more stable source than outdoor air, which is why ground source systems can maintain efficiency through cold spells .",
    "modality": "statement",
    "markers": [
@@ -3707,7 +3613,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "That advantage is real, but it does not make ground source immune to cold weather: the building\u2019s heat loss and the emitter design still determine comfort and running cost .",
    "modality": "statement",
    "markers": [
@@ -3723,7 +3629,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "A unit sized for the design heat loss will maintain comfort on the coldest days; an undersized unit will struggle, and an oversized unit may cycle and lose efficiency .",
    "modality": "statement",
    "markers": [
@@ -3746,7 +3652,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "If the emitters were sized for a gas boiler at 70\u201380\u00b0C, they may need upgrading for a heat pump running at 45\u201355\u00b0C .",
    "modality": "statement",
    "markers": [
@@ -3769,7 +3675,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "Well-designed systems manage defrost cycles without noticeable comfort loss; poorly designed ones may struggle in damp cold conditions .",
    "modality": "statement",
    "markers": [
@@ -3792,7 +3698,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "A system left on a fixed high flow temperature will cost more and may cycle .",
    "modality": "statement",
    "markers": [
@@ -3815,7 +3721,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "The IEA notes that a poorly insulated house can still have a heat pump if it is sized for the higher heat demand, ideally alongside insulation improvements .",
    "modality": "statement",
    "markers": [
@@ -3831,7 +3737,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "In cold weather, a leaky home needs more heat, which means a larger unit or higher flow temperatures, or both .",
    "modality": "inference",
    "markers": [
@@ -3854,7 +3760,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "Air source systems draw from outdoor air, whose temperature varies with the weather; ground source systems draw from the ground, which is more stable and can maintain efficiency through cold spells .",
    "modality": "statement",
    "markers": [
@@ -3877,7 +3783,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "Ground source systems are less affected by cold air temperatures, but they still depend on the building\u2019s heat loss and emitter design .",
    "modality": "statement",
    "markers": [
@@ -3893,7 +3799,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "Older homes with higher heat loss may need a larger unit, radiator upgrades or a high-temperature design to maintain comfort on cold days .",
    "modality": "statement",
    "markers": [
@@ -3916,7 +3822,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "The Electrification of Heat project found that most households did not need a backup system, but a backup plan can be sensible for hard-to-treat homes or very cold locations .",
    "modality": "reported_fact",
    "markers": [
@@ -3939,7 +3845,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "The permitted development noise limit for air source heat pumps in England is 37 dB LAeq over five minutes, and MCS 020a sets out how compliance is assessed .",
    "modality": "statement",
    "markers": [
@@ -3962,7 +3868,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "The installer should show that the unit meets the design heat loss on the coldest expected day .",
    "modality": "statement",
    "markers": [
@@ -3985,7 +3891,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "Emitters must deliver the required heat at the design flow temperature .",
    "modality": "statement",
    "markers": [
@@ -4008,7 +3914,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "A clear answer is a sign of a considered design .",
    "modality": "statement",
    "markers": [
@@ -4031,7 +3937,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "A weather-compensated system adjusts flow temperature to outdoor conditions .",
    "modality": "statement",
    "markers": [
@@ -4054,7 +3960,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "A seasonal performance factor of around 2.8 is a more realistic planning figure than a laboratory COP .",
    "modality": "statement",
    "markers": [
@@ -4077,7 +3983,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "Ofgem\u2019s price cap sets electricity at 26.32p per kWh and gas at 7.97p per kWh for October to December 2026, and the ratio matters for the comparison .",
    "modality": "statement",
    "markers": [
@@ -4093,7 +3999,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "Nesta\u2019s work on time-of-use tariffs suggests smart tariffs can cut running costs further in some cases .",
    "modality": "inference",
    "markers": [
@@ -4109,7 +4015,7 @@
    ]
   },
   {
-   "page": "/how-reliable-are-heat-pumps-in-cold/",
+   "page": "/heat-pump-reliability-in-cold-weather/",
    "text": "The main caveats are these: field-trial averages are not predictions for your home; manufacturer capability claims are not independent performance data; and cold-weather comfort depends on the whole system design, not just the unit .",
    "modality": "statement",
    "markers": [
@@ -4133,7 +4039,7 @@
   },
   {
    "page": "/what-are-the-most-common-myths/",
-   "text": "The common claims \u2014 that they do not work in cold weather, that they need a complete radiator replacement, that they are always more expensive to run, that they are noisy, that they only suit new-build homes \u2014 are repeated often enough that many homeowners treat them as settled facts .",
+   "text": "Those claims are repeated often enough that many homeowners treat them as settled facts .",
    "modality": "statement",
    "markers": [
     1,
@@ -5164,7 +5070,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "Getting these terms right matters because they determine whether a quote is complete and whether the performance claims you are shown are realistic .",
    "modality": "statement",
    "markers": [
@@ -5194,7 +5100,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "The IEA says a typical household heat pump has a COP around four, meaning four units of heat for one unit of electricity .",
    "modality": "statement",
    "markers": [
@@ -5210,7 +5116,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "COP is an instantaneous measure: it changes with outdoor temperature, flow temperature and how the system is running, so it is an orientation rather than a prediction for your home .",
    "modality": "statement",
    "markers": [
@@ -5233,7 +5139,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "SCOP is useful for comparing units on a like-for-like basis, but it is a laboratory or standard-condition figure rather than a measurement in your home .",
    "modality": "statement",
    "markers": [
@@ -5249,7 +5155,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "The Electrification of Heat demonstration project reported a median air source heat pump SPF of 2.80 across 742 homes .",
    "modality": "reported_fact",
    "markers": [
@@ -5272,7 +5178,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "Gas boilers often run at 70\u201380\u00b0C; heat pumps work more efficiently at lower flow temperatures, typically 45\u201355\u00b0C for a well-designed system .",
    "modality": "statement",
    "markers": [
@@ -5295,7 +5201,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "A larger lift requires more work from the compressor, which is why efficiency falls in cold weather or at high flow temperatures .",
    "modality": "reported_fact",
    "markers": [
@@ -5318,7 +5224,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "A system without weather compensation may run too hot or too cold .",
    "modality": "statement",
    "markers": [
@@ -5341,7 +5247,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "A room-by-room heat-loss calculation is the basis for sizing the heat pump and checking radiator output .",
    "modality": "statement",
    "markers": [
@@ -5364,7 +5270,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "Emitters must be sized to deliver the required heat at the design flow temperature .",
    "modality": "statement",
    "markers": [
@@ -5380,7 +5286,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "The installer should show that the unit and emitters meet the heat loss at that temperature .",
    "modality": "statement",
    "markers": [
@@ -5403,7 +5309,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "Defrost cycles temporarily interrupt heating and are a normal part of cold-weather operation .",
    "modality": "statement",
    "markers": [
@@ -5426,7 +5332,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "MCS-certified installers are required for the Boiler Upgrade Scheme, and MCS certification is a useful quality signal for any heat pump installation .",
    "modality": "statement",
    "markers": [
@@ -5449,7 +5355,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "Since 29 May 2025, permitted development in England requires air source heat pump installations to comply with the MCS 020a noise limit of 37 dB LAeq over five minutes at the nearest noise-sensitive receptor .",
    "modality": "reported_fact",
    "markers": [
@@ -5472,7 +5378,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "It pays \u00a37,500 for an air source or ground source heat pump, \u00a39,000 for eligible households replacing oil or LPG heating until 31 March 2027, \u00a35,000 for biomass and \u00a32,500 for qualifying air-to-air systems .",
    "modality": "statement",
    "markers": [
@@ -5495,7 +5401,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "Ofgem publishes guidance for property owners .",
    "modality": "statement",
    "markers": [
@@ -5511,7 +5417,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "TrustMark registration is an additional check on installer quality and dispute resolution .",
    "modality": "statement",
    "markers": [
@@ -5527,7 +5433,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "An EPC is not required for the standard Boiler Upgrade Scheme grant, but it is useful for understanding the property\u2019s fabric and is required for some other schemes .",
    "modality": "statement",
    "markers": [
@@ -5550,7 +5456,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "Air source heat pumps in England are subject to permitted development conditions, including the MCS 020a noise limit and siting rules .",
    "modality": "statement",
    "markers": [
@@ -5573,7 +5479,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "A typical UK home may need a heat pump in the 6\u201312 kW range depending on its heat loss . kWh (kilowatt-hour).",
    "modality": "statement",
    "markers": [
@@ -5596,7 +5502,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "A heat pump\u2019s annual electricity use depends on the home\u2019s heat demand and the SPF . p/kWh (pence per kilowatt-hour).",
    "modality": "statement",
    "markers": [
@@ -5619,7 +5525,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "Ofgem\u2019s price cap sets electricity at 26.32p per kWh and gas at 7.97p per kWh for October to December 2026 . dB LAeq,5min.",
    "modality": "statement",
    "markers": [
@@ -5635,7 +5541,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "A noise measurement used in the MCS 020a standard: the A-weighted equivalent continuous sound level over five minutes .",
    "modality": "statement",
    "markers": [
@@ -5658,7 +5564,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "These are the two numbers that determine whether a quote is complete .",
    "modality": "statement",
    "markers": [
@@ -5681,7 +5587,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "SCOP is a standard-condition comparison; SPF is a real-home measurement .",
    "modality": "statement",
    "markers": [
@@ -5704,7 +5610,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "MCS certification is required for the Boiler Upgrade Scheme .",
    "modality": "statement",
    "markers": [
@@ -5727,7 +5633,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "The installer should be able to show the assessment .",
    "modality": "statement",
    "markers": [
@@ -5750,7 +5656,7 @@
    ]
   },
   {
-   "page": "/what-are-the-key-terms-units/",
+   "page": "/heat-pump-key-terms-units-and-standards/",
    "text": "A supplier\u2019s \u201cCOP of 4\u201d may be a laboratory figure, while a field trial\u2019s SPF of 2.80 reflects real homes .",
    "modality": "speculation",
    "markers": [
@@ -6356,7 +6262,7 @@
   },
   {
    "page": "/how-heat-pumps-work/",
-   "text": "The most useful independent orientation comes from the IEA, which describes heat pumps as extracting heat from air, ground, water or waste heat and amplifying and transferring it; it says most heat is transferred rather than generated, making heat pumps far more efficient than boilers or electric heaters .",
+   "text": "It says most heat is transferred rather than generated, making heat pumps far more efficient than boilers or electric heaters .",
    "modality": "statement",
    "markers": [
     1
@@ -6418,7 +6324,7 @@
   },
   {
    "page": "/how-heat-pumps-work/",
-   "text": "Tertiary explanations are useful for definitions: one describes the vapour-compression cycle and compression of gaseous refrigerant ; another describes air-source units absorbing heat from cold ambient air and delivering three or four times the electrical input ; another sets out the source\u2013sink cycle and the need for mechanical work .",
+   "text": "One describes the vapour-compression cycle and compression of gaseous refrigerant ; another describes air-source units absorbing heat from cold ambient air and delivering three or four times the electrical input ; another sets out the source\u2013sink cycle and the need for mechanical work .",
    "modality": "statement",
    "markers": [
     1,
@@ -6792,7 +6698,7 @@
   },
   {
    "page": "/costs-and-payback/",
-   "text": "For a typical gas-heated UK home in 2026, the practical headline is this: an air source heat pump typically costs around \u00a38,000\u2013\u00a315,000 installed before a grant, and the Boiler Upgrade Scheme reduces that by \u00a37,500 \u2014 leaving many homeowners with a net cost somewhere between roughly \u00a3500 and \u00a37,500 depending on the property and the work needed .",
+   "text": "The Boiler Upgrade Scheme reduces that by \u00a37,500, leaving many homeowners with a net cost somewhere between roughly \u00a3500 and \u00a37,500 depending on the property and the work needed .",
    "modality": "inference",
    "markers": [
     1,
@@ -6891,7 +6797,7 @@
   },
   {
    "page": "/costs-and-payback/",
-   "text": "Which? reports that an air source heat pump typically costs around \u00a312,800 installed before the grant, based on Boiler Upgrade Scheme installation data for July to September 2026, with a typical capacity of 8.0 kW and most households paying under \u00a35,500 after the \u00a37,500 grant .",
+   "text": "It puts typical capacity at 8.0 kW, with most households paying under \u00a35,500 after the \u00a37,500 grant .",
    "modality": "statement",
    "markers": [
     3
@@ -6923,7 +6829,7 @@
   },
   {
    "page": "/costs-and-payback/",
-   "text": "The Boiler Upgrade Scheme itself sets out the grant amounts: \u00a37,500 for an air source or ground source heat pump, \u00a39,000 for eligible households replacing oil or LPG heating until 31 March 2027, \u00a35,000 for a biomass boiler, and \u00a32,500 for a qualifying air-to-air heat pump .",
+   "text": "It also offers \u00a35,000 for a biomass boiler and \u00a32,500 for a qualifying air-to-air heat pump .",
    "modality": "statement",
    "markers": [
     1,
@@ -7492,7 +7398,7 @@
   },
   {
    "page": "/suitability-for-older-homes/",
-   "text": "The weight of independent and consumer evidence says a heat pump can work in almost any property if it is correctly sized and the heating system is designed for it, but the work required to make it work well can be substantial in a hard-to-treat older home .",
+   "text": "The work required to make it work well can be substantial in a hard-to-treat older home .",
    "modality": "statement",
    "markers": [
     1,
@@ -7522,7 +7428,7 @@
   },
   {
    "page": "/suitability-for-older-homes/",
-   "text": "The International Energy Agency puts the trade-off plainly: heat pumps work best in a well-insulated house because they deliver heat at a lower temperature and perform best with minimal heat loss, but a poorly insulated house can still have one if the unit is sized for the higher heat demand \u2014 ideally alongside insulation improvements .",
+   "text": "A poorly insulated house can still have one if the unit is sized for the higher heat demand \u2014 ideally alongside insulation improvements .",
    "modality": "statement",
    "markers": [
     1
@@ -7538,7 +7444,7 @@
   },
   {
    "page": "/suitability-for-older-homes/",
-   "text": "A guide estimate suggests a poorly insulated three-bedroom semi may use 5,000\u20137,000 kWh a year for a heat pump against 3,500\u20134,000 kWh for a well-insulated one, and may need a larger 10\u201314 kW unit rather than 6\u20139 kW, adding roughly \u00a31,000\u2013\u00a33,000 to the installation .",
+   "text": "It may also need a larger 10\u201314 kW unit rather than 6\u20139 kW, adding roughly \u00a31,000\u2013\u00a33,000 to the installation .",
    "modality": "inference",
    "markers": [
     4
@@ -7758,7 +7664,7 @@
   },
   {
    "page": "/suitability-for-older-homes/",
-   "text": "Our explainer on how a heat pump works explains why flow temperature and heat loss matter; the short version is that a heat pump delivers heat more efficiently at lower temperatures, so a leaky home with small radiators may need a larger unit or higher flow temperatures, or both .",
+   "text": "The short version is that a heat pump delivers heat more efficiently at lower temperatures, so a leaky home with small radiators may need a larger unit or higher flow temperatures, or both .",
    "modality": "statement",
    "markers": [
     1,
@@ -7781,7 +7687,7 @@
   },
   {
    "page": "/suitability-for-older-homes/",
-   "text": "The IEA says heat pumps do work best in a well-insulated house because their heat output is at a lower temperature than a traditional boiler, and they perform best when providing consistent heat output with minimal losses; if a house loses a lot of heat through the fabric or air leakage, the heat pump needs to produce more heat and therefore have a larger capacity .",
+   "text": "If a house loses a lot of heat through the fabric or air leakage, the heat pump needs to produce more heat and therefore have a larger capacity .",
    "modality": "inference",
    "markers": [
     1
@@ -7797,8 +7703,8 @@
   },
   {
    "page": "/suitability-for-older-homes/",
-   "text": "Guide estimates put figures on the difference: a poorly insulated three-bedroom semi may need 5,000\u20137,000 kWh a year for a heat pump versus 3,500\u20134,000 kWh for a well-insulated one, and a larger 10\u201314 kW unit rather than 6\u20139 kW, adding \u00a31,000\u2013\u00a33,000 to installation .",
-   "modality": "inference",
+   "text": "It may also need a larger 10\u201314 kW unit rather than 6\u20139 kW, adding \u00a31,000\u2013\u00a33,000 to installation .",
+   "modality": "statement",
    "markers": [
     4
    ],
@@ -8499,7 +8405,7 @@
   },
   {
    "page": "/maintenance-and-lifespan/",
-   "text": "The good news is that the maintenance burden is modest compared with a gas boiler: there is no combustion, no flue and no annual gas safety check, and the main tasks are filter and outdoor-unit cleaning, checking the refrigerant circuit and controls, and keeping the system\u2019s settings aligned with the household\u2019s needs .",
+   "text": "The main tasks are filter and outdoor-unit cleaning, checking the refrigerant circuit and controls, and keeping the system\u2019s settings aligned with the household\u2019s needs .",
    "modality": "statement",
    "markers": [
     1,
@@ -9718,7 +9624,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "On a time-of-use tariff, electricity is cheaper in off-peak windows, and a heat pump with a hot-water cylinder and good controls can shift much of its demand into those windows .",
    "modality": "statement",
    "markers": [
@@ -9741,7 +9647,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "The result can be a materially lower annual running cost \u2014 but only if the tariff suits the household and the system is set up to use it .",
    "modality": "statement",
    "markers": [
@@ -9764,7 +9670,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "Ofgem\u2019s price cap sets the default tariff rates: electricity at 26.32p per kWh with a standing charge of 54.83p per day for October to December 2026, rising to 32.69p per kWh from January 2027 .",
    "modality": "statement",
    "markers": [
@@ -9787,7 +9693,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "Gas is capped at 7.97p per kWh for October to December 2026, rising to 10.96p per kWh from January 2027 .",
    "modality": "statement",
    "markers": [
@@ -9803,7 +9709,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "Because a heat pump uses electricity while a gas boiler burns gas, the running-cost comparison depends on the ratio between those prices and on the heat pump\u2019s seasonal efficiency .",
    "modality": "statement",
    "markers": [
@@ -9826,7 +9732,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "Suppliers offer a range of tariffs, including fixed-rate deals and time-of-use tariffs that charge different rates at different times of day .",
    "modality": "statement",
    "markers": [
@@ -9849,7 +9755,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "A smart meter is needed to access most time-of-use tariffs, and Ofgem publishes information on the smart meter rollout .",
    "modality": "statement",
    "markers": [
@@ -9865,7 +9771,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "Off-peak windows \u2014 often overnight or in the early afternoon \u2014 are cheaper, while peak windows \u2014 typically early evening \u2014 are more expensive .",
    "modality": "statement",
    "markers": [
@@ -9888,7 +9794,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "A hot-water cylinder can be heated in an off-peak window and store the heat for later; a well-insulated home can be pre-heated before the peak window; and weather-compensated controls can adjust flow temperatures to match the tariff .",
    "modality": "statement",
    "markers": [
@@ -9911,7 +9817,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "Without a cylinder or suitable controls, the ability to shift demand is more limited .",
    "modality": "statement",
    "markers": [
@@ -9927,7 +9833,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "Nesta\u2019s work on time-of-use tariffs suggests smart tariffs can cut heat pump running costs by up to \u00a3600 a year in some cases, depending on the household and the tariff .",
    "modality": "inference",
    "markers": [
@@ -9943,7 +9849,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "That is a modelled saving for flexible households, not a guarantee for every home .",
    "modality": "statement",
    "markers": [
@@ -9966,7 +9872,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "Nesta\u2019s work suggests smart tariffs can cut heat pump running costs by up to \u00a3600 a year in some cases .",
    "modality": "inference",
    "markers": [
@@ -9982,7 +9888,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "Carbon Brief\u2019s factcheck reports that Nesta estimates typical households could cut annual energy bills by nearly \u00a3300 by switching from a gas boiler, while noting that claims heat pumps are more expensive to run have been widely disputed .",
    "modality": "disputed",
    "markers": [
@@ -9998,7 +9904,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "The two figures are not contradictory: the \u00a3300 figure compares a heat pump with a gas boiler, while the \u00a3600 figure is about optimising the heat pump\u2019s electricity tariff .",
    "modality": "inference",
    "markers": [
@@ -10021,7 +9927,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "The Electrification of Heat project measured a median air source heat pump SPF of 2.80 across 742 homes, which is a more realistic planning figure than a laboratory COP .",
    "modality": "reported_fact",
    "markers": [
@@ -10044,7 +9950,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "A household on a time-of-use tariff with a well-designed system may achieve a better effective running cost than the SPF alone suggests, because the price per kWh is lower in the windows when the heat pump runs most .",
    "modality": "inference",
    "markers": [
@@ -10067,7 +9973,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "A household that cannot shift demand \u2014 for example, because it has no cylinder or needs heat at peak times \u2014 may pay more on a time-of-use tariff than on a flat rate .",
    "modality": "statement",
    "markers": [
@@ -10090,7 +9996,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "A cylinder is the key enabler: it allows hot water to be heated in an off-peak window and stored for later .",
    "modality": "statement",
    "markers": [
@@ -10113,7 +10019,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "Households that are at home during the day or can tolerate a slightly cooler house during peak windows can shift more demand .",
    "modality": "statement",
    "markers": [
@@ -10129,7 +10035,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "A weather-compensated system adjusts flow temperature to outdoor conditions, and some controls can be programmed to prioritise cheaper windows .",
    "modality": "statement",
    "markers": [
@@ -10152,7 +10058,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "Time-of-use tariffs vary by supplier and region, and some require a smart meter .",
    "modality": "statement",
    "markers": [
@@ -10175,7 +10081,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "Older homes with higher heat loss may need more heat at peak times, which can reduce the benefit of a time-of-use tariff .",
    "modality": "statement",
    "markers": [
@@ -10191,7 +10097,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "Do not rely on a generic saving percentage .",
    "modality": "statement",
    "markers": [
@@ -10214,7 +10120,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "Peak rates matter if you cannot shift demand .",
    "modality": "statement",
    "markers": [
@@ -10230,7 +10136,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "The Boiler Upgrade Scheme pays \u00a37,500 for air source or ground source heat pumps, with \u00a39,000 for eligible oil and LPG households until 31 March 2027 .",
    "modality": "statement",
    "markers": [
@@ -10253,7 +10159,7 @@
    ]
   },
   {
-   "page": "/smart-tariffs-time-of-use-electricity/",
+   "page": "/smart-tariffs-and-time-of-use-heat-pump/",
    "text": "The main caveats are these: time-of-use savings are modelled and household-specific; tariffs change; and a time-of-use tariff can cost more if demand cannot be shifted .",
    "modality": "statement",
    "markers": [
@@ -10276,7 +10182,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "It is intended to let a reader check any claim in the guide and to make the limits of the evidence explicit .",
    "modality": "reported_fact",
    "markers": [
@@ -10306,8 +10212,8 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
-   "text": "The Boiler Upgrade Scheme pages set out the grant amounts: \u00a37,500 for an air source or ground source heat pump, \u00a39,000 for eligible households replacing oil or LPG heating until 31 March 2027, \u00a35,000 for biomass and \u00a32,500 for qualifying air-to-air systems .",
+   "page": "/official-data-and-consumer-sources/",
+   "text": "They also list \u00a35,000 for biomass and \u00a32,500 for qualifying air-to-air systems .",
    "modality": "statement",
    "markers": [
     1,
@@ -10329,7 +10235,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "Ofgem publishes guidance for property owners and a monthly scheme update with application, voucher and payment figures .",
    "modality": "statement",
    "markers": [
@@ -10352,7 +10258,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "Government statistics for November 2026 and the wider statistics collection provide the official deployment and scheme data .",
    "modality": "statement",
    "markers": [
@@ -10375,7 +10281,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "Deployment data comes from the government\u2019s heat pump deployment statistics, which set out progress against the Warm Homes Plan target of 450,000 installations a year by 2030 .",
    "modality": "statement",
    "markers": [
@@ -10391,7 +10297,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "Energy price data comes from Ofgem\u2019s price cap unit rates and standing charges, which set electricity at 26.32p per kWh and gas at 7.97p per kWh for October to December 2026 .",
    "modality": "statement",
    "markers": [
@@ -10407,7 +10313,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "The Warm Homes Plan itself provides the policy context .",
    "modality": "statement",
    "markers": [
@@ -10423,7 +10329,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "That is why the guide tells readers to confirm the grant position in writing before signing .",
    "modality": "statement",
    "markers": [
@@ -10446,7 +10352,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "It installed 742 heat pumps across a representative sample of UK homes and published detailed performance data .",
    "modality": "reported_fact",
    "markers": [
@@ -10462,7 +10368,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "The interim analysis reported a median air source heat pump SPF of 2.80, with performance varying by system design, commissioning and household behaviour .",
    "modality": "reported_fact",
    "markers": [
@@ -10485,7 +10391,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "The sample is representative, not universal, and performance depends on the building, the emitters, the controls and the household .",
    "modality": "statement",
    "markers": [
@@ -10501,7 +10407,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "The guide uses field-trial figures as realistic planning numbers and treats laboratory COP as an orientation only .",
    "modality": "statement",
    "markers": [
@@ -10517,7 +10423,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "The Oxford rapid assessment of the UK domestic heat-pump market examines how geopolitics, politics and energy-market disruption have shaped deployment .",
    "modality": "statement",
    "markers": [
@@ -10533,7 +10439,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "A separate Oxford analysis of five government actions to accelerate deployment argues for a coordinated approach .",
    "modality": "statement",
    "markers": [
@@ -10549,7 +10455,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "A UK Energy Research Centre study examines heat pump deployment in Wales .",
    "modality": "statement",
    "markers": [
@@ -10565,7 +10471,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "A 2026 case study of a household heat pump journey in a pre-Second World War family home, using 4.7 years of data, examines barriers through both rational and other factors .",
    "modality": "statement",
    "markers": [
@@ -10581,7 +10487,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "A care-ethics review of heat-pump transitions argues that challenges extend beyond technical and economic barriers .",
    "modality": "disputed",
    "markers": [
@@ -10597,7 +10503,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "Technical reviews cover the role of heat pumps in decarbonising buildings, ground source performance and the environmental impact of different insulation profiles .",
    "modality": "statement",
    "markers": [
@@ -10627,7 +10533,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "These studies rarely evaluate the Boiler Upgrade Scheme directly, so the guide uses them for context and caveats rather than for grant-specific claims .",
    "modality": "statement",
    "markers": [
@@ -10650,7 +10556,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "Which? reports a median installed cost of \u00a312,826 for air source heat pumps installed under the Boiler Upgrade Scheme between July and September 2026, and has documented a spread of real UK installations .",
    "modality": "statement",
    "markers": [
@@ -10673,7 +10579,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "Which? also publishes guidance on how to buy a heat pump and a heat pump calculator .",
    "modality": "statement",
    "markers": [
@@ -10696,7 +10602,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "Energy Saving Trust provides UK consumer-facing explanations of how heat pumps work, what they cost and what grants are available .",
    "modality": "statement",
    "markers": [
@@ -10719,7 +10625,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "Carbon Brief\u2019s factcheck examines running-cost claims and reports Nesta\u2019s estimate that typical households could cut annual energy bills by nearly \u00a3300 by switching from a gas boiler .",
    "modality": "statement",
    "markers": [
@@ -10742,7 +10648,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "Nesta\u2019s work on time-of-use tariffs suggests smart tariffs can cut heat pump running costs further in some cases .",
    "modality": "inference",
    "markers": [
@@ -10758,7 +10664,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "The guide treats them as the best available evidence on installed costs and household experience, while flagging where figures are estimates .",
    "modality": "inference",
    "markers": [
@@ -10781,7 +10687,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "MCS sets installer and product standards and publishes the MCS 020a noise assessment method .",
    "modality": "statement",
    "markers": [
@@ -10804,7 +10710,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "GOV.UK publishes guidance on air source heat pump noise emissions and planning regulations .",
    "modality": "statement",
    "markers": [
@@ -10820,7 +10726,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "The Planning Portal explains the permitted development rules for air source heat pumps .",
    "modality": "statement",
    "markers": [
@@ -10836,7 +10742,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "TrustMark provides an additional quality check on installers .",
    "modality": "statement",
    "markers": [
@@ -10852,7 +10758,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "The International Energy Agency provides an authoritative international explanation of how heat pumps work and how insulation affects performance .",
    "modality": "statement",
    "markers": [
@@ -10875,7 +10781,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "Installed cost ranges come from consumer and trade sources, not an audited national statistic .",
    "modality": "statement",
    "markers": [
@@ -10898,7 +10804,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "Lifespan figures are design expectations rather than field measurements .",
    "modality": "statement",
    "markers": [
@@ -10914,7 +10820,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "Field trials measure full seasons, but performance on the coldest days depends on system design and is not captured by a single average .",
    "modality": "statement",
    "markers": [
@@ -10930,7 +10836,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "Academic studies examine barriers and market context, not the scheme\u2019s causal effect .",
    "modality": "statement",
    "markers": [
@@ -10953,7 +10859,7 @@
    ]
   },
   {
-   "page": "/which-official-data-reports-and-consumer/",
+   "page": "/official-data-and-consumer-sources/",
    "text": "Estimates depend on the home, tariff and system design .",
    "modality": "inference",
    "markers": [
@@ -10993,7 +10899,7 @@
   },
   {
    "page": "/installation-process/",
-   "text": "Which? makes the point that the right system depends on the size and heat loss of the property, its insulation, the existing heating system and the budget, and that this should be assessed by an expert before work begins so you know what is needed and what it will cost .",
+   "text": "It says this should be assessed by an expert before work begins so you know what is needed and what it will cost .",
    "modality": "statement",
    "markers": [
     2,
@@ -11266,7 +11172,7 @@
   },
   {
    "page": "/installation-process/",
-   "text": "Which? has documented a spread of real UK installations, including an air source heat pump in a new-build in Aberystwyth, an air source conversion of a 1950s suburban semi in Cheshire, a hybrid heat pump in an 1890s tenement flat in Glasgow, an air-to-air heat pump in a top-floor London flat, and a ground source system in a detached, listed property in Dorset .",
+   "text": "It also covers a hybrid heat pump in an 1890s tenement flat in Glasgow, an air-to-air heat pump in a top-floor London flat, and a ground source system in a detached, listed property in Dorset .",
    "modality": "statement",
    "markers": [
     13
@@ -11570,8 +11476,8 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
-   "text": "For most homeowners in England and Wales, the main support in 2026 is the Boiler Upgrade Scheme: \u00a37,500 off an air source or ground source heat pump, rising to \u00a39,000 for eligible households replacing oil or LPG heating until 31 March 2027, and \u00a32,500 for qualifying air-to-air systems .",
+   "page": "/heat-pump-grants-and-financial-support/",
+   "text": "It also offers \u00a32,500 for qualifying air-to-air systems .",
    "modality": "statement",
    "markers": [
     1,
@@ -11600,7 +11506,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "Scotland has the Home Energy Scotland Grant and Loan Scheme, while lower-income households may qualify for fully funded installations through schemes such as the Warm Homes: Local Grant, Home Energy Scotland or Nest Wales .",
    "modality": "statement",
    "markers": [
@@ -11637,7 +11543,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "The grant is a significant contribution rather than a price cap: the rest of the quote, plus any radiator, hot-water or electrical work, remains yours to pay .",
    "modality": "statement",
    "markers": [
@@ -11660,7 +11566,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "Three distinctions matter more than any single headline figure: where you live, what you are replacing and what type of heat pump you are installing .",
    "modality": "statement",
    "markers": [
@@ -11690,7 +11596,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "The Boiler Upgrade Scheme is administered by Ofgem on behalf of the UK government .",
    "modality": "statement",
    "markers": [
@@ -11706,7 +11612,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "GOV.UK sets out the grant amounts: \u00a37,500 for an air source or ground source heat pump, \u00a39,000 for eligible households replacing oil or LPG heating until 31 March 2027, \u00a35,000 for a biomass boiler, and \u00a32,500 for a qualifying air-to-air heat pump .",
    "modality": "statement",
    "markers": [
@@ -11729,7 +11635,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "The scheme has no income test and no EPC requirement for the standard grant, but the installation must meet scheme rules and be carried out by an MCS-certified installer .",
    "modality": "statement",
    "markers": [
@@ -11759,7 +11665,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "The \u00a39,000 enhancement for oil and LPG households was introduced from 21 July 2026 and runs until 31 March 2027 .",
    "modality": "statement",
    "markers": [
@@ -11782,7 +11688,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "Homeowners can apply to the Home Energy Scotland Grant and Loan Scheme, funded by the Scottish Government .",
    "modality": "statement",
    "markers": [
@@ -11805,7 +11711,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "Grants of up to \u00a37,500 are available for heat pumps, with an optional interest-free loan of up to \u00a37,500 and an additional \u00a31,500 for rural households .",
    "modality": "statement",
    "markers": [
@@ -11828,7 +11734,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "Nest Wales is another route for qualifying households, offering free home energy efficiency improvements for eligible low-income households and homes with an EPC rating of E or D where a health condition applies .",
    "modality": "statement",
    "markers": [
@@ -11851,7 +11757,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "The Boiler Upgrade Scheme also operates in Wales .",
    "modality": "statement",
    "markers": [
@@ -11874,7 +11780,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "The Warm Homes: Local Grant can provide fully funded installations for lower-income households in England, with eligibility set by local authorities and central government guidance .",
    "modality": "statement",
    "markers": [
@@ -11890,7 +11796,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "The Warm Homes Plan sets out the government\u2019s wider programme to upgrade homes and cut bills, with heat pumps as a central measure .",
    "modality": "statement",
    "markers": [
@@ -11906,7 +11812,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "The first is a fixed grant payable against an eligible installation; the second is a targeted, means-tested or property-conditioned scheme for lower-income households and harder-to-treat homes .",
    "modality": "statement",
    "markers": [
@@ -11929,7 +11835,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "That is why the net cost is the relevant number, not the grant itself .",
    "modality": "statement",
    "markers": [
@@ -11952,7 +11858,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "England and Wales use the Boiler Upgrade Scheme; Scotland has Home Energy Scotland; Wales has Nest Wales for eligible households .",
    "modality": "statement",
    "markers": [
@@ -11982,7 +11888,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "Off-gas oil and LPG homes are eligible for the enhanced \u00a39,000 figure until 31 March 2027 .",
    "modality": "statement",
    "markers": [
@@ -12005,7 +11911,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "Air source and ground source systems fall under the standard \u00a37,500 route; biomass gets \u00a35,000; air-to-air has a separate \u00a32,500 rate subject to MCS certification .",
    "modality": "statement",
    "markers": [
@@ -12028,7 +11934,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "Lower-income and EPC E or D households may qualify for fully funded routes that do not exist for the general population .",
    "modality": "statement",
    "markers": [
@@ -12051,7 +11957,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "For the Boiler Upgrade Scheme, GOV.UK states there is no income test and no EPC requirement for the standard grant .",
    "modality": "statement",
    "markers": [
@@ -12074,7 +11980,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "Ofgem administers the scheme on the government\u2019s behalf , and MCS certification is required for installers .",
    "modality": "statement",
    "markers": [
@@ -12097,7 +12003,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "The official government position is that the Warm Homes Plan is a large public investment programme intended to cut bills and upgrade homes, not simply a heat-pump grant scheme .",
    "modality": "statement",
    "markers": [
@@ -12113,7 +12019,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "The practical implication for homeowners is that support may come through more than one door: a universal grant for a straightforward installation, or a targeted local scheme for households meeting income or EPC criteria .",
    "modality": "statement",
    "markers": [
@@ -12136,7 +12042,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "Ofgem\u2019s monthly scheme update reports 187,655 applications, 119,201 vouchers issued, \u00a3865.8 million in voucher value, 106,430 vouchers redeemed and \u00a3765.8 million paid to installers .",
    "modality": "statement",
    "markers": [
@@ -12152,7 +12058,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "Government statistics for November 2026 show the scheme continues to process applications and publish monthly data .",
    "modality": "statement",
    "markers": [
@@ -12175,7 +12081,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "The Oxford rapid assessment of the UK domestic heat-pump market found that geopolitics, politics and energy-market disruption have shaped deployment, and that there has been little attention to those consequences .",
    "modality": "reported_fact",
    "markers": [
@@ -12191,7 +12097,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "A separate Oxford analysis of five government actions to accelerate deployment argues that a coordinated approach is required .",
    "modality": "disputed",
    "markers": [
@@ -12207,7 +12113,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "A 2026 university case study of a household heat pump journey in a pre-Second World War family home, using 4.7 years of data, examines barriers through both rational and other factors; it notes that heat-pump adoption is falling behind expectations .",
    "modality": "statement",
    "markers": [
@@ -12223,7 +12129,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "A care-ethics review of heat-pump transitions adds that challenges extend beyond technical and economic barriers, and that adoption rates have fallen short of what climate targets require .",
    "modality": "statement",
    "markers": [
@@ -12239,7 +12145,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "Households also face disruption, unfamiliar controls, installer quality, confidence and time costs that a \u00a37,500 payment does not remove .",
    "modality": "statement",
    "markers": [
@@ -12262,7 +12168,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "A grant is a fixed contribution, so radiator changes, a hot-water cylinder, electrical upgrades, scaffolding or a larger unit all fall outside the headline amount .",
    "modality": "statement",
    "markers": [
@@ -12285,7 +12191,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "England and Wales use the Boiler Upgrade Scheme, Scotland uses Home Energy Scotland, and Wales has Nest Wales for eligible households, so the same house type can face different routes depending on where it sits .",
    "modality": "statement",
    "markers": [
@@ -12315,7 +12221,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "Lower-income households may qualify for fully funded help, while households above the thresholds do not .",
    "modality": "statement",
    "markers": [
@@ -12338,7 +12244,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "A household replacing oil or LPG heating may qualify for the enhanced \u00a39,000 figure, while a household replacing mains gas is more likely to fall under the standard \u00a37,500 .",
    "modality": "inference",
    "markers": [
@@ -12361,7 +12267,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "Air source and ground source systems are the core of the standard grant, while air-to-air has a lower rate and certification conditions .",
    "modality": "statement",
    "markers": [
@@ -12384,7 +12290,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "The \u00a39,000 oil and LPG enhancement runs until 31 March 2027 , and the scheme is demand-led .",
    "modality": "statement",
    "markers": [
@@ -12414,7 +12320,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "The evidence supports a planned approach, not a rush based solely on a grant deadline .",
    "modality": "statement",
    "markers": [
@@ -12437,7 +12343,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "The scheme is demand-led and funding levels are set through government decisions .",
    "modality": "statement",
    "markers": [
@@ -12460,7 +12366,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "The evidence on adoption barriers emphasises non-financial factors, including household experience and confidence .",
    "modality": "statement",
    "markers": [
@@ -12483,7 +12389,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "Each scheme has its own requirements and some properties are not eligible .",
    "modality": "statement",
    "markers": [
@@ -12513,7 +12419,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "Running costs depend on insulation, tariff, controls and system design, not just the upfront grant .",
    "modality": "statement",
    "markers": [
@@ -12536,7 +12442,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "Official guidance is clear that schemes, amounts and eligibility criteria can change and that information should be verified at GOV.UK or with a registered installer before decisions are made .",
    "modality": "statement",
    "markers": [
@@ -12566,7 +12472,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "That is sensible and consistent with the official position: the government publishes the Warm Homes Plan and scheme rules, while independent guides interpret them .",
    "modality": "inference",
    "markers": [
@@ -12589,7 +12495,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "England and Wales: Boiler Upgrade Scheme through Ofgem .",
    "modality": "statement",
    "markers": [
@@ -12612,7 +12518,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "Scotland: Home Energy Scotland Grant and Loan Scheme .",
    "modality": "statement",
    "markers": [
@@ -12628,7 +12534,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "Wales: check Nest Wales alongside the UK schemes .",
    "modality": "statement",
    "markers": [
@@ -12644,7 +12550,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "Confirm whether they are applying the standard \u00a37,500, the enhanced \u00a39,000 for oil or LPG, the \u00a35,000 biomass rate or the \u00a32,500 air-to-air rate .",
    "modality": "statement",
    "markers": [
@@ -12667,7 +12573,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "Lower-income households may access the Warm Homes: Local Grant, Home Energy Scotland or Nest Wales .",
    "modality": "statement",
    "markers": [
@@ -12697,7 +12603,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "The grant is fixed and the balance depends on radiator, hot-water and electrical work .",
    "modality": "statement",
    "markers": [
@@ -12720,7 +12626,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "The \u00a39,000 oil and LPG enhancement ends on 31 March 2027; grant schemes and funding can change .",
    "modality": "statement",
    "markers": [
@@ -12743,7 +12649,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "It is required for the Boiler Upgrade Scheme and is a sensible check for any scheme .",
    "modality": "statement",
    "markers": [
@@ -12759,7 +12665,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "The grants available in 2026 are substantial enough to change the economics of switching from a gas or oil boiler to a heat pump for many households .",
    "modality": "statement",
    "markers": [
@@ -12782,7 +12688,7 @@
    ]
   },
   {
-   "page": "/what-grants-and-financial-support/",
+   "page": "/heat-pump-grants-and-financial-support/",
    "text": "They do not make every home ready, and they do not remove the need for a proper survey, an accredited installer and a realistic running-cost calculation .",
    "modality": "statement",
    "markers": [

@@ -2,47 +2,45 @@
   "schema_version": 1,
   "site_id": "uk-heat-pump-guide-2026",
   "within_scope_groups": {
-    "uk-heat-pump-guide-2026::how": [
+    "uk-heat-pump-guide-2026::heat": [
       {
-        "path": "/how-heat-pumps-work/",
-        "title": "How does a heat pump work?",
+        "path": "/heat-pump-grants-and-financial-support/",
+        "title": "Heat pump grants and financial support in the UK in 2026",
         "property_id": "uk-heat-pump-guide-2026"
       },
       {
         "path": "/costs-and-payback/",
-        "title": "How much does it cost to buy, install and run a heat pump in the UK in 2026?",
+        "title": "Heat pump costs and payback in the UK in 2026",
         "property_id": "uk-heat-pump-guide-2026"
       },
       {
-        "path": "/how-reliable-are-heat-pumps-in-cold/",
-        "title": "How reliable are heat pumps in cold weather, and what do independent field trials show?",
-        "property_id": "uk-heat-pump-guide-2026"
-      }
-    ],
-    "uk-heat-pump-guide-2026::what": [
-      {
-        "path": "/what-grants-and-financial-support/",
-        "title": "What grants and financial support are available for heat pumps in the UK in 2026?",
+        "path": "/suitability-for-older-homes/",
+        "title": "Heat pumps for older or poorly insulated UK homes",
         "property_id": "uk-heat-pump-guide-2026"
       },
       {
         "path": "/installation-process/",
-        "title": "What does installation involve, how long does it take and what disruption should homeowners expect?",
+        "title": "Heat pump installation: process, time and disruption",
         "property_id": "uk-heat-pump-guide-2026"
       },
       {
         "path": "/maintenance-and-lifespan/",
-        "title": "What are the common problems, maintenance needs and lifespan of a heat pump?",
+        "title": "Heat pump maintenance, common problems and lifespan",
         "property_id": "uk-heat-pump-guide-2026"
       },
       {
-        "path": "/what-are-the-key-terms-units/",
-        "title": "What are the key terms, units and standards homeowners should understand?",
+        "path": "/heat-pump-reliability-in-cold-weather/",
+        "title": "Heat pump reliability in cold weather: what trials show",
         "property_id": "uk-heat-pump-guide-2026"
       },
       {
-        "path": "/what-are-the-most-common-myths/",
-        "title": "What are the most common myths and questions about heat pumps?",
+        "path": "/heat-pump-key-terms-units-and-standards/",
+        "title": "Heat pump key terms, units and standards explained",
+        "property_id": "uk-heat-pump-guide-2026"
+      },
+      {
+        "path": "/noise-and-planning/",
+        "title": "Heat pump noise, planning and permitted development",
         "property_id": "uk-heat-pump-guide-2026"
       }
     ]
@@ -52,11 +50,11 @@
     "total_records": 16,
     "records_parsed": 16,
     "skipped_records": 0,
-    "present_titles": 15,
+    "present_titles": 16,
     "absent_titles": 0,
-    "short_titles": 1,
-    "absent_or_short_titles": 1,
-    "within_scope_duplicate_groups": 2,
+    "short_titles": 0,
+    "absent_or_short_titles": 0,
+    "within_scope_duplicate_groups": 1,
     "across_scope_duplicate_groups": 0
   }
 }
