@@ -533,8 +533,8 @@ next_link:
   permalink: /heat-pump-reliability-in-cold-weather/
   short_title: 'Heat pump reliability in cold weather: what trials show'
   heading_title: 'Heat pump reliability in cold weather: what trials show'
-date: '2026-12-25 21:29:47'
-last_modified_at: '2026-12-25 21:29:47'
+date: '2026-12-26 00:34:48'
+last_modified_at: '2026-12-26 00:34:48'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2-overview-social-7d0e0660aa.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2-overview.webp
@@ -558,10 +558,25 @@ role_data:
   intro: 'Heat pump quotes, scheme rules and field-trial reports are full of terms that mean something specific: COP, SCOP, SPF, flow temperature, heat loss, weather compensation, MCS 020a, BUS. Getting these terms right matters because they determine whether a quote is complete and whether the performance claims you are shown are realistic.'
   heading: Heat pump key terms, units and standards explained
 source_count: 18
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: Units you will see in quotes and reports
+    href: '#units-you-will-see-in-quotes-and-reports'
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
-Related pages in this guide: [How heat pumps work]({{ 'how-heat-pumps-work/' | relative_url }}), [Costs and payback]({{ 'costs-and-payback/' | relative_url }}), [Grants and support]({{ 'heat-pump-grants-and-financial-support/' | relative_url }}) and [Sources]({{ 'official-data-and-consumer-sources/' | relative_url }}).
+Compare with: [How heat pumps work]({{ 'how-heat-pumps-work/' | relative_url }}), [Costs and payback]({{ 'costs-and-payback/' | relative_url }}), [Grants and support]({{ 'heat-pump-grants-and-financial-support/' | relative_url }}) and [Sources]({{ 'official-data-and-consumer-sources/' | relative_url }}).
 
 
 
@@ -599,11 +614,11 @@ This page is part of our wider guide to [choosing a heat pump for a typical UK h
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which fits?</span></a></li>
 <li><a href="{{ '/installation-process/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Installation process</span><span class="article-branch-link-heading">Heat pump installation: process, time and disruption</span></a></li>

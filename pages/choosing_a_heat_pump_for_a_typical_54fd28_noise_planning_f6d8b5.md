@@ -539,8 +539,8 @@ next_link:
   permalink: /official-data-and-consumer-sources/
   short_title: Official data and consumer sources behind this guide
   heading_title: Official data and consumer sources behind this guide
-date: '2026-12-25 21:30:12'
-last_modified_at: '2026-12-25 21:30:12'
+date: '2026-12-26 00:35:06'
+last_modified_at: '2026-12-26 00:35:06'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5-overview-social-b1d5b5e865.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5-overview.webp
@@ -574,10 +574,23 @@ decision_summary:
   - The limit applies at the nearest noise-sensitive receptor, such as a neighbour’s window.
   - Siting conditions cover placement, airflow space and the number of units.
   - Listed buildings, conservation areas and flats may need a planning application.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps: []
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
-Related pages in this guide: [Maintenance and lifespan]({{ 'maintenance-and-lifespan/' | relative_url }}), [FAQ]({{ 'what-are-the-most-common-myths/' | relative_url }}) and [Glossary]({{ 'heat-pump-key-terms-units-and-standards/' | relative_url }}).
+Compare with: [Maintenance and lifespan]({{ 'maintenance-and-lifespan/' | relative_url }}), [FAQ]({{ 'what-are-the-most-common-myths/' | relative_url }}) and [Glossary]({{ 'heat-pump-key-terms-units-and-standards/' | relative_url }}).
 
 ## Introduction {#introduction}
 
@@ -606,17 +619,17 @@ The Planning Portal guidance sets out the conditions for air source heat pumps i
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/official-data-and-consumer-sources/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Official data and consumer sources behind this guide</span></a></li>
-<li><a href="{{ '/maintenance-and-lifespan/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Maintenance and lifespan</span><span class="article-branch-link-heading">Heat pump maintenance, common problems and lifespan</span></a></li>
-<li><a href="{{ '/how-heat-pumps-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How heat pumps work</span><span class="article-branch-link-heading">How does a heat pump work?</span></a></li>
-<li><a href="{{ '/costs-and-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Costs and payback</span><span class="article-branch-link-heading">Heat pump costs and payback in the UK in 2026</span></a></li>
+<li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which fits?</span></a></li>
+<li><a href="{{ '/heat-pump-key-terms-units-and-standards/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Heat pump key terms, units and standards explained</span></a></li>
+<li><a href="{{ '/installation-process/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Installation process</span><span class="article-branch-link-heading">Heat pump installation: process, time and disruption</span></a></li>
 <li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Heat pumps for older or poorly insulated UK homes</span></a></li>
+<li><a href="{{ '/what-are-the-most-common-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">What are the most common myths and questions about heat pumps? | UK</span><span class="article-branch-link-heading">What are the most common myths and questions about heat pumps?</span></a></li>
 </ul>
 </section>
 </div>

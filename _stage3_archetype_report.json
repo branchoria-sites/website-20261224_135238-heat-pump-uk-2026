@@ -113,14 +113,10 @@
   "site": {
     "archetype": "consumer_research",
     "brief_chars": 4273,
-    "confidence": "medium",
-    "scores": {
-      "consumer_research": 8.200000000000001,
-      "decision": 4.6,
-      "educational": 5.4,
-      "historical": 2.0999999999999996
-    },
-    "source": "brief",
+    "confidence": "high",
+    "scores": {},
+    "site_plan_found": true,
+    "source": "site_plan",
     "workflow_config_found": true
   }
 }

@@ -539,8 +539,8 @@ prev_link:
   permalink: /the-big-picture-how-the-heat-pump/
   short_title: 'The big picture: how the heat pump decision fits together'
   heading_title: 'The big picture: how the heat pump decision fits together'
-date: '2026-12-25 21:30:14'
-last_modified_at: '2026-12-25 21:30:14'
+date: '2026-12-26 00:35:00'
+last_modified_at: '2026-12-26 00:35:00'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4-overview-social-3744ee99cf.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4-overview.webp
@@ -575,10 +575,35 @@ decision_summary:
   - Existing radiators often work, but they must be checked at the design flow temperature; some homes need upgrades.
   - Running-cost savings depend on insulation, system design and tariff, not on the technology alone.
   - 'Noise is regulated: permitted development in England requires compliance with the MCS 020a 37 dB limit.'
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: 'Myth 1: “Heat pumps don’t work in cold weather”'
+    href: '#myth-1-heat-pumps-dont-work-in-cold-weather'
+  - label: 'Myth 2: “You always need to replace all your radiators”'
+    href: '#myth-2-you-always-need-to-replace-all-your-radiators'
+  - label: 'Myth 3: “Heat pumps are always more expensive to run”'
+    href: '#myth-3-heat-pumps-are-always-more-expensive-to-run'
+  - label: 'Myth 4: “Heat pumps are noisy”'
+    href: '#myth-4-heat-pumps-are-noisy'
+  - label: 'Myth 5: “Heat pumps only suit new-build or well-insulated homes”'
+    href: '#myth-5-heat-pumps-only-suit-new-build-or-well-insulated-homes'
+  - label: 'Myth 6: “Heat pumps are only for people who can afford a full retrofit”'
+    href: '#myth-6-heat-pumps-are-only-for-people-who-can-afford-a-full-retrofit'
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
-Related pages in this guide: [Cold-weather reliability]({{ 'heat-pump-reliability-in-cold-weather/' | relative_url }}) and [Glossary]({{ 'heat-pump-key-terms-units-and-standards/' | relative_url }}).
+Compare with: [Cold-weather reliability]({{ 'heat-pump-reliability-in-cold-weather/' | relative_url }}) and [Glossary]({{ 'heat-pump-key-terms-units-and-standards/' | relative_url }}).
 
 ## Introduction {#introduction}
 
@@ -601,11 +626,11 @@ The Electrification of Heat demonstration project measured performance across a 
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Heat pumps for older or poorly insulated UK homes</span></a></li>
 <li><a href="{{ '/heat-pump-reliability-in-cold-weather/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Heat pump reliability in cold weather: what trials show</span></a></li>

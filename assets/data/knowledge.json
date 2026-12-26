@@ -65,7 +65,7 @@
    "url": "/air-source-vs-ground-source-heat-pumps/",
    "title": "Air source vs ground source heat pumps: which fits?",
    "description": "A comparison page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 2090,
+   "word_count": 2087,
    "section_count": 8,
    "sections": [
     {
@@ -114,7 +114,7 @@
    "url": "/the-big-picture-how-the-heat-pump/",
    "title": "The big picture: how the heat pump decision fits together",
    "description": "A section overview page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026...",
-   "word_count": 981,
+   "word_count": 978,
    "section_count": 6,
    "sections": [
     {
@@ -154,7 +154,7 @@
    "url": "/heat-pump-reliability-in-cold-weather/",
    "title": "Heat pump reliability in cold weather: what trials show",
    "description": "A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 1291,
+   "word_count": 1288,
    "section_count": 7,
    "sections": [
     {
@@ -198,7 +198,7 @@
    "url": "/what-are-the-most-common-myths/",
    "title": "What are the most common myths and questions about heat pumps?",
    "description": "A faq page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that answers...",
-   "word_count": 1530,
+   "word_count": 1527,
    "section_count": 10,
    "sections": [
     {
@@ -255,7 +255,7 @@
    "url": "/heat-pump-key-terms-units-and-standards/",
    "title": "Heat pump key terms, units and standards explained",
    "description": "A glossary page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 1127,
+   "word_count": 1124,
    "section_count": 6,
    "sections": [
     {
@@ -296,7 +296,7 @@
    "url": "/how-heat-pumps-work/",
    "title": "How does a heat pump work?",
    "description": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 1957,
+   "word_count": 1954,
    "section_count": 8,
    "sections": [
     {
@@ -344,7 +344,7 @@
    "url": "/costs-and-payback/",
    "title": "Heat pump costs and payback in the UK in 2026",
    "description": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 2042,
+   "word_count": 2039,
    "section_count": 8,
    "sections": [
     {
@@ -393,7 +393,7 @@
    "url": "/suitability-for-older-homes/",
    "title": "Heat pumps for older or poorly insulated UK homes",
    "description": "A decision guide page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 2606,
+   "word_count": 2603,
    "section_count": 11,
    "sections": [
     {
@@ -455,7 +455,7 @@
    "url": "/maintenance-and-lifespan/",
    "title": "Heat pump maintenance, common problems and lifespan",
    "description": "A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 1180,
+   "word_count": 1177,
    "section_count": 7,
    "sections": [
     {
@@ -500,7 +500,7 @@
    "url": "/noise-and-planning/",
    "title": "Heat pump noise, planning and permitted development",
    "description": "A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 1139,
+   "word_count": 1136,
    "section_count": 8,
    "sections": [
     {
@@ -549,7 +549,7 @@
    "url": "/smart-tariffs-and-time-of-use-heat-pump/",
    "title": "Smart tariffs and time of use heat pump running costs",
    "description": "A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 1109,
+   "word_count": 1106,
    "section_count": 7,
    "sections": [
     {
@@ -594,7 +594,7 @@
    "url": "/official-data-and-consumer-sources/",
    "title": "Official data and consumer sources behind this guide",
    "description": "A sources page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that answers...",
-   "word_count": 1019,
+   "word_count": 1016,
    "section_count": 9,
    "sections": [
     {
@@ -647,7 +647,7 @@
    "url": "/installation-process/",
    "title": "Heat pump installation: process, time and disruption",
    "description": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 1784,
+   "word_count": 1774,
    "section_count": 8,
    "sections": [
     {
@@ -686,7 +686,7 @@
    "citation_count": 45,
    "unique_sources": 19,
    "modality_counts": {
-    "statement": 72,
+    "statement": 73,
     "inference": 4,
     "reported_fact": 3,
     "speculation": 1
@@ -696,7 +696,7 @@
    "url": "/heat-pump-grants-and-financial-support/",
    "title": "Heat pump grants and financial support in the UK in 2026",
    "description": "An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that...",
-   "word_count": 2002,
+   "word_count": 2001,
    "section_count": 8,
    "sections": [
     {
@@ -11608,29 +11608,6 @@
      "href": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners",
      "domain": "ofgem.gov.uk",
      "label": "ofgem.gov.uk"
-    }
-   ]
-  },
-  {
-   "page": "/heat-pump-grants-and-financial-support/",
-   "text": "GOV.UK sets out the grant amounts: \u00a37,500 for an air source or ground source heat pump, \u00a39,000 for eligible households replacing oil or LPG heating until 31 March 2027, \u00a35,000 for a biomass boiler, and \u00a32,500 for a qualifying air-to-air heat pump .",
-   "modality": "statement",
-   "markers": [
-    1,
-    2
-   ],
-   "refs": [
-    {
-     "marker": 1,
-     "href": "https://www.gov.uk/apply-boiler-upgrade-scheme",
-     "domain": "gov.uk",
-     "label": "gov.uk"
-    },
-    {
-     "marker": 2,
-     "href": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
-     "domain": "gov.uk",
-     "label": "gov.uk"
     }
    ]
   },

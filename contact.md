@@ -3,7 +3,7 @@ layout: default
 title: "Contact"
 permalink: /contact/
 description: "How to contact the publishers of UK Heat Pump Guide 2026."
-last_modified_at: "2026-12-25 21:30:53"
+last_modified_at: "2026-12-26 00:35:34"
 structured_data_article: false
 toc_items:
   - level: 2

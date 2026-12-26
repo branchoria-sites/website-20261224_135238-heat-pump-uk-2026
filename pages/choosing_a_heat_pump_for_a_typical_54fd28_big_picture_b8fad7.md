@@ -488,17 +488,17 @@ sibling_links:
   short_title: Suitability for older homes
   heading_title: Heat pumps for older or poorly insulated UK homes
 - basename: choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4
-  title: What are the most common myths and questions about heat pumps? | UK | Choosing a Heat Pump for a Typical UK Home in 2026
+  title: What are the most common myths and questions about... | Choosing a Heat Pump for a Typical UK Home in 2026
   permalink: /what-are-the-most-common-myths/
-  short_title: What are the most common myths and questions about heat pumps? | UK
+  short_title: What are the most common myths and questions about...
   heading_title: What are the most common myths and questions about heat pumps?
 branch_preview_limit: 8
 parent_contents_permalink: /choosing-a-heat-pump-for-a-typical-uk-home-in-2026/contents/
 up_link:
   basename: choosing_a_heat_pump_for_a_typical_54fd28
-  title: choosing a heat pump for a typical UK home in 2026
+  title: Choosing a Heat Pump for a Typical UK Home in 2026
   permalink: /choosing-a-heat-pump-for-a-typical-uk/
-  short_title: choosing a heat pump for a typical UK home in 2026
+  short_title: Choosing a Heat Pump for a Typical UK Home in 2026
   heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -529,12 +529,12 @@ prev_link:
   heading_title: Heat pumps for older or poorly insulated UK homes
 next_link:
   basename: choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4
-  title: What are the most common myths and questions about heat pumps? | UK | Choosing a Heat Pump for a Typical UK Home in 2026
+  title: What are the most common myths and questions about... | Choosing a Heat Pump for a Typical UK Home in 2026
   permalink: /what-are-the-most-common-myths/
-  short_title: What are the most common myths and questions about heat pumps? | UK
+  short_title: What are the most common myths and questions about...
   heading_title: What are the most common myths and questions about heat pumps?
-date: '2026-12-25 21:30:34'
-last_modified_at: '2026-12-25 21:30:34'
+date: '2026-12-26 00:35:19'
+last_modified_at: '2026-12-26 00:35:19'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7-overview-social-1bc8326511.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7-overview.webp
@@ -570,10 +570,25 @@ decision_summary:
   - The Boiler Upgrade Scheme pays £7,500, or £9,000 for eligible oil and LPG households until 31 March 2027.
   - Installation quality and commissioning affect measured performance as much as the unit.
   - Running costs depend on the tariff, the fabric and the system design.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: The five decisions, in order
+    href: '#the-five-decisions-in-order'
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
-Related pages in this guide: [Suitability for older homes]({{ 'suitability-for-older-homes/' | relative_url }}), [Grants and support]({{ 'heat-pump-grants-and-financial-support/' | relative_url }}) and [Smart tariffs]({{ 'smart-tariffs-and-time-of-use-heat-pump/' | relative_url }}).
+Compare with: [Suitability for older homes]({{ 'suitability-for-older-homes/' | relative_url }}), [Grants and support]({{ 'heat-pump-grants-and-financial-support/' | relative_url }}) and [Smart tariffs]({{ 'smart-tariffs-and-time-of-use-heat-pump/' | relative_url }}).
 
 
 
@@ -603,17 +618,17 @@ This page is part of our wider guide to [choosing a heat pump for a typical UK h
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/how-heat-pumps-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How heat pumps work</span><span class="article-branch-link-heading">How does a heat pump work?</span></a></li>
-<li><a href="{{ '/official-data-and-consumer-sources/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Official data and consumer sources behind this guide</span></a></li>
-<li><a href="{{ '/maintenance-and-lifespan/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Maintenance and lifespan</span><span class="article-branch-link-heading">Heat pump maintenance, common problems and lifespan</span></a></li>
-<li><a href="{{ '/noise-and-planning/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Noise and planning</span><span class="article-branch-link-heading">Heat pump noise, planning and permitted development</span></a></li>
-<li><a href="{{ '/costs-and-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Costs and payback</span><span class="article-branch-link-heading">Heat pump costs and payback in the UK in 2026</span></a></li>
+<li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Heat pumps for older or poorly insulated UK homes</span></a></li>
+<li><a href="{{ '/heat-pump-reliability-in-cold-weather/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Heat pump reliability in cold weather: what trials show</span></a></li>
+<li><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Choosing a Heat Pump for a Typical UK Home in 2026</span></a></li>
+<li><a href="{{ '/what-are-the-most-common-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">What are the most common myths and questions about heat pumps? | UK</span><span class="article-branch-link-heading">What are the most common myths and questions about heat pumps?</span></a></li>
+<li><a href="{{ '/heat-pump-grants-and-financial-support/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants and support</span><span class="article-branch-link-heading">Heat pump grants and financial support in the UK in 2026</span></a></li>
 </ul>
 </section>
 </div>

@@ -546,8 +546,8 @@ next_link:
   permalink: /the-big-picture-how-the-heat-pump/
   short_title: 'The big picture: how the heat pump decision fits together'
   heading_title: 'The big picture: how the heat pump decision fits together'
-date: '2026-12-25 21:28:54'
-last_modified_at: '2026-12-25 21:28:54'
+date: '2026-12-26 00:34:24'
+last_modified_at: '2026-12-26 00:34:24'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b-overview-social-2935352e12.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b-overview.webp
@@ -580,10 +580,29 @@ decision_summary:
   - Fabric improvements reduce heat loss and can allow a smaller unit and lower flow temperatures.
   - Radiator output at the design flow temperature is the most common hidden cost.
   - The Boiler Upgrade Scheme grant is fixed, so extra fabric and emitter work is paid by the homeowner.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: The short answer
+    href: '#the-short-answer'
+  - label: The decisive facts and costs
+    href: '#the-decisive-facts-and-costs'
+  - label: A practical decision checklist
+    href: '#a-practical-decision-checklist'
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
-Related pages in this guide: [Grants and support]({{ 'heat-pump-grants-and-financial-support/' | relative_url }}), [How heat pumps work]({{ 'how-heat-pumps-work/' | relative_url }}), [Glossary]({{ 'heat-pump-key-terms-units-and-standards/' | relative_url }}) and [FAQ]({{ 'what-are-the-most-common-myths/' | relative_url }}).
+Compare with: [Grants and support]({{ 'heat-pump-grants-and-financial-support/' | relative_url }}), [How heat pumps work]({{ 'how-heat-pumps-work/' | relative_url }}), [Glossary]({{ 'heat-pump-key-terms-units-and-standards/' | relative_url }}) and [FAQ]({{ 'what-are-the-most-common-myths/' | relative_url }}).
 
 ## Introduction {#introduction}
 
@@ -616,11 +635,11 @@ For most older homes, [air source]({{ 'air-source-vs-ground-source-heat-pumps/' 
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/heat-pump-grants-and-financial-support/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants and support</span><span class="article-branch-link-heading">Heat pump grants and financial support in the UK in 2026</span></a></li>
 <li><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Choosing a Heat Pump for a Typical UK Home in 2026</span></a></li>
@@ -815,7 +834,7 @@ For many older UK homes, a heat pump is a sensible medium-term replacement for a
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Get at least three itemised quotes from MCS-certified installers<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Installation quality is part of performance, and quotes vary widely for older properties.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Check MCS certification and compare scope, unit size, radiator changes, hot-water work and commissioning.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Check grant eligibility in writing before signing<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Grants can reduce the upfront cost substantially, but schemes and funding can change.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Confirm the current Boiler Upgrade Scheme rules on GOV.UK or Ofgem before signing.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Model running costs on your own tariff and heat-loss figure</p><p class="decision-checklist-why">Generic saving claims do not reflect your home, tariff or system design.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Use the installer’s survey and your electricity price, not a headline percentage.</p></div></li>
-<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Decide whether now is the right time</p><p class="decision-checklist-why">If the boiler is working and the property needs major fabric work, a fabric-first plan followed by a heat pump later may be the better sequence.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Compare the three routes in the decision matrix above against your boiler’s condition and budget.</p></div></li>
+<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Decide whether now is the right time</p><p class="decision-checklist-why">If the boiler works and the property needs major fabric work, do fabric first and add a heat pump later.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Compare the three routes in the decision matrix with your boiler’s condition and budget.</p></div></li>
 </ul>
 </section>
 

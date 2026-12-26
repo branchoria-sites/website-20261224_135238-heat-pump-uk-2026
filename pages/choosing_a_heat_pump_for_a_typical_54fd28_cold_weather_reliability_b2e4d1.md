@@ -536,8 +536,8 @@ next_link:
   permalink: /how-heat-pumps-work/
   short_title: How heat pumps work
   heading_title: How does a heat pump work?
-date: '2026-12-25 21:29:41'
-last_modified_at: '2026-12-25 21:29:41'
+date: '2026-12-26 00:34:40'
+last_modified_at: '2026-12-26 00:34:40'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1-Illustration-1-social-28d9d450f7.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1-Illustration-1.webp
@@ -572,10 +572,23 @@ decision_summary:
   - The Electrification of Heat project measured a median air source heat pump SPF of 2.80 across 742 homes.
   - Coldest-day performance depends on unit sizing, emitter output and defrost management.
   - Independent field trials are a better guide than manufacturer claims or single-household anecdotes.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps: []
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
-Related pages in this guide: [How heat pumps work]({{ 'how-heat-pumps-work/' | relative_url }}), [Suitability for older homes]({{ 'suitability-for-older-homes/' | relative_url }}), [Maintenance and lifespan]({{ 'maintenance-and-lifespan/' | relative_url }}) and [FAQ]({{ 'what-are-the-most-common-myths/' | relative_url }}).
+Compare with: [How heat pumps work]({{ 'how-heat-pumps-work/' | relative_url }}), [Suitability for older homes]({{ 'suitability-for-older-homes/' | relative_url }}), [Maintenance and lifespan]({{ 'maintenance-and-lifespan/' | relative_url }}) and [FAQ]({{ 'what-are-the-most-common-myths/' | relative_url }}).
 
 ## Introduction {#introduction}
 
@@ -603,11 +616,11 @@ Those figures are more realistic than a laboratory COP. A seasonal performance f
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Heat pumps for older or poorly insulated UK homes</span></a></li>
 <li><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Choosing a Heat Pump for a Typical UK Home in 2026</span></a></li>

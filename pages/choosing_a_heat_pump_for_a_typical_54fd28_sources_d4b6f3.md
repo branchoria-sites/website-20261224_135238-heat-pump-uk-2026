@@ -542,8 +542,8 @@ next_link:
   permalink: /smart-tariffs-and-time-of-use-heat-pump/
   short_title: Smart tariffs and time of use heat pump running costs
   heading_title: Smart tariffs and time of use heat pump running costs
-date: '2026-12-25 21:29:45'
-last_modified_at: '2026-12-25 21:29:45'
+date: '2026-12-26 00:34:56'
+last_modified_at: '2026-12-26 00:34:56'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3-overview-social-43490ab5f2.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3-overview.webp
@@ -567,10 +567,25 @@ role_data:
   intro: This guide is built from official statistics and scheme rules, independent field trials, peer-reviewed research, consumer-testing organisations and standards bodies. This page sets out which sources underpin the guide, what each is good for, and where the evidence is thin. It is intended to let a reader check any claim in the guide and to make the limits of the evidence explicit. This page is part of our wider guide to choosing a heat pump for a typical UK home in 2026.
   heading: Official data and consumer sources behind this guide
 source_count: 35
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: Consumer and comparison sources
+    href: '#consumer-and-comparison-sources'
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
-Related pages in this guide: [Grants and support]({{ 'heat-pump-grants-and-financial-support/' | relative_url }}), [Cold-weather reliability]({{ 'heat-pump-reliability-in-cold-weather/' | relative_url }}), [Glossary]({{ 'heat-pump-key-terms-units-and-standards/' | relative_url }}) and [Overview]({{ 'the-big-picture-how-the-heat-pump/' | relative_url }}).
+Compare with: [Grants and support]({{ 'heat-pump-grants-and-financial-support/' | relative_url }}), [Cold-weather reliability]({{ 'heat-pump-reliability-in-cold-weather/' | relative_url }}), [Glossary]({{ 'heat-pump-key-terms-units-and-standards/' | relative_url }}) and [Overview]({{ 'the-big-picture-how-the-heat-pump/' | relative_url }}).
 
 ## Introduction {#introduction}
 
@@ -595,11 +610,11 @@ These sources are the most authoritative for what the rules say today, but they 
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/maintenance-and-lifespan/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Maintenance and lifespan</span><span class="article-branch-link-heading">Heat pump maintenance, common problems and lifespan</span></a></li>
 <li><a href="{{ '/how-heat-pumps-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How heat pumps work</span><span class="article-branch-link-heading">How does a heat pump work?</span></a></li>

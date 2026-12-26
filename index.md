@@ -5,7 +5,7 @@ page_heading_title: "Choosing a Heat Pump for a Typical UK Home in 2026"
 heading_title: "Choosing a Heat Pump for a Typical UK Home in 2026"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 21:30:58"
+last_modified_at: "2026-12-26 00:35:37"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -370,11 +370,17 @@ ui_strings:
   germany_state_map_fallback_summary: Open this German state file from the map.
 interactive_map: false
 header:
-  og_image: /assets/images/social-preview-social-073a045f96.jpg
-  preview_image: /assets/images/social-preview-social-073a045f96.jpg
-image: /assets/images/social-preview-social-073a045f96.jpg
+  og_image: /assets/images/social-preview-social-f60ef240b0.jpg
+  preview_image: /assets/images/social-preview-social-f60ef240b0.jpg
+image: /assets/images/social-preview-social-f60ef240b0.jpg
 social_image_alt: Preview card for "Choosing a Heat Pump for a Typical UK Home in 2026", with the article title in UK Heat Pump Guide 2026 branding.
 social_card_layout: image
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  role: home
 ---
 <section class="home-structure-intro home-structure-intro--public-compact home-structure-intro--branch-index" data-home-public-intro>
 <div class="home-structure-intro-copy">
@@ -422,20 +428,8 @@ social_card_layout: image
 </figure>
 <div class="ed-home-card-body">
 <p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
-<h3 class="ed-home-card-title"><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}">choosing a heat pump for a typical UK home in 2026</a></h3>
+<h3 class="ed-home-card-title"><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}">Choosing a Heat Pump for a Typical UK Home in 2026</a></h3>
 <p class="ed-home-card-summary">For most typical gas-heated UK homes in 2026, a heat pump is a credible replacement for a boiler — but only when the home is surveyed properly, insulated where needed, sized for its actual heat loss and installed by someone who…</p>
-</div>
-</article>
-</li>
-<li class="ed-home-step">
-<article class="ed-home-card">
-<figure class="ed-home-card-media">
-<img src="{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1-Illustration-1-dark.svg' | relative_url }}" alt="A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler…" loading="lazy" decoding="async">
-</figure>
-<div class="ed-home-card-body">
-<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
-<h3 class="ed-home-card-title"><a href="{{ '/heat-pump-reliability-in-cold-weather/' | relative_url }}">Heat pump reliability in cold weather: what trials show</a></h3>
-<p class="ed-home-card-summary">A explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that answers &#x27;How reliable are heat pumps in cold weather, and what do independent field…</p>
 </div>
 </article>
 </li>
@@ -445,8 +439,8 @@ social_card_layout: image
 <img src="{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54-Illustration-1-dark.svg' | relative_url }}" alt="An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler…" loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/how-heat-pumps-work/' | relative_url }}">How heat pumps work</a></h3>
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/how-heat-pumps-work/' | relative_url }}">How does a heat pump work?</a></h3>
 <p class="ed-home-card-summary">An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that answers &#x27;How does a heat pump work?&#x27; as part of a guide to choosing a heat pump for a…</p>
 </div>
 </article>
@@ -457,8 +451,8 @@ social_card_layout: image
 <img src="{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9-Illustration-1-dark.svg' | relative_url }}" alt="An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler…" loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/heat-pump-grants-and-financial-support/' | relative_url }}">Grants and support</a></h3>
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/heat-pump-grants-and-financial-support/' | relative_url }}">Heat pump grants and financial support in the UK in 2026</a></h3>
 <p class="ed-home-card-summary">An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that answers &#x27;What grants and financial support are available for heat pumps in the UK in…</p>
 </div>
 </article>
@@ -469,9 +463,21 @@ social_card_layout: image
 <img src="{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618-Illustration-1-dark.svg' | relative_url }}" alt="A comparison page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler…" loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}">Air vs ground source</a></h3>
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}">Air source vs ground source heat pumps: which fits?</a></h3>
 <p class="ed-home-card-summary">A comparison page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that answers &#x27;Air source vs ground source heat pumps: which suits a typical UK home?&#x27; as…</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a-Illustration-1-dark.svg' | relative_url }}" alt="An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler…" loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/costs-and-payback/' | relative_url }}">Heat pump costs and payback in the UK in 2026</a></h3>
+<p class="ed-home-card-summary">An explainer page for UK homeowners and households in a typical gas-heated home who are considering replacing their boiler with a heat pump in 2026 that answers &#x27;How much does it cost to buy, install and run a heat pump in the UK in…</p>
 </div>
 </article>
 </li>

@@ -536,8 +536,8 @@ next_link:
   permalink: /suitability-for-older-homes/
   short_title: Suitability for older homes
   heading_title: Heat pumps for older or poorly insulated UK homes
-date: '2026-12-25 21:30:22'
-last_modified_at: '2026-12-25 21:30:22'
+date: '2026-12-26 00:35:12'
+last_modified_at: '2026-12-26 00:35:12'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6-overview-social-590451e6fd.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6-overview.webp
@@ -572,12 +572,29 @@ decision_summary:
   - Time-of-use tariffs charge less in off-peak windows and more at peak times.
   - Nesta’s work suggests smart tariffs can cut heat pump running costs by up to £600 a year in some cases.
   - A hot-water cylinder and weather-compensated controls make it easier to shift demand.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: How heat pump running costs are priced
+    href: '#how-heat-pump-running-costs-are-priced'
+  - label: What the evidence says about savings
+    href: '#what-the-evidence-says-about-savings'
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
 For the wider context, see [How does a heat pump work]({{ 'how-heat-pumps-work/' | relative_url }}).
 
-Related pages in this guide: [Costs and payback]({{ 'costs-and-payback/' | relative_url }}), [Maintenance and lifespan]({{ 'maintenance-and-lifespan/' | relative_url }}), [Grants and support]({{ 'heat-pump-grants-and-financial-support/' | relative_url }}) and [Overview]({{ 'the-big-picture-how-the-heat-pump/' | relative_url }}).
+Compare with: [Costs and payback]({{ 'costs-and-payback/' | relative_url }}), [Maintenance and lifespan]({{ 'maintenance-and-lifespan/' | relative_url }}), [Grants and support]({{ 'heat-pump-grants-and-financial-support/' | relative_url }}) and [Overview]({{ 'the-big-picture-how-the-heat-pump/' | relative_url }}).
 
 ## Introduction {#introduction}
 
@@ -609,17 +626,17 @@ For a heat pump, the opportunity is to run the system harder in cheaper windows 
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which fits?</span></a></li>
-<li><a href="{{ '/heat-pump-key-terms-units-and-standards/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Heat pump key terms, units and standards explained</span></a></li>
-<li><a href="{{ '/installation-process/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Installation process</span><span class="article-branch-link-heading">Heat pump installation: process, time and disruption</span></a></li>
+<li><a href="{{ '/how-heat-pumps-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How heat pumps work</span><span class="article-branch-link-heading">How does a heat pump work?</span></a></li>
+<li><a href="{{ '/costs-and-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Costs and payback</span><span class="article-branch-link-heading">Heat pump costs and payback in the UK in 2026</span></a></li>
+<li><a href="{{ '/official-data-and-consumer-sources/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Official data and consumer sources behind this guide</span></a></li>
+<li><a href="{{ '/maintenance-and-lifespan/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Maintenance and lifespan</span><span class="article-branch-link-heading">Heat pump maintenance, common problems and lifespan</span></a></li>
 <li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Heat pumps for older or poorly insulated UK homes</span></a></li>
-<li><a href="{{ '/the-big-picture-how-the-heat-pump/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The big picture: how the heat pump decision fits together</span></a></li>
 </ul>
 </section>
 </div>

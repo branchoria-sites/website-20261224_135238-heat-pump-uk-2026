@@ -10,85 +10,85 @@
    "id": "/air-source-vs-ground-source-heat-pumps/",
    "label": "Air source vs ground source heat pumps: which fits?",
    "kind": "page",
-   "words": 2090
+   "words": 2087
   },
   {
    "id": "/the-big-picture-how-the-heat-pump/",
    "label": "The big picture: how the heat pump decision fits together",
    "kind": "page",
-   "words": 981
+   "words": 978
   },
   {
    "id": "/heat-pump-reliability-in-cold-weather/",
    "label": "Heat pump reliability in cold weather: what trials show",
    "kind": "page",
-   "words": 1291
+   "words": 1288
   },
   {
    "id": "/what-are-the-most-common-myths/",
    "label": "What are the most common myths and questions about heat pumps?",
    "kind": "page",
-   "words": 1530
+   "words": 1527
   },
   {
    "id": "/heat-pump-key-terms-units-and-standards/",
    "label": "Heat pump key terms, units and standards explained",
    "kind": "page",
-   "words": 1127
+   "words": 1124
   },
   {
    "id": "/how-heat-pumps-work/",
    "label": "How does a heat pump work?",
    "kind": "page",
-   "words": 1957
+   "words": 1954
   },
   {
    "id": "/costs-and-payback/",
    "label": "Heat pump costs and payback in the UK in 2026",
    "kind": "page",
-   "words": 2042
+   "words": 2039
   },
   {
    "id": "/suitability-for-older-homes/",
    "label": "Heat pumps for older or poorly insulated UK homes",
    "kind": "page",
-   "words": 2606
+   "words": 2603
   },
   {
    "id": "/maintenance-and-lifespan/",
    "label": "Heat pump maintenance, common problems and lifespan",
    "kind": "page",
-   "words": 1180
+   "words": 1177
   },
   {
    "id": "/noise-and-planning/",
    "label": "Heat pump noise, planning and permitted development",
    "kind": "page",
-   "words": 1139
+   "words": 1136
   },
   {
    "id": "/smart-tariffs-and-time-of-use-heat-pump/",
    "label": "Smart tariffs and time of use heat pump running costs",
    "kind": "page",
-   "words": 1109
+   "words": 1106
   },
   {
    "id": "/official-data-and-consumer-sources/",
    "label": "Official data and consumer sources behind this guide",
    "kind": "page",
-   "words": 1019
+   "words": 1016
   },
   {
    "id": "/installation-process/",
    "label": "Heat pump installation: process, time and disruption",
    "kind": "page",
-   "words": 1784
+   "words": 1774
   },
   {
    "id": "/heat-pump-grants-and-financial-support/",
    "label": "Heat pump grants and financial support in the UK in 2026",
    "kind": "page",
-   "words": 2002
+   "words": 2001
   }
  ],
  "edges": [
@@ -3939,11 +3939,6 @@
   },
   {
    "source": "/noise-and-planning/",
-   "target": "/costs-and-payback/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/noise-and-planning/",
    "target": "/heat-pump-key-terms-units-and-standards/",
    "kind": "links_to"
   },
@@ -3960,11 +3955,6 @@
   {
    "source": "/noise-and-planning/",
    "target": "/maintenance-and-lifespan/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/noise-and-planning/",
-   "target": "/official-data-and-consumer-sources/",
    "kind": "links_to"
   },
   {
@@ -4279,22 +4269,17 @@
   },
   {
    "source": "/smart-tariffs-and-time-of-use-heat-pump/",
-   "target": "/heat-pump-key-terms-units-and-standards/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/smart-tariffs-and-time-of-use-heat-pump/",
    "target": "/how-heat-pumps-work/",
    "kind": "links_to"
   },
   {
    "source": "/smart-tariffs-and-time-of-use-heat-pump/",
-   "target": "/installation-process/",
+   "target": "/maintenance-and-lifespan/",
    "kind": "links_to"
   },
   {
    "source": "/smart-tariffs-and-time-of-use-heat-pump/",
-   "target": "/maintenance-and-lifespan/",
+   "target": "/official-data-and-consumer-sources/",
    "kind": "links_to"
   },
   {

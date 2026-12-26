@@ -534,8 +534,8 @@ next_link:
   permalink: /costs-and-payback/
   short_title: Costs and payback
   heading_title: Heat pump costs and payback in the UK in 2026
-date: '2026-12-25 21:28:31'
-last_modified_at: '2026-12-25 21:28:31'
+date: '2026-12-26 00:34:09'
+last_modified_at: '2026-12-26 00:34:09'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618-overview-social-a8a4992e7f.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618-overview.webp
@@ -570,10 +570,35 @@ decision_summary:
   - Ground source uses a more stable source temperature but adds ground-loop design and civil works.
   - Both types are eligible for the £7,500 Boiler Upgrade Scheme grant in England and Wales.
   - The building fabric and emitter design matter as much as the source.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: The short answer for a typical UK home
+    href: '#the-short-answer-for-a-typical-uk-home'
+  - label: The two options at a glance
+    href: '#the-two-options-at-a-glance'
+  - label: How the options compare on cost
+    href: '#how-the-options-compare-on-cost'
+  - label: How the options compare on performance and suitability
+    href: '#how-the-options-compare-on-performance-and-suitability'
+  - label: Tradeoffs, risks and hidden costs
+    href: '#tradeoffs-risks-and-hidden-costs'
+  - label: Which option fits which situation
+    href: '#which-option-fits-which-situation'
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
-Related pages in this guide: [Grants and support]({{ 'heat-pump-grants-and-financial-support/' | relative_url }}) and [Glossary]({{ 'heat-pump-key-terms-units-and-standards/' | relative_url }}).
+Compare with: [Grants and support]({{ 'heat-pump-grants-and-financial-support/' | relative_url }}) and [Glossary]({{ 'heat-pump-key-terms-units-and-standards/' | relative_url }}).
 
 ## Introduction {#introduction}
 
@@ -615,11 +640,11 @@ Upfront cost is the decisive difference for most households. Air source heat pum
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/what-are-the-most-common-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">What are the most common myths and questions about heat pumps? | UK</span><span class="article-branch-link-heading">What are the most common myths and questions about heat pumps?</span></a></li>
 <li><a href="{{ '/the-big-picture-how-the-heat-pump/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The big picture: how the heat pump decision fits together</span></a></li>

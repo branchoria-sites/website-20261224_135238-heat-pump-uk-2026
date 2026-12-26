@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T21:33:23.851008Z",
+  "generated_at_utc": "2026-12-26T00:37:09.858138Z",
   "report_schema_version": 1,
   "summary": {
     "total_pages_with_permalink": 16,
@@ -22,7 +22,7 @@
     "unresolved_inline_internal_target_count": 0,
     "related_report_edge_count": 75,
     "related_report_cross_root_edge_count": 0,
-    "related_report_target_page_count": 15,
+    "related_report_target_page_count": 14,
     "visible_pages_with_related_report_panel": 15,
     "visible_pages_without_related_report_panel": 1,
     "related_report_panel_coverage_percent": 93.75,
@@ -148,6 +148,12 @@
         "basename": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
         "title": "Suitability for older homes",
         "permalink": "/suitability-for-older-homes/",
+        "related_panel_inbound_count": 12
+      },
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4",
+        "title": "What are the most common myths and questions about heat pumps?",
+        "permalink": "/what-are-the-most-common-myths/",
         "related_panel_inbound_count": 11
       },
       {
@@ -157,45 +163,39 @@
         "related_panel_inbound_count": 10
       },
       {
-        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4",
-        "title": "What are the most common myths and questions about heat pumps?",
-        "permalink": "/what-are-the-most-common-myths/",
-        "related_panel_inbound_count": 9
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1",
+        "title": "Heat pump reliability in cold weather: what trials show",
+        "permalink": "/heat-pump-reliability-in-cold-weather/",
+        "related_panel_inbound_count": 8
       },
       {
         "basename": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7",
         "title": "The big picture: how the heat pump decision fits together",
         "permalink": "/the-big-picture-how-the-heat-pump/",
-        "related_panel_inbound_count": 8
-      },
-      {
-        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1",
-        "title": "Heat pump reliability in cold weather: what trials show",
-        "permalink": "/heat-pump-reliability-in-cold-weather/",
         "related_panel_inbound_count": 7
-      },
-      {
-        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
-        "title": "How heat pumps work",
-        "permalink": "/how-heat-pumps-work/",
-        "related_panel_inbound_count": 5
       },
       {
         "basename": "choosing_a_heat_pump_for_a_typical_54fd28",
         "title": "Choosing a Heat Pump for a Typical UK Home in 2026",
         "permalink": "/choosing-a-heat-pump-for-a-typical-uk/",
+        "related_panel_inbound_count": 5
+      },
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "title": "How heat pumps work",
+        "permalink": "/how-heat-pumps-work/",
+        "related_panel_inbound_count": 4
+      },
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
+        "title": "Grants and support",
+        "permalink": "/heat-pump-grants-and-financial-support/",
         "related_panel_inbound_count": 4
       },
       {
         "basename": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
         "title": "Costs and payback",
         "permalink": "/costs-and-payback/",
-        "related_panel_inbound_count": 4
-      },
-      {
-        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2",
-        "title": "Maintenance and lifespan",
-        "permalink": "/maintenance-and-lifespan/",
         "related_panel_inbound_count": 3
       },
       {
@@ -205,21 +205,21 @@
         "related_panel_inbound_count": 3
       },
       {
-        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3",
-        "title": "Official data and consumer sources behind this guide",
-        "permalink": "/official-data-and-consumer-sources/",
-        "related_panel_inbound_count": 3
-      },
-      {
-        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
-        "title": "Grants and support",
-        "permalink": "/heat-pump-grants-and-financial-support/",
-        "related_panel_inbound_count": 3
-      },
-      {
         "basename": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2",
         "title": "Heat pump key terms, units and standards explained",
         "permalink": "/heat-pump-key-terms-units-and-standards/",
+        "related_panel_inbound_count": 2
+      },
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2",
+        "title": "Maintenance and lifespan",
+        "permalink": "/maintenance-and-lifespan/",
+        "related_panel_inbound_count": 2
+      },
+      {
+        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3",
+        "title": "Official data and consumer sources behind this guide",
+        "permalink": "/official-data-and-consumer-sources/",
         "related_panel_inbound_count": 2
       },
       {
@@ -227,12 +227,6 @@
         "title": "Installation process",
         "permalink": "/installation-process/",
         "related_panel_inbound_count": 2
-      },
-      {
-        "basename": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5",
-        "title": "Noise and planning",
-        "permalink": "/noise-and-planning/",
-        "related_panel_inbound_count": 1
       }
     ],
     "unresolved_inline_internal_targets": [],
@@ -2204,49 +2198,55 @@
       },
       {
         "from": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5",
-        "to": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5",
-        "to": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5",
-        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5",
-        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5",
-        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6",
         "to": "choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618",
         "type": "related_report",
         "cross_root": false
       },
       {
-        "from": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6",
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5",
         "to": "choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2",
         "type": "related_report",
         "cross_root": false
       },
       {
-        "from": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6",
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5",
         "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2",
         "type": "related_report",
         "cross_root": false
       },
@@ -2257,38 +2257,32 @@
         "cross_root": false
       },
       {
-        "from": "choosing_a_heat_pump_for_a_typical_54fd28_smart_tariffs_a7e9c6",
-        "to": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7",
+        "from": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7",
-        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_cold_weather_reliability_b2e4d1",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7",
-        "to": "choosing_a_heat_pump_for_a_typical_54fd28_sources_d4b6f3",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7",
-        "to": "choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_faq_e5c7a4",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7",
-        "to": "choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7",
-        "to": "choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a",
+        "to": "choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9",
         "type": "related_report",
         "cross_root": false
       }

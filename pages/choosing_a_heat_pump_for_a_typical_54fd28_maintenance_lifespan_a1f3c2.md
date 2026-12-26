@@ -536,8 +536,8 @@ next_link:
   permalink: /noise-and-planning/
   short_title: Noise and planning
   heading_title: Heat pump noise, planning and permitted development
-date: '2026-12-25 21:29:08'
-last_modified_at: '2026-12-25 21:29:08'
+date: '2026-12-26 00:34:34'
+last_modified_at: '2026-12-26 00:34:34'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2-Illustration-1-social-0bdb8e3942.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2-Illustration-1.webp
@@ -572,10 +572,23 @@ decision_summary:
   - Routine tasks are filter cleaning, outdoor-unit clearance, checking for leaks and reviewing controls and weather compensation.
   - A competent technician should service the system every one to two years; refrigerant work requires certification.
   - Lifespan depends on installation quality, maintenance and the compressor; treat manufacturer figures as indicative.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps: []
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
-Related pages in this guide: [Costs and payback]({{ 'costs-and-payback/' | relative_url }}), [Cold-weather reliability]({{ 'heat-pump-reliability-in-cold-weather/' | relative_url }}), [Smart tariffs]({{ 'smart-tariffs-and-time-of-use-heat-pump/' | relative_url }}) and [FAQ]({{ 'what-are-the-most-common-myths/' | relative_url }}).
+Compare with: [Costs and payback]({{ 'costs-and-payback/' | relative_url }}), [Cold-weather reliability]({{ 'heat-pump-reliability-in-cold-weather/' | relative_url }}), [Smart tariffs]({{ 'smart-tariffs-and-time-of-use-heat-pump/' | relative_url }}) and [FAQ]({{ 'what-are-the-most-common-myths/' | relative_url }}).
 
 
 
@@ -610,11 +623,11 @@ A heat pump has fewer user-serviceable parts than a boiler, but it is not mainte
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/how-heat-pumps-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How heat pumps work</span><span class="article-branch-link-heading">How does a heat pump work?</span></a></li>
 <li><a href="{{ '/costs-and-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Costs and payback</span><span class="article-branch-link-heading">Heat pump costs and payback in the UK in 2026</span></a></li>

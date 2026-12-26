@@ -514,8 +514,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
-date: '2026-12-25 21:27:45'
-last_modified_at: '2026-12-25 21:27:45'
+date: '2026-12-26 00:33:50'
+last_modified_at: '2026-12-26 00:33:50'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28-Illustration-1-social-7939be6ec1.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28-Illustration-1.webp
@@ -550,8 +550,25 @@ decision_summary:
   - Air source is the practical default for most UK homes; ground source needs land, budget and ground works.
   - Running costs depend on insulation, emitter design, controls and tariff as much as on the unit.
   - Independent field trials show well-installed heat pumps can perform well, but installation quality varies.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: The short answer
+    href: '#the-short-answer'
+  - label: What it costs, what grants exist and what you actually pay
+    href: '#what-it-costs-what-grants-exist-and-what-you-actually-pay'
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
 
 
@@ -579,11 +596,11 @@ The market is also bigger than it was. The Electrification of Heat demonstration
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/the-big-picture-how-the-heat-pump/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The big picture: how the heat pump decision fits together</span></a></li>
 <li><a href="{{ '/heat-pump-reliability-in-cold-weather/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Heat pump reliability in cold weather: what trials show</span></a></li>
@@ -714,7 +731,7 @@ It deliberately leaves out commercial and industrial heat-pump systems, detailed
 <h2 id="decision-checklist-1-heading" class="decision-component-title">Five checks before you sign a heat pump quote</h2>
 <p class="decision-component-intro">Use these checks to compare installers on scope and design, not just headline price.</p>
 <ul class="decision-checklist-list">
-<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Check the fabric and the heat loss first<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">A heat-loss survey should come before a unit size is chosen; a poorly insulated home may need fabric improvements before a larger heat pump.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask for a room-by-room heat-loss calculation and confirm it was done before the unit was specified.</p></div></li>
+<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Check the fabric and the heat loss first<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">A heat-loss survey should come before a unit size is chosen; a poorly insulated home may need fabric work first.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask for a room-by-room heat-loss calculation done before the unit was specified.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Decide whether air source is the practical fit</p><p class="decision-checklist-why">For most typical homes it is; ground source needs land, budget and a longer civil-works programme.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Confirm there is an outdoor position with clear airflow space, or land suitable for a ground loop.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Get a full itemised quote, not a headline price<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Radiators, hot water, electrical work, commissioning and aftercare all affect the net cost after grant.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask what is included and compare the net cost after the Boiler Upgrade Scheme grant.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Check the installer and the design<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Installation quality is the difference between a good heat pump and an expensive disappointment.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask for heat-loss calculations, a radiator schedule, a flow-temperature design and MCS certification.</p></div></li>

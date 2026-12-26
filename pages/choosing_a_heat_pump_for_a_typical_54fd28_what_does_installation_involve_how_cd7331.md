@@ -540,8 +540,8 @@ next_link:
   permalink: /maintenance-and-lifespan/
   short_title: Maintenance and lifespan
   heading_title: Heat pump maintenance, common problems and lifespan
-date: '2026-12-25 21:29:00'
-last_modified_at: '2026-12-25 21:29:00'
+date: '2026-12-26 00:34:27'
+last_modified_at: '2026-12-26 00:34:27'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331-overview-social-54e63fe48e.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_does_installation_involve_how_cd7331-overview.webp
@@ -575,10 +575,23 @@ decision_summary:
   - Disruption is driven by whether radiators change, whether a cylinder is installed or moved, and whether electrical work is needed.
   - Ground source adds ground-loop civil works; air source needs an outdoor position with clear airflow space.
   - Commissioning and handover are part of the job, not paperwork.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps: []
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
-Related pages in this guide: [Suitability for older homes]({{ 'suitability-for-older-homes/' | relative_url }}), [How heat pumps work]({{ 'how-heat-pumps-work/' | relative_url }}) and [Glossary]({{ 'heat-pump-key-terms-units-and-standards/' | relative_url }}).
+Compare with: [Suitability for older homes]({{ 'suitability-for-older-homes/' | relative_url }}), [How heat pumps work]({{ 'how-heat-pumps-work/' | relative_url }}) and [Glossary]({{ 'heat-pump-key-terms-units-and-standards/' | relative_url }}).
 
 ## Introduction {#introduction}
 
@@ -609,11 +622,11 @@ A 2026 installer checklist describes what an installer is actually checking: ins
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which fits?</span></a></li>
 <li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Heat pumps for older or poorly insulated UK homes</span></a></li>
@@ -641,7 +654,7 @@ Duration is driven less by the heat pump than by the scope around it. Four facto
 - **Electrical upgrades.** A marginal supply or a packed consumer unit can add a discrete task and a discrete wait<span class="citation-chip-wrap"><a class="citation-chip" href="https://mcscertified.com/find-an-installer/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: mcscertified.com">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">mcscertified.com</span><span class="citation-popover-title">Find an MCS certified installer — MCS (2026</span></span></span>.
 - **Ground source civil works.** Ground source systems need buried pipework and more outdoor space, and their setup and installation requirements differ from air source systems<span class="citation-chip-wrap"><a class="citation-chip" href="https://energysavingtrust.org.uk/advice/air-source-heat-pumps/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: energysavingtrust.org.uk">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">energysavingtrust.org.uk</span><span class="citation-popover-title">Air source heat pumps — Energy Saving Trust (2026</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.mdpi.com/1996-1073/17/13/3329" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: mdpi.com">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">mdpi.com</span><span class="citation-popover-title">Ground Source Heat Pumps in Buildings Revisited and Prospects — Energies (2024</span></span></span>.
 
-**On the specific question of “how many days”: the [sources]({{ 'official-data-and-consumer-sources/' | relative_url }}) available to this guide do not provide a robust, independent UK average installation duration.** Trade guides and installers commonly quote a range, but the range depends on the same four factors above and is quoted differently from job to job. Rather than repeating an unsourced number, the practical approach is to require a written schedule from each installer as part of the quote, and to ask specifically: how many days on site, which days will the heating and hot water be off, and which days will require access to every room.
+**On the specific question of “how many days”: the [sources]({{ 'official-data-and-consumer-sources/' | relative_url }}) available to this guide do not provide a robust, independent UK average installation duration.** Trade guides and installers commonly quote a range, but the range depends on the same four factors above and is quoted differently from job to job. Rather than repeating an unsourced number, require a written schedule from each installer as part of the quote. Ask specifically: how many days on site, which days will the heating and hot water be off, and which days will require access to every room.
 
 
 
