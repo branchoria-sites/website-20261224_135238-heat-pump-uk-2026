@@ -539,8 +539,8 @@ next_link:
   permalink: /official-data-and-consumer-sources/
   short_title: Official data and consumer sources behind this guide
   heading_title: Official data and consumer sources behind this guide
-date: '2026-12-26 00:35:06'
-last_modified_at: '2026-12-26 00:35:06'
+date: '2026-12-26 02:22:55'
+last_modified_at: '2026-12-26 02:22:55'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5-overview-social-b1d5b5e865.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_noise_planning_f6d8b5-overview.webp
@@ -625,11 +625,11 @@ The Planning Portal guidance sets out the conditions for air source heat pumps i
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which fits?</span></a></li>
 <li><a href="{{ '/heat-pump-key-terms-units-and-standards/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Heat pump key terms, units and standards explained</span></a></li>
 <li><a href="{{ '/installation-process/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Installation process</span><span class="article-branch-link-heading">Heat pump installation: process, time and disruption</span></a></li>
+<li><a href="{{ '/how-heat-pumps-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How heat pumps work</span><span class="article-branch-link-heading">How does a heat pump work?</span></a></li>
+<li><a href="{{ '/costs-and-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Costs and payback</span><span class="article-branch-link-heading">Heat pump costs and payback in the UK in 2026</span></a></li>
 <li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Heat pumps for older or poorly insulated UK homes</span></a></li>
-<li><a href="{{ '/what-are-the-most-common-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">What are the most common myths and questions about heat pumps? | UK</span><span class="article-branch-link-heading">What are the most common myths and questions about heat pumps?</span></a></li>
 </ul>
 </section>
 </div>
@@ -734,7 +734,7 @@ The main caveats are these: permitted development rules and noise guidance can c
 <h2 id="decision-checklist-1-heading" class="decision-component-title">Planning and noise checks before installation</h2>
 <p class="decision-component-intro">Use these checks to confirm the installation is compliant before work starts.</p>
 <ul class="decision-checklist-list">
-<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Ask the installer for the MCS 020a noise assessment<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Permitted development in England requires compliance with the 37 dB LAeq limit at the nearest noise-sensitive receptor.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Request the assessment in writing and check the distance to neighbours’ windows and gardens.</p></div></li>
+<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Ask the installer for the MCS 020a noise assessment<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Permitted development in England requires the 37 dB LAeq limit at the nearest noise-sensitive receptor.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Request the assessment in writing and check the distance to neighbours’ windows and gardens.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Check the proposed siting against the Planning Portal guidance<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">The unit needs clear space for airflow and access, and siting conditions apply.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Review the site plan and confirm clearances with the installer.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Confirm whether the property is listed or in a conservation area<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">These properties may not benefit from permitted development.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Check with the local planning authority before ordering equipment.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Ask about noise in cold weather and defrost cycles</p><p class="decision-checklist-why">Cold-weather operation can involve defrost cycles and higher fan speeds.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask the installer how the unit behaves in cold weather and whether the assessment covers it.</p></div></li>

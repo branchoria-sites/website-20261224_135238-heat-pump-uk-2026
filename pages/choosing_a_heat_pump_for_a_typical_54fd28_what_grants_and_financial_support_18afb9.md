@@ -497,9 +497,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /choosing-a-heat-pump-for-a-typical-uk-home-in-2026/contents/
 up_link:
   basename: choosing_a_heat_pump_for_a_typical_54fd28
-  title: Choosing a Heat Pump for a Typical UK Home in 2026
+  title: choosing a heat pump for a typical UK home in 2026
   permalink: /choosing-a-heat-pump-for-a-typical-uk/
-  short_title: Choosing a Heat Pump for a Typical UK Home in 2026
+  short_title: choosing a heat pump for a typical UK home in 2026
   heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -540,8 +540,8 @@ next_link:
   permalink: /heat-pump-key-terms-units-and-standards/
   short_title: Heat pump key terms, units and standards explained
   heading_title: Heat pump key terms, units and standards explained
-date: '2026-12-26 00:34:06'
-last_modified_at: '2026-12-26 00:34:06'
+date: '2026-12-26 02:22:10'
+last_modified_at: '2026-12-26 02:22:10'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9-Illustration-1-social-9b163e0c33.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_what_grants_and_financial_support_18afb9-Illustration-1.webp
@@ -639,11 +639,11 @@ Four variables determine which route and how much:
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Choosing a Heat Pump for a Typical UK Home in 2026</span></a></li>
 <li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Heat pumps for older or poorly insulated UK homes</span></a></li>
 <li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which fits?</span></a></li>
 <li><a href="{{ '/what-are-the-most-common-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">What are the most common myths and questions about heat pumps? | UK</span><span class="article-branch-link-heading">What are the most common myths and questions about heat pumps?</span></a></li>
 <li><a href="{{ '/the-big-picture-how-the-heat-pump/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The big picture: how the heat pump decision fits together</span></a></li>
+<li><a href="{{ '/heat-pump-reliability-in-cold-weather/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Heat pump reliability in cold weather: what trials show</span></a></li>
 </ul>
 </section>
 </div>
@@ -775,11 +775,11 @@ The grants available in 2026 are substantial enough to change the economics of s
 <h2 id="decision-checklist-1-heading" class="decision-component-title">Grant checks before you sign</h2>
 <p class="decision-component-intro">Use these checks to confirm the grant position before committing to an installer.</p>
 <ul class="decision-checklist-list">
-<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Identify your nation and scheme first<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">England and Wales use the Boiler Upgrade Scheme; Scotland has Home Energy Scotland; Wales has Nest Wales for eligible households.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Check GOV.UK for the Boiler Upgrade Scheme, Home Energy Scotland for Scotland and GOV.WALES for Nest Wales.</p></div></li>
-<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Ask the installer which grant they are claiming and at what rate<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">The rate depends on the technology and the fuel being replaced.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Confirm whether they are applying the standard £7,500, enhanced £9,000, £5,000 biomass or £2,500 air-to-air rate.</p></div></li>
+<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Identify your nation and scheme first<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">England and Wales use the Boiler Upgrade Scheme; Scotland has Home Energy Scotland; Wales has Nest Wales.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Check GOV.UK for the Boiler Upgrade Scheme, Home Energy Scotland and GOV.WALES for Nest Wales.</p></div></li>
+<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Ask which grant the installer is claiming and at what rate<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">The rate depends on the technology and the fuel replaced.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Confirm the rate: standard £7,500, enhanced £9,000, £5,000 biomass or £2,500 air-to-air.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Check whether you qualify for a fully funded route<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Lower-income households may access the Warm Homes: Local Grant, Home Energy Scotland or Nest Wales.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Check the eligibility rules for your nation and local authority before assuming you qualify.</p></div></li>
-<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Get a heat-loss survey and an itemised quote before treating the grant as final<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">The grant is fixed and the balance depends on radiator, hot-water and electrical work.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask for the room-by-room heat-loss calculation and a list of inclusions and exclusions.</p></div></li>
-<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Put the grant in writing and check the date</p><p class="decision-checklist-why">The £9,000 oil and LPG enhancement ends on 31 March 2027, and grant schemes and funding can change.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask the installer to confirm the grant rate and application date in the quote.</p></div></li>
+<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Get a heat-loss survey and itemised quote before treating the grant as final<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">The grant is fixed; the balance depends on radiator, hot-water and electrical work.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask for the room-by-room heat-loss calculation and a list of inclusions.</p></div></li>
+<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Put the grant in writing and check the date</p><p class="decision-checklist-why">The £9,000 oil and LPG enhancement ends on 31 March 2027, and schemes can change.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask the installer to confirm the grant rate and application date in the quote.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Check MCS certification and installer accreditation<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">MCS certification is required for the Boiler Upgrade Scheme and is a sensible check for any scheme.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Check the installer on the MCS certified installer directory and TrustMark.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Verify current details at GOV.UK or an official scheme provider before committing</p><p class="decision-checklist-why">Amounts, eligibility and funding can change.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Check the GOV.UK Boiler Upgrade Scheme pages or Ofgem’s scheme guidance before signing.</p></div></li>
 </ul>

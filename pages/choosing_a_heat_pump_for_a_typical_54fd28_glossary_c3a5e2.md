@@ -533,8 +533,8 @@ next_link:
   permalink: /heat-pump-reliability-in-cold-weather/
   short_title: 'Heat pump reliability in cold weather: what trials show'
   heading_title: 'Heat pump reliability in cold weather: what trials show'
-date: '2026-12-26 00:34:48'
-last_modified_at: '2026-12-26 00:34:48'
+date: '2026-12-26 02:22:42'
+last_modified_at: '2026-12-26 02:22:42'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2-overview-social-7d0e0660aa.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_glossary_c3a5e2-overview.webp
@@ -620,11 +620,11 @@ This page is part of our wider guide to [choosing a heat pump for a typical UK h
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which fits?</span></a></li>
+<li><a href="{{ '/how-heat-pumps-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How heat pumps work</span><span class="article-branch-link-heading">How does a heat pump work?</span></a></li>
 <li><a href="{{ '/installation-process/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Installation process</span><span class="article-branch-link-heading">Heat pump installation: process, time and disruption</span></a></li>
+<li><a href="{{ '/costs-and-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Costs and payback</span><span class="article-branch-link-heading">Heat pump costs and payback in the UK in 2026</span></a></li>
 <li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Heat pumps for older or poorly insulated UK homes</span></a></li>
-<li><a href="{{ '/the-big-picture-how-the-heat-pump/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The big picture: how the heat pump decision fits together</span></a></li>
-<li><a href="{{ '/heat-pump-reliability-in-cold-weather/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Heat pump reliability in cold weather: what trials show</span></a></li>
+<li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which fits?</span></a></li>
 </ul>
 </section>
 </div>

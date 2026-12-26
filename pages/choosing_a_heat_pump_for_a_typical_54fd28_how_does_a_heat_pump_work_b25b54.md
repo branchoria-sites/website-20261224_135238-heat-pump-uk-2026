@@ -537,8 +537,8 @@ next_link:
   permalink: /installation-process/
   short_title: Installation process
   heading_title: 'Heat pump installation: process, time and disruption'
-date: '2026-12-26 00:33:57'
-last_modified_at: '2026-12-26 00:33:57'
+date: '2026-12-26 02:22:07'
+last_modified_at: '2026-12-26 02:22:07'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54-Illustration-1-social-6e3f09fc74.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_how_does_a_heat_pump_work_b25b54-Illustration-1.webp
@@ -675,7 +675,6 @@ Measured field-trial evidence on UK homes is a separate question. The Electrific
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/DrXXqpSnfZM" title="Do heat pumps make sense in 2026?" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=DrXXqpSnfZM" target="_blank" rel="noopener noreferrer">Do heat pumps make sense in 2026?</a></p><p class="youtube-embed-meta">Channel: Tom Bray</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=DrXXqpSnfZM" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=DrXXqpSnfZM">Open on YouTube</a></p></div></div></div>
 
 ## What varies by household and why {#what-varies-by-household-and-why}
 
@@ -689,7 +688,6 @@ Two homes can have the same heat pump model and very different results because t
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/DhWICVRK4so" title="How To Choose The Best Heat Pump Brand For Your Home?" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=DhWICVRK4so" target="_blank" rel="noopener noreferrer">How To Choose The Best Heat Pump Brand For Your Home?</a></p><p class="youtube-embed-meta">Channel: Renewable Heating Hub</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=DhWICVRK4so" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=DhWICVRK4so">Open on YouTube</a></p></div></div></div>
 
 ## Practical next steps and caveats {#practical-next-steps-and-caveats}
 
@@ -758,7 +756,7 @@ The main caveats are straightforward. A typical COP of around four is not a prom
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/49lMQBfuQco" title="Size Really Does Matter When It Comes to a Heat Pump!" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=49lMQBfuQco" target="_blank" rel="noopener noreferrer">Size Really Does Matter When It Comes to a Heat Pump!</a></p><p class="youtube-embed-meta">Channel: Everything Electric TECH</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=49lMQBfuQco" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=49lMQBfuQco">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/JojCZhqd9So" title="I Tried Getting a Heat Pump - Here’s What Happened…" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=JojCZhqd9So" target="_blank" rel="noopener noreferrer">I Tried Getting a Heat Pump - Here’s What Happened…</a></p><p class="youtube-embed-meta">Channel: Gary Does Solar ☀️</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=JojCZhqd9So" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=JojCZhqd9So">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 

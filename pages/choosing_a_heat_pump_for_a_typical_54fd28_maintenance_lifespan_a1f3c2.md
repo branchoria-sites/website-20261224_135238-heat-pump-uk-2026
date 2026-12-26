@@ -496,9 +496,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /choosing-a-heat-pump-for-a-typical-uk-home-in-2026/contents/
 up_link:
   basename: choosing_a_heat_pump_for_a_typical_54fd28
-  title: choosing a heat pump for a typical UK home in 2026
+  title: Choosing a Heat Pump for a Typical UK Home in 2026
   permalink: /choosing-a-heat-pump-for-a-typical-uk/
-  short_title: choosing a heat pump for a typical UK home in 2026
+  short_title: Choosing a Heat Pump for a Typical UK Home in 2026
   heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -536,8 +536,8 @@ next_link:
   permalink: /noise-and-planning/
   short_title: Noise and planning
   heading_title: Heat pump noise, planning and permitted development
-date: '2026-12-26 00:34:34'
-last_modified_at: '2026-12-26 00:34:34'
+date: '2026-12-26 02:22:29'
+last_modified_at: '2026-12-26 02:22:29'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2-Illustration-1-social-0bdb8e3942.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_maintenance_lifespan_a1f3c2-Illustration-1.webp
@@ -629,11 +629,11 @@ A heat pump has fewer user-serviceable parts than a boiler, but it is not mainte
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/how-heat-pumps-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How heat pumps work</span><span class="article-branch-link-heading">How does a heat pump work?</span></a></li>
-<li><a href="{{ '/costs-and-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Costs and payback</span><span class="article-branch-link-heading">Heat pump costs and payback in the UK in 2026</span></a></li>
-<li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Heat pumps for older or poorly insulated UK homes</span></a></li>
 <li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which fits?</span></a></li>
+<li><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Choosing a Heat Pump for a Typical UK Home in 2026</span></a></li>
+<li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Heat pumps for older or poorly insulated UK homes</span></a></li>
 <li><a href="{{ '/what-are-the-most-common-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">What are the most common myths and questions about heat pumps? | UK</span><span class="article-branch-link-heading">What are the most common myths and questions about heat pumps?</span></a></li>
+<li><a href="{{ '/the-big-picture-how-the-heat-pump/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The big picture: how the heat pump decision fits together</span></a></li>
 </ul>
 </section>
 </div>
@@ -738,7 +738,7 @@ The main caveats are these: lifespan figures are design expectations rather than
 <h2 id="decision-checklist-1-heading" class="decision-component-title">What to ask your installer about maintenance and aftercare</h2>
 <p class="decision-component-intro">Ask these questions before you sign, not after the system is running.</p>
 <ul class="decision-checklist-list">
-<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Ask for a commissioning report and a written maintenance schedule<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Commissioning settings and a clear schedule are the difference between a well-run system and a drifting one.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Request the commissioning report, weather compensation settings and a written list of household and technician tasks.</p></div></li>
+<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Ask for a commissioning report and a written maintenance schedule<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Commissioning settings and a clear schedule separate a well-run system from a drifting one.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Request the commissioning report, weather compensation settings and a written task list.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Confirm who will service the system and how often<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Refrigerant work requires a certified technician, and periodic checks catch problems early.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask whether the installer offers a service plan and whether they are MCS-certified and TrustMark-registered.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Ask what the warranty covers and how long it lasts<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Warranty terms vary by manufacturer and installer, and may depend on annual servicing.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Read the warranty terms and confirm whether servicing by the installer is a condition.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Ask how to report a fault and what response time to expect</p><p class="decision-checklist-why">A clear fault-reporting route matters more than a vague promise of support.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Get the contact details, response times and escalation route in writing.</p></div></li>

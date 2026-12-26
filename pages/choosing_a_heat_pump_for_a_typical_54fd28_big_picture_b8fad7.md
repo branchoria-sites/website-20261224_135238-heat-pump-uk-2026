@@ -496,9 +496,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /choosing-a-heat-pump-for-a-typical-uk-home-in-2026/contents/
 up_link:
   basename: choosing_a_heat_pump_for_a_typical_54fd28
-  title: Choosing a Heat Pump for a Typical UK Home in 2026
+  title: choosing a heat pump for a typical UK home in 2026
   permalink: /choosing-a-heat-pump-for-a-typical-uk/
-  short_title: Choosing a Heat Pump for a Typical UK Home in 2026
+  short_title: choosing a heat pump for a typical UK home in 2026
   heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -533,8 +533,8 @@ next_link:
   permalink: /what-are-the-most-common-myths/
   short_title: What are the most common myths and questions about...
   heading_title: What are the most common myths and questions about heat pumps?
-date: '2026-12-26 00:35:19'
-last_modified_at: '2026-12-26 00:35:19'
+date: '2026-12-26 02:22:57'
+last_modified_at: '2026-12-26 02:22:57'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7-overview-social-1bc8326511.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_big_picture_b8fad7-overview.webp
@@ -626,9 +626,9 @@ This page is part of our wider guide to [choosing a heat pump for a typical UK h
 <ul>
 <li><a href="{{ '/suitability-for-older-homes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Suitability for older homes</span><span class="article-branch-link-heading">Heat pumps for older or poorly insulated UK homes</span></a></li>
 <li><a href="{{ '/heat-pump-reliability-in-cold-weather/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Heat pump reliability in cold weather: what trials show</span></a></li>
-<li><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Choosing a Heat Pump for a Typical UK Home in 2026</span></a></li>
 <li><a href="{{ '/what-are-the-most-common-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">What are the most common myths and questions about heat pumps? | UK</span><span class="article-branch-link-heading">What are the most common myths and questions about heat pumps?</span></a></li>
 <li><a href="{{ '/heat-pump-grants-and-financial-support/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants and support</span><span class="article-branch-link-heading">Heat pump grants and financial support in the UK in 2026</span></a></li>
+<li><a href="{{ '/air-source-vs-ground-source-heat-pumps/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Air vs ground source</span><span class="article-branch-link-heading">Air source vs ground source heat pumps: which fits?</span></a></li>
 </ul>
 </section>
 </div>

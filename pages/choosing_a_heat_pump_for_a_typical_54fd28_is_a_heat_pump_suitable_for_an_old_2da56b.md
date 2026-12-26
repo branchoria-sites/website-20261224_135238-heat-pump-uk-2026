@@ -497,9 +497,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /choosing-a-heat-pump-for-a-typical-uk-home-in-2026/contents/
 up_link:
   basename: choosing_a_heat_pump_for_a_typical_54fd28
-  title: Choosing a Heat Pump for a Typical UK Home in 2026
+  title: choosing a heat pump for a typical UK home in 2026
   permalink: /choosing-a-heat-pump-for-a-typical-uk/
-  short_title: Choosing a Heat Pump for a Typical UK Home in 2026
+  short_title: choosing a heat pump for a typical UK home in 2026
   heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -546,8 +546,8 @@ next_link:
   permalink: /the-big-picture-how-the-heat-pump/
   short_title: 'The big picture: how the heat pump decision fits together'
   heading_title: 'The big picture: how the heat pump decision fits together'
-date: '2026-12-26 00:34:24'
-last_modified_at: '2026-12-26 00:34:24'
+date: '2026-12-26 02:22:20'
+last_modified_at: '2026-12-26 02:22:20'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b-overview-social-2935352e12.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_is_a_heat_pump_suitable_for_an_old_2da56b-overview.webp
@@ -642,10 +642,10 @@ For most older homes, [air source]({{ 'air-source-vs-ground-source-heat-pumps/' 
 <h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/heat-pump-grants-and-financial-support/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants and support</span><span class="article-branch-link-heading">Heat pump grants and financial support in the UK in 2026</span></a></li>
-<li><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Choosing a Heat Pump for a Typical UK Home in 2026</span></a></li>
 <li><a href="{{ '/what-are-the-most-common-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">What are the most common myths and questions about heat pumps? | UK</span><span class="article-branch-link-heading">What are the most common myths and questions about heat pumps?</span></a></li>
 <li><a href="{{ '/the-big-picture-how-the-heat-pump/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The big picture: how the heat pump decision fits together</span></a></li>
 <li><a href="{{ '/heat-pump-reliability-in-cold-weather/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Heat pump reliability in cold weather: what trials show</span></a></li>
+<li><a href="{{ '/smart-tariffs-and-time-of-use-heat-pump/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Smart tariffs and time of use heat pump running costs</span></a></li>
 </ul>
 </section>
 </div>
@@ -829,12 +829,12 @@ For many older UK homes, a heat pump is a sensible medium-term replacement for a
 <ul class="decision-checklist-list">
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Commission a room-by-room heat-loss survey before choosing a unit size<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">The survey should inform both the unit size and the fabric improvements.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask to see the room-by-room figures and confirm they were produced before the unit was specified.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Prioritise cheap fabric measures first</p><p class="decision-checklist-why">Loft insulation, draught-proofing and cavity insulation where available usually give the best first spend.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Check the EPC recommendations and get quotes for the cheap measures before committing to a larger heat pump.</p></div></li>
-<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Ask for a radiator schedule and design flow temperature<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">The quote should show how each room will be heated at the design temperature, not just name a heat pump model.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Request the room-by-room radiator output at the design flow temperature in writing.</p></div></li>
-<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Check whether a high-temperature heat pump is genuinely needed</p><p class="decision-checklist-why">It can reduce radiator upheaval in older homes, but it should be justified by the heat-loss and emitter calculations.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask the installer to compare a high-temperature design with a low-temperature design plus radiator upgrades.</p></div></li>
+<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Ask for a radiator schedule and design flow temperature<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">The quote should show how each room is heated at the design temperature, not just name a model.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Request the room-by-room radiator output at the design flow temperature.</p></div></li>
+<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Check whether a high-temperature heat pump is genuinely needed</p><p class="decision-checklist-why">It can reduce radiator upheaval in older homes, but must be justified by heat-loss and emitter calculations.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask the installer to compare high-temperature and low-temperature designs with radiator upgrades.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Get at least three itemised quotes from MCS-certified installers<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Installation quality is part of performance, and quotes vary widely for older properties.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Check MCS certification and compare scope, unit size, radiator changes, hot-water work and commissioning.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Check grant eligibility in writing before signing<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Grants can reduce the upfront cost substantially, but schemes and funding can change.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Confirm the current Boiler Upgrade Scheme rules on GOV.UK or Ofgem before signing.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Model running costs on your own tariff and heat-loss figure</p><p class="decision-checklist-why">Generic saving claims do not reflect your home, tariff or system design.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Use the installer’s survey and your electricity price, not a headline percentage.</p></div></li>
-<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Decide whether now is the right time</p><p class="decision-checklist-why">If the boiler works and the property needs major fabric work, do fabric first and add a heat pump later.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Compare the three routes in the decision matrix with your boiler’s condition and budget.</p></div></li>
+<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Decide whether now is the right time</p><p class="decision-checklist-why">If the boiler works and the property needs major fabric work, do fabric first, then add a heat pump.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Compare the decision matrix routes with your boiler’s condition and budget.</p></div></li>
 </ul>
 </section>
 

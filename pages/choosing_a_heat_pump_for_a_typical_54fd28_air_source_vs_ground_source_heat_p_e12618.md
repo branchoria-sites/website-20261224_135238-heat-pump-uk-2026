@@ -497,9 +497,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /choosing-a-heat-pump-for-a-typical-uk-home-in-2026/contents/
 up_link:
   basename: choosing_a_heat_pump_for_a_typical_54fd28
-  title: choosing a heat pump for a typical UK home in 2026
+  title: Choosing a Heat Pump for a Typical UK Home in 2026
   permalink: /choosing-a-heat-pump-for-a-typical-uk/
-  short_title: choosing a heat pump for a typical UK home in 2026
+  short_title: Choosing a Heat Pump for a Typical UK Home in 2026
   heading_title: Choosing a Heat Pump for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -534,8 +534,8 @@ next_link:
   permalink: /costs-and-payback/
   short_title: Costs and payback
   heading_title: Heat pump costs and payback in the UK in 2026
-date: '2026-12-26 00:34:09'
-last_modified_at: '2026-12-26 00:34:09'
+date: '2026-12-26 02:22:18'
+last_modified_at: '2026-12-26 02:22:18'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618-overview-social-a8a4992e7f.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_air_source_vs_ground_source_heat_p_e12618-overview.webp
@@ -609,6 +609,7 @@ This comparison belongs to our wider guide to [choosing a heat pump for a typica
 
 
 
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/BRP5DRpLtjw" title="UK Solar Grants 2026: Free Solar, Batteries &amp; Heat Pump Funding Explained" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=BRP5DRpLtjw" target="_blank" rel="noopener noreferrer">UK Solar Grants 2026: Free Solar, Batteries &amp; Heat Pump Funding Explained</a></p><p class="youtube-embed-meta">Channel: CRG Direct Solar</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=BRP5DRpLtjw" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=BRP5DRpLtjw">Open on YouTube</a></p></div></div></div>
 
 ## The short answer for a typical UK home {#the-short-answer-for-a-typical-uk-home}
 
@@ -646,11 +647,11 @@ Upfront cost is the decisive difference for most households. Air source heat pum
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this guide</h3>
 <ul>
+<li><a href="{{ '/choosing-a-heat-pump-for-a-typical-uk/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Choosing a Heat Pump for a Typical UK Home in 2026</span></a></li>
 <li><a href="{{ '/what-are-the-most-common-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">What are the most common myths and questions about heat pumps? | UK</span><span class="article-branch-link-heading">What are the most common myths and questions about heat pumps?</span></a></li>
 <li><a href="{{ '/the-big-picture-how-the-heat-pump/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The big picture: how the heat pump decision fits together</span></a></li>
 <li><a href="{{ '/heat-pump-reliability-in-cold-weather/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Heat pump reliability in cold weather: what trials show</span></a></li>
 <li><a href="{{ '/smart-tariffs-and-time-of-use-heat-pump/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Smart tariffs and time of use heat pump running costs</span></a></li>
-<li><a href="{{ '/official-data-and-consumer-sources/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Official data and consumer sources behind this guide</span></a></li>
 </ul>
 </section>
 </div>
@@ -678,6 +679,7 @@ For a typical UK home, air source is generally the easier fit. It needs a suitab
 
 
 
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/fGH7l8r3vKo" title="UK Warm Homes Plan Explained: Heat Pump Costs, Grants &amp; Real Savings in 2026" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=fGH7l8r3vKo" target="_blank" rel="noopener noreferrer">UK Warm Homes Plan Explained: Heat Pump Costs, Grants &amp; Real Savings in 2026</a></p><p class="youtube-embed-meta">Channel: Heat Geek</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=fGH7l8r3vKo" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=fGH7l8r3vKo">Open on YouTube</a></p></div></div></div>
 
 ## Tradeoffs, risks and hidden costs {#tradeoffs-risks-and-hidden-costs}
 

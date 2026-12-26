@@ -3,7 +3,7 @@ layout: default
 title: "About UK Heat Pump Guide 2026"
 permalink: /about/
 description: "What UK Heat Pump Guide 2026 covers and how its content is produced."
-last_modified_at: "2026-12-26 00:35:34"
+last_modified_at: "2026-12-26 02:23:00"
 structured_data_article: false
 toc_items:
   - level: 2

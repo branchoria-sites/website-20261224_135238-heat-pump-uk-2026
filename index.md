@@ -5,7 +5,7 @@ page_heading_title: "Choosing a Heat Pump for a Typical UK Home in 2026"
 heading_title: "Choosing a Heat Pump for a Typical UK Home in 2026"
 permalink: /
 home: true
-last_modified_at: "2026-12-26 00:35:37"
+last_modified_at: "2026-12-26 02:23:02"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished

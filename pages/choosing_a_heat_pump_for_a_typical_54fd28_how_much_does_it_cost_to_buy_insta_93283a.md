@@ -540,8 +540,8 @@ next_link:
   permalink: /heat-pump-grants-and-financial-support/
   short_title: Grants and support
   heading_title: Heat pump grants and financial support in the UK in 2026
-date: '2026-12-26 00:34:17'
-last_modified_at: '2026-12-26 00:34:17'
+date: '2026-12-26 02:22:18'
+last_modified_at: '2026-12-26 02:22:18'
 header:
   og_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a-overview-social-e9a4686358.jpg
   preview_image: /assets/images/choosing_a_heat_pump_for_a_typical_54fd28_how_much_does_it_cost_to_buy_insta_93283a-overview.webp

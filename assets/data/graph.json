@@ -1264,6 +1264,11 @@
   },
   {
    "source": "/heat-pump-reliability-in-cold-weather/",
+   "target": "/the-big-picture-how-the-heat-pump/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/heat-pump-reliability-in-cold-weather/",
    "target": "/what-are-the-most-common-myths/",
    "kind": "links_to"
   },
@@ -1575,6 +1580,11 @@
   {
    "source": "/what-are-the-most-common-myths/",
    "target": "/heat-pump-reliability-in-cold-weather/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-are-the-most-common-myths/",
+   "target": "/how-heat-pumps-work/",
    "kind": "links_to"
   },
   {
@@ -2084,11 +2094,6 @@
   },
   {
    "source": "/heat-pump-key-terms-units-and-standards/",
-   "target": "/heat-pump-reliability-in-cold-weather/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/heat-pump-key-terms-units-and-standards/",
    "target": "/how-heat-pumps-work/",
    "kind": "links_to"
   },
@@ -2110,11 +2115,6 @@
   {
    "source": "/heat-pump-key-terms-units-and-standards/",
    "target": "/suitability-for-older-homes/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/heat-pump-key-terms-units-and-standards/",
-   "target": "/the-big-picture-how-the-heat-pump/",
    "kind": "links_to"
   },
   {
@@ -3649,11 +3649,6 @@
   },
   {
    "source": "/maintenance-and-lifespan/",
-   "target": "/how-heat-pumps-work/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/maintenance-and-lifespan/",
    "target": "/installation-process/",
    "kind": "links_to"
   },
@@ -3670,6 +3665,11 @@
   {
    "source": "/maintenance-and-lifespan/",
    "target": "/suitability-for-older-homes/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/maintenance-and-lifespan/",
+   "target": "/the-big-picture-how-the-heat-pump/",
    "kind": "links_to"
   },
   {
@@ -3935,6 +3935,11 @@
   {
    "source": "/noise-and-planning/",
    "target": "/choosing-a-heat-pump-for-a-typical-uk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/noise-and-planning/",
+   "target": "/costs-and-payback/",
    "kind": "links_to"
   },
   {
@@ -4594,6 +4599,11 @@
   },
   {
    "source": "/official-data-and-consumer-sources/",
+   "target": "/what-are-the-most-common-myths/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/official-data-and-consumer-sources/",
    "target": "https://www.gov.uk/apply-boiler-upgrade-scheme",
    "kind": "cites"
   },
@@ -4899,11 +4909,6 @@
   },
   {
    "source": "/installation-process/",
-   "target": "/heat-pump-reliability-in-cold-weather/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/installation-process/",
    "target": "/how-heat-pumps-work/",
    "kind": "links_to"
   },
@@ -4920,11 +4925,6 @@
   {
    "source": "/installation-process/",
    "target": "/suitability-for-older-homes/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/installation-process/",
-   "target": "/the-big-picture-how-the-heat-pump/",
    "kind": "links_to"
   },
   {
